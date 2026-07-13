@@ -635,7 +635,7 @@ function generateProposal(){
   const nums=['system_kw','annual_kwh','cost_per_watt','ppa_rate','lease_rate_per_acre','ppa_escalator','lease_escalator','ppa_term','lease_term','utility_rate','annual_consumption','utility_escalator','capacity_tag','transmission_tag','itc_pct','bonus_dep_pct','om_per_kw','rebate','cash_grants'];
   lastParams={deal_structure:dealMode,company_name:co,abbreviation:document.getElementById('p_abbr').value.trim(),prepared_for:poc,sites:psites.map(s=>{const o={};Object.keys(s).forEach(k=>{if(k==='include_cap_trans')o[k]=s[k];else if(k==='client_tax_rate')o[k]=parseFloat(s[k])||0.26;else if(k==='application_type')o[k]=APP_PIPELINE[s[k]]||'Ground Mount';else if(nums.includes(k))o[k]=parseFloat(s[k])||0;else o[k]=s[k];});if(!o.target_install_date)delete o.target_install_date;return o;})};
 
-  const prompt=`Run the CRP Pricing & Proposal pipeline now — call generate_proposal() directly, copy all outputs to /mnt/user-data/outputs/, and present download links when done.\n\`\`\`json\n${JSON.stringify(lastParams,null,2)}\n\`\`\``;
+  const prompt=`Run the CRP pipeline now — call generate() from /home/claude/crp_generate.py with the params below. It auto-routes on deal_structure ('${dealMode}'): PPA/Purchase → full proposal, Lease → lease option doc. Copy all outputs to /mnt/user-data/outputs/ and present download links when done.\n\`\`\`json\n${JSON.stringify(lastParams,null,2)}\n\`\`\``;
 
   if(typeof sendPrompt==='function'){
     sendPrompt(prompt);
