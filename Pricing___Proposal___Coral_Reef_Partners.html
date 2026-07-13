@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<!-- saved from url=(0084)file:///C:/Users/mjohnston/Downloads/Pricing___Proposal___Coral_Reef_Partners_5.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing &amp; Proposal — Coral Reef Partners</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{--navy:#1B3A5C;--teal:#2E8B8B;--green:#2A7A3B;--bg:#fff;--bg2:#f8f9fa;--bg3:#f0f2f5;--txt:#111827;--txt2:#6b7280;--txt3:#9ca3af;--border:#e5e7eb;--border2:#d1d5db;--red:#dc2626;--red-bg:#fef2f2;--red-border:#fca5a5;--r:8px;--rl:12px;--amber-bg:#fffbeb;--amber-border:#fde68a;}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:var(--txt);background:var(--bg3);min-height:100vh;padding:1.5rem 1rem;}
+.page{max-width:900px;margin:0 auto;}
+.hdr{display:flex;align-items:center;gap:14px;background:var(--bg);padding:1rem 1.5rem;border-radius:var(--rl);border:1px solid var(--border);margin-bottom:1rem;}
+.logo{width:38px;height:38px;border-radius:9px;background:var(--navy);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.hdr h1{font-size:18px;font-weight:700;color:var(--navy);}
+.hdr p{font-size:12px;color:var(--txt2);margin-top:1px;}
+.stepbar{display:flex;align-items:center;background:var(--bg);border:1px solid var(--border);border-radius:var(--rl);padding:.8rem 1.5rem;margin-bottom:1rem;}
+.si{display:flex;align-items:center;}
+.snum{width:24px;height:24px;border-radius:50%;border:2px solid var(--border2);background:var(--bg2);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:var(--txt3);flex-shrink:0;transition:all .2s;}
+.snum.done{background:var(--teal);border-color:var(--teal);color:#fff;}
+.snum.active{background:var(--navy);border-color:var(--navy);color:#fff;}
+.slbl{font-size:12px;font-weight:500;color:var(--txt3);margin-left:7px;white-space:nowrap;transition:color .2s;}
+.slbl.done{color:var(--teal);font-weight:600;}
+.slbl.active{color:var(--navy);font-weight:700;}
+.sline{flex:1;height:2px;background:var(--border);margin:0 10px;min-width:12px;transition:background .3s;}
+.sline.done{background:var(--teal);}
+.card{background:var(--bg);border:1px solid var(--border);border-radius:var(--rl);padding:1.25rem;margin-bottom:.75rem;}
+.card-title{font-size:11px;font-weight:700;color:var(--txt3);text-transform:uppercase;letter-spacing:.07em;margin-bottom:.9rem;}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+@media(max-width:640px){.g3,.g2{grid-template-columns:1fr;}}
+.field{display:flex;flex-direction:column;gap:4px;}
+.field label{font-size:11px;font-weight:600;color:var(--txt2);}
+.field input,.field select{height:34px;padding:0 10px;background:var(--bg2);border:1px solid var(--border2);border-radius:var(--r);color:var(--txt);font-size:13px;font-family:inherit;width:100%;transition:border-color .15s;}
+.field input:focus,.field select:focus{outline:none;border-color:var(--navy);background:#fff;}
+.field input.pf{background:#f0fdf4;border-color:#86efac;}
+.sub{font-size:11px;font-weight:700;color:var(--txt3);text-transform:uppercase;letter-spacing:.07em;margin:1rem 0 .6rem;padding-bottom:.35rem;border-bottom:1px solid var(--border);}
+.btn{padding:9px 20px;border-radius:var(--r);font-size:13px;font-weight:600;cursor:pointer;border:none;transition:all .15s;display:inline-flex;align-items:center;gap:6px;}
+.btn-primary{background:var(--navy);color:#fff;}
+.btn-primary:hover{background:#15304e;}
+.btn-primary:disabled{opacity:.4;cursor:not-allowed;}
+.btn-secondary{background:var(--bg2);color:var(--txt);border:1px solid var(--border2);}
+.btn-secondary:hover{background:var(--bg3);}
+.btn-teal{background:var(--teal);color:#fff;}
+.btn-teal:hover{background:#256f6f;}
+.btn-teal:disabled{opacity:.5;cursor:not-allowed;}
+.btn-green{background:var(--green);color:#fff;}
+.btn-green:hover{background:#225f30;}
+.btn-green:disabled{opacity:.5;cursor:not-allowed;}
+.btn-orange{background:#C05621;color:#fff;font-size:14px;padding:11px 28px;}
+.btn-orange:hover{background:#9C4221;}
+.btn-orange:disabled{opacity:.5;cursor:not-allowed;}
+.actions{display:flex;gap:8px;justify-content:flex-end;margin-top:1.25rem;padding-top:.9rem;border-top:1px solid var(--border);}
+.step-panel{display:none;}
+.step-panel.active{display:block;}
+.tgl{width:36px;height:20px;border-radius:10px;background:var(--border2);border:1px solid var(--border2);cursor:pointer;position:relative;transition:background .15s;flex-shrink:0;}
+.tgl.on{background:var(--navy);border-color:var(--navy);}
+.tgl::after{content:'';position:absolute;top:3px;left:3px;width:12px;height:12px;border-radius:50%;background:#fff;transition:left .15s;}
+.tgl.on::after{left:18px;}
+.toggle-row{display:flex;align-items:center;gap:9px;}
+.toggle-label{font-size:12px;font-weight:500;color:var(--txt2);}
+.emsg{background:var(--red-bg);border:1px solid var(--red-border);border-radius:var(--r);padding:.6rem .9rem;font-size:13px;color:var(--red);margin-top:.6rem;display:none;}
+.emsg.show{display:block;}
+.computed-field{height:34px;display:flex;align-items:center;padding:0 10px;background:var(--bg2);border:1px solid var(--border2);border-radius:var(--r);font-size:13px;gap:6px;}
+.computed-val{font-weight:700;color:var(--txt);}
+.computed-tag{font-size:11px;color:var(--txt3);}
+.fe-note{font-size:11px;color:var(--txt3);font-style:italic;margin-top:.4rem;}
+.info-note{background:var(--amber-bg);border:1px solid var(--amber-border);border-radius:var(--r);padding:.6rem .9rem;font-size:12px;color:#92400e;margin-top:.5rem;}
+.sites-bar{display:flex;align-items:center;justify-content:space-between;margin-bottom:.9rem;}
+.tabs{display:flex;gap:5px;flex-wrap:wrap;}
+.tab{padding:4px 12px;border-radius:6px;font-size:12px;font-weight:500;cursor:pointer;border:1px solid var(--border2);background:var(--bg2);color:var(--txt2);}
+.tab.active{background:var(--navy);border-color:var(--navy);color:#fff;}
+.btn-sm{padding:4px 12px;border-radius:6px;font-size:12px;font-weight:500;cursor:pointer;border:1px solid var(--border2);background:transparent;color:var(--txt2);}
+.btn-sm:hover{background:var(--bg2);}
+.btn-danger{border-color:var(--red-border);color:var(--red);}
+.btn-danger:hover{background:var(--red-bg);}
+.panel{display:none;}
+.panel.active{display:block;}
+footer{text-align:center;font-size:11px;color:var(--txt3);margin-top:1.5rem;padding-top:.9rem;border-top:1px solid var(--border);}
+
+/* IRR Results panel */
+.irr-panel{background:var(--bg);border:1px solid var(--border);border-radius:var(--rl);margin-bottom:.75rem;overflow:hidden;display:none;}
+.irr-panel.visible{display:block;}
+.irr-panel-hdr{background:var(--navy);padding:10px 16px;display:flex;align-items:center;justify-content:space-between;}
+.irr-panel-hdr h3{color:#fff;font-size:13px;font-weight:600;margin:0;}
+.irr-panel-hdr p{color:rgba(255,255,255,.6);font-size:11px;margin:0;}
+.irr-assumptions{display:flex;flex-wrap:wrap;gap:16px;padding:8px 16px;background:var(--bg2);border-bottom:1px solid var(--border);}
+.irr-assumption{font-size:11px;color:var(--txt2);}
+.irr-assumption strong{color:var(--txt);font-weight:600;}
+.irr-table{width:100%;border-collapse:collapse;font-size:12px;}
+.irr-table th{font-size:10px;font-weight:700;color:var(--txt3);text-align:left;padding:7px 12px;border-bottom:1px solid var(--border);text-transform:uppercase;letter-spacing:.05em;white-space:nowrap;}
+.irr-table th.r{text-align:right;}
+.irr-table td{padding:9px 12px;border-bottom:1px solid var(--border);color:var(--txt);vertical-align:middle;}
+.irr-table td.r{text-align:right;font-variant-numeric:tabular-nums;}
+.irr-table tr:last-child td{border-bottom:none;}
+.irr-table tr.irr-row{cursor:pointer;transition:background .1s;}
+.irr-table tr.irr-row:hover{background:#f0f9ff;}
+.irr-table tr.irr-selected{background:#f0fdf4;}
+.irr-table tr.irr-selected td{color:#166534;}
+.irr-badge{display:inline-block;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;background:var(--bg2);color:var(--txt2);}
+.irr-selected .irr-badge{background:#166534;color:#f0fdf4;}
+.ppa-cell{font-weight:600;font-size:13px;}
+.esc-cell{font-size:10px;color:var(--txt3);margin-top:1px;}
+.pos{color:#166534;}
+.neg{color:#B91C1C;}
+.pct-pill{display:inline-block;padding:2px 8px;border-radius:20px;font-size:11px;font-weight:600;}
+.pct-hi{background:#dcfce7;color:#166534;}
+.pct-mid{background:#fef9c3;color:#854d0e;}
+.pct-lo{background:var(--bg2);color:var(--txt3);}
+.irr-footer{padding:8px 16px;font-size:10px;color:var(--txt3);border-top:1px solid var(--border);}
+.sel-hint{padding:8px 16px;font-size:11px;color:var(--teal);font-style:italic;border-top:1px solid var(--border);display:none;}
+.sel-hint.show{display:block;}
+.irr-spinner{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:rgba(255,255,255,.7);}
+.irr-spinner::before{content:'';width:10px;height:10px;border:2px solid rgba(255,255,255,.3);border-top-color:#fff;border-radius:50%;animation:spin .8s linear infinite;}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* Summary strip (shown at top of Step 2) */
+.summary-strip{background:#1B3A5C;border-radius:var(--rl);padding:10px 16px;margin-bottom:.75rem;display:none;}
+.summary-strip.visible{display:block;}
+.summary-strip-title{font-size:10px;color:rgba(255,255,255,.6);text-transform:uppercase;letter-spacing:.07em;margin-bottom:4px;}
+.summary-strip-row{display:flex;flex-wrap:wrap;gap:20px;}
+.summary-kv{font-size:12px;color:rgba(255,255,255,.8);}
+.summary-kv strong{color:#fff;font-weight:600;}
+
+/* Generate status */
+.gen-status{padding:.75rem 1rem;background:#f0fdf4;border:1px solid #86efac;border-radius:var(--r);font-size:13px;color:#166534;margin-top:.75rem;display:none;}
+.gen-status.show{display:block;}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="hdr">
+  <div class="logo"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="4" fill="#2E8B8B"></circle><path d="M10 2v2M10 16v2M2 10h2M16 10h2M4.22 4.22l1.42 1.42M14.36 14.36l1.42 1.42M14.36 4.22l1.42-1.42M4.22 14.36l1.42-1.42" stroke="#D4622A" stroke-width="1.5" stroke-linecap="round"></path></svg></div>
+  <div><h1>Pricing &amp; Proposal</h1><p>Coral Reef Partners — Solar Proposal Generator</p></div>
+</div>
+<div class="stepbar">
+  <div class="si"><div class="snum active" id="sn1">1</div><div class="slbl active" id="sl1">Project Setup</div></div>
+  <div class="sline" id="ln12"></div>
+  <div class="si"><div class="snum" id="sn2">2</div><div class="slbl" id="sl2">Proposal Details</div></div>
+</div>
+
+<!-- STEP 1 -->
+<div class="step-panel active" id="step1">
+  <div class="card">
+    <div class="card-title">Deal Structure</div>
+    <div class="g2">
+      <div class="field"><label>Deal type *</label>
+        <select id="s1_deal" onchange="onDealChange()">
+          <option value="ppa_purchase" selected="">PPA / System Purchase</option>
+          <option value="lease">Land / Roof Lease</option>
+        </select>
+      </div>
+      <div class="field" id="s1_lease_note_field" style="display:none">
+        <label style="color:var(--green)">Program rules</label>
+        <div class="computed-field" style="background:#f0fdf4;border-color:#bbf7d0;"><span style="font-size:11px;color:#166534;" id="s1_lease_program_note">Select state → rules from project knowledge</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-title">Company &amp; Contact</div>
+    <div class="g3">
+      <div class="field"><label>Company name *</label><input id="s1_co" placeholder="Acme Manufacturing"></div>
+      <div class="field"><label>Abbreviation *</label><input id="s1_abbr" placeholder="Acme"></div>
+      <div class="field"><label>Prepared for *</label><input id="s1_poc" placeholder="John Smith"></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-title">Site &amp; System</div>
+    <div class="g3" style="margin-bottom:.9rem">
+      <div class="field"><label>Site name *</label><input id="s1_site" placeholder="Main Plant"></div>
+      <div class="field"><label>Full address</label><input id="s1_addr" placeholder="123 Industrial Blvd, Lancaster PA"></div>
+      <div class="field"><label>Application type</label>
+        <select id="s1_app" onchange="onAppChange()">
+          <option>Ground (Fixed)</option><option>Ground (Tracker)</option><option>Roof (Ballasted)</option><option>Roof (Standing Seam)</option><option>Carport</option><option>Other</option>
+        </select>
+      </div>
+    </div>
+    <div class="g3" style="margin-bottom:.75rem">
+      <div class="field"><label>System size — kW DC *</label><input id="s1_kw" type="number" placeholder="2500" oninput="onKwChange()"></div>
+      <div class="field"><label>Annual generation — kWh *</label><input id="s1_kwh" type="number" placeholder="3200000"></div>
+      <div class="field"><label>Cost per watt — $/W *</label><input id="s1_cpw" type="number" step="0.01" value="3.00"></div>
+    </div>
+    <div class="g3">
+      <div class="field">
+        <label>Estimated acres <span id="s1_acres_lnk" onclick="toggleAcresManual()" style="font-size:10px;color:var(--teal);cursor:pointer;font-weight:normal;margin-left:4px;text-decoration:underline">[override]</span></label>
+        <div class="computed-field" id="s1_acres_auto"><span class="computed-val" id="s1_acres_display">—</span><span class="computed-tag" id="s1_acres_tag">ac · set kW first</span></div>
+        <input id="s1_acres_input" type="number" step="0.1" style="display:none" oninput="s1_acresManualVal=parseFloat(this.value)||null">
+      </div>
+      <div class="field"><label>O&amp;M rate (auto)</label><div class="computed-field"><span class="computed-val" id="s1_om_display">$12</span><span class="computed-tag">/kW/yr</span></div></div>
+      <div class="field"><label>State</label>
+        <select id="s1_state" onchange="onStateChange()">
+          <option>PA</option><option>NJ</option><option>NY</option><option>MD</option><option>DE</option><option>VA</option><option>OH</option><option>CT</option><option>MA</option><option>RI</option><option>NH</option><option>VT</option><option>ME</option><option>NC</option><option>SC</option><option>GA</option><option>FL</option><option>TX</option><option>CA</option><option>CO</option><option>IL</option><option>IN</option><option>MI</option><option>WI</option><option>MN</option><option>MO</option><option>Other</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" id="s1_utility_card">
+    <div class="card-title">Utility &amp; Financials</div>
+    <div class="g3" style="margin-bottom:.9rem">
+      <div class="field"><label>Utility company *</label><input id="s1_util" placeholder="PPL Electric Utilities"></div>
+      <div class="field"><label>Current utility rate — $/kWh *</label><input id="s1_rate" type="number" step="0.001" value="0.114"></div>
+      <div class="field"><label>Annual consumption — kWh *</label><input id="s1_consump" type="number" placeholder="4100000"></div>
+    </div>
+    <div class="g3" style="margin-bottom:.75rem">
+      <div class="field"><label>ITC — %</label><input id="s1_itc" type="number" value="30"></div>
+      <div class="field"><label>Utility rebate — $</label><input id="s1_rebate" type="number" value="0"></div>
+      <div class="field"><label>SREC spot price — $/MWh</label><input id="s1_srec" type="number" step="0.50" value="22.50" placeholder="22.50"></div>
+    </div>
+    <div class="toggle-row" style="margin-bottom:.35rem">
+      <div class="tgl" id="s1_ctgl" onclick="toggleCap1()"></div>
+      <span class="toggle-label">Include capacity &amp; transmission savings</span>
+    </div>
+    <div class="fe-note">First Energy utilities (Met-Ed, Penelec, West Penn Power) use the same cap/trans formula. Cap/trans is a customer benefit — it does not affect PPA pricing or developer IRR.</div>
+    <div id="s1_cfields" style="opacity:.4;pointer-events:none;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:.65rem">
+      <div class="field"><label>Capacity tag — kW</label><input id="s1_cap" type="number" value="0"></div>
+      <div class="field"><label>Transmission tag — kW</label><input id="s1_trans" type="number" value="0"></div>
+    </div>
+  </div>
+
+  <div class="card" id="s1_lease_card" style="display:none">
+    <div class="card-title">Lease &amp; Project Financials</div>
+    <div class="g3">
+      <div class="field"><label>ITC — %</label><input id="s1_itc_lease" type="number" value="30"></div>
+      <div class="field"><label>Lease escalator — %/yr</label><input id="s1_lease_esc" type="number" step="0.5" value="1.0"></div>
+      <div class="field"><label>Lease term — years</label><input id="s1_lease_term" type="number" value="20"></div>
+      <div class="field"><label>Lease area — acres (auto)</label><div class="computed-field"><span class="computed-val" id="s1_lease_acres_display">—</span><span class="computed-tag">ac</span></div></div>
+    </div>
+    <div class="info-note" style="margin-top:.75rem">📋 Claude pulls <span id="s1_state_note_lbl">state</span> community solar program rules &amp; pricing from project knowledge at runtime.</div>
+  </div>
+
+  <div class="emsg" id="err1"></div>
+
+  <!-- IRR Results panel (in-widget, stays visible) -->
+  <div class="irr-panel" id="irrPanel">
+    <div class="irr-panel-hdr">
+      <div><h3 id="irrPanelTitle">Pricing &amp; IRR Summary</h3><p id="irrPanelSub">—</p></div>
+      <div id="irrPanelSpinner" class="irr-spinner" style="display:none">Computing…</div>
+    </div>
+    <div class="irr-assumptions" id="irrAssumptions"></div>
+    <div style="overflow-x:auto;">
+      <table class="irr-table">
+        <thead>
+          <tr>
+            <th style="width:68px;">Target IRR</th>
+            <th>PPA Rate<br><span style="font-weight:400;text-transform:none;letter-spacing:0;">+ escalator</span></th>
+            <th class="r">25-yr energy<br>savings</th>
+            <th class="r">25-yr cap/trans<br>savings (est.)</th>
+            <th class="r">Total 25-yr<br>savings</th>
+            <th class="r">% cost<br>reduction</th>
+          </tr>
+        </thead>
+        <tbody id="irrTableBody"></tbody>
+      </table>
+    </div>
+    <div class="sel-hint" id="selHint">← Click a row to select this IRR target and pre-fill the PPA rate</div>
+    <div class="irr-footer" id="irrFooter"></div>
+  </div>
+
+  <div class="actions">
+    <button class="btn btn-teal" id="irrBtn" onclick="runIRRAnalysis()">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" style="flex-shrink:0"><path d="M2 10L5 7l2.5 2.5L11 4" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      <span id="irrBtnLabel">Generate Pricing &amp; IRR Summary</span>
+    </button>
+    <button class="btn btn-primary" id="continueBtn" onclick="goToProposalDetails()" disabled="">Continue to Proposal Details →</button>
+  </div>
+</div>
+
+<!-- STEP 2 — Proposal Details -->
+<div class="step-panel" id="step2">
+  <!-- Summary strip (stays visible) -->
+  <div class="summary-strip" id="summaryStrip">
+    <div class="summary-strip-title">Selected pricing</div>
+    <div class="summary-strip-row" id="summaryStripRow"></div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Company &amp; Contact</div>
+    <div class="g3">
+      <div class="field"><label>Company name *</label><input id="p_co"></div>
+      <div class="field"><label>Abbreviation *</label><input id="p_abbr"></div>
+      <div class="field"><label>Prepared for *</label><input id="p_poc"></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="sites-bar">
+      <div class="card-title" style="margin:0">Project Sites</div>
+      <div style="display:flex;gap:5px;align-items:center;"><div class="tabs" id="p_tabs"></div><button class="btn-sm" onclick="addPSite()">+ Add site</button></div>
+    </div>
+    <div id="p_panels"></div>
+  </div>
+  <div class="emsg" id="err2"></div>
+
+  <div class="gen-status" id="genStatus">🚀 Pipeline running — download links will appear in this chat momentarily.</div>
+
+  <div class="actions">
+    <button class="btn btn-secondary" onclick="goStep(1)">← Back</button>
+    <button class="btn btn-orange" onclick="generateProposal()">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" style="flex-shrink:0"><path d="M2 8h12M9 3l5 5-5 5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      Generate Proposal
+    </button>
+  </div>
+</div>
+
+<footer>Coral Reef Partners · IRR Engine v2 · Pipeline: <code>/home/claude/crp_pipeline.py</code></footer>
+</div>
+
+<script>
+// ── Constants ──────────────────────────────────────────────────────────────
+const APP_DENSITY={'Ground (Fixed)':340,'Ground (Tracker)':225,'Roof (Ballasted)':512,'Roof (Standing Seam)':700,'Carport':700,'Other':null};
+const APP_OM={'Ground (Fixed)':12,'Ground (Tracker)':16,'Roof (Ballasted)':8,'Roof (Standing Seam)':7,'Carport':12,'Other':10};
+const APP_PIPELINE={'Ground (Fixed)':'Ground Mount','Ground (Tracker)':'Ground Mount','Roof (Ballasted)':'Roof Mount','Roof (Standing Seam)':'Roof Mount','Carport':'Carport','Other':'Ground Mount'};
+const APP_TYPES=['Ground (Fixed)','Ground (Tracker)','Roof (Ballasted)','Roof (Standing Seam)','Carport','Other'];
+const STATES=['PA','NJ','NY','MD','DE','VA','OH','CT','MA','RI','NH','VT','ME','NC','SC','GA','FL','TX','CA','CO','IL','IN','MI','WI','MN','MO','Other'];
+const SREC_PROPS_PA=[1.0,0.972,0.924165,0.87633,0.828496,0.780661,0.737134,0.708908,0.665382,0.641464,0.613239,0.565188,0.524799,0.519217,0.493256,0.468594,0.445164,0.422906,0.401761,0.381673,0.362589,0.34446,0.327237,0.310875,0.295331,0.278216,0.242777,0.183607,0.187279,0.190745];
+const SREC_PROPS_DEFAULT=[...Array(30)].map((_,i)=>Math.max(0,1-i*0.05));
+
+// ── State ──────────────────────────────────────────────────────────────────
+let capOn=false,s1_acresManualMode=false,s1_acresManualVal=null;
+let psites=[],psActive=0,lastParams=null,step1Data={};
+let dealMode='ppa_purchase';
+let selectedIRR=null; // {target_irr, ppa_rate, ppa_esc_pct, savings, pct}
+let irrRows=[];
+
+// ── Deal change ────────────────────────────────────────────────────────────
+function onDealChange(){
+  dealMode=document.getElementById('s1_deal').value;
+  const L=dealMode==='lease';
+  document.getElementById('s1_utility_card').style.display=L?'none':'block';
+  document.getElementById('s1_lease_card').style.display=L?'block':'none';
+  document.getElementById('s1_lease_note_field').style.display=L?'flex':'none';
+  document.getElementById('irrBtnLabel').innerHTML=L?'Solve for Lease Rate':'Generate Pricing &amp; IRR Summary';
+  document.getElementById('irrBtn').className=L?'btn btn-green':'btn btn-teal';
+  if(L) document.getElementById('s1_itc_lease').value=document.getElementById('s1_itc').value;
+  updateLeaseProgramNote();
+}
+function onStateChange(){updateLeaseProgramNote();}
+function updateLeaseProgramNote(){
+  const s=v('s1_state');
+  const l=document.getElementById('s1_state_note_lbl');if(l)l.textContent=s;
+  const p=document.getElementById('s1_lease_program_note');if(p)p.textContent=`${s} community solar — rules from project knowledge`;
+}
+function v(id){return document.getElementById(id)?.value||'';}
+function vf(id,def=0){return parseFloat(v(id))||def;}
+function getAcres(){if(s1_acresManualMode)return s1_acresManualVal||0;const kw=vf('s1_kw'),app=v('s1_app'),d=APP_DENSITY[app];return(d&&kw>0)?kw/d:15;}
+function onAppChange(){updateComputed();}
+function onKwChange(){updateComputed();}
+function updateComputed(){
+  const app=v('s1_app'),kw=vf('s1_kw');
+  if(!s1_acresManualMode){const d=APP_DENSITY[app],a=(d&&kw>0)?kw/d:null;document.getElementById('s1_acres_display').textContent=a?a.toFixed(1):'—';document.getElementById('s1_acres_tag').textContent=a?`ac · auto (${d} kW/ac)`:'ac · set kW first';const ld=document.getElementById('s1_lease_acres_display');if(ld)ld.textContent=a?a.toFixed(1):'—';}
+  document.getElementById('s1_om_display').textContent='$'+(APP_OM[app]||10);
+}
+function toggleAcresManual(){s1_acresManualMode=!s1_acresManualMode;document.getElementById('s1_acres_auto').style.display=s1_acresManualMode?'none':'flex';document.getElementById('s1_acres_input').style.display=s1_acresManualMode?'block':'none';document.getElementById('s1_acres_lnk').textContent=s1_acresManualMode?'[auto]':'[override]';if(!s1_acresManualMode){s1_acresManualVal=null;updateComputed();}}
+function toggleCap1(){capOn=!capOn;document.getElementById('s1_ctgl').className='tgl'+(capOn?' on':'');const f=document.getElementById('s1_cfields');f.style.opacity=capOn?'1':'.4';f.style.pointerEvents=capOn?'auto':'none';}
+
+// ── Step nav ───────────────────────────────────────────────────────────────
+function goStep(n){document.querySelectorAll('.step-panel').forEach(p=>p.classList.remove('active'));document.getElementById('step'+n).classList.add('active');updateBar(n);window.scrollTo(0,0);}
+function updateBar(n){for(let i=1;i<=2;i++){document.getElementById('sn'+i).className='snum'+(i<n?' done':i===n?' active':'');document.getElementById('sl'+i).className='slbl'+(i<n?' done':i===n?' active':'');}document.getElementById('ln12').className='sline'+(n>1?' done':'');}
+
+// ── Validate ───────────────────────────────────────────────────────────────
+const REQ_PPA=[['s1_co','Company name'],['s1_poc','Contact'],['s1_site','Site name'],['s1_kw','System kW'],['s1_kwh','Annual kWh'],['s1_util','Utility company'],['s1_consump','Annual consumption']];
+const REQ_LEASE=[['s1_co','Company name'],['s1_poc','Contact'],['s1_site','Site name'],['s1_kw','System kW'],['s1_kwh','Annual kWh']];
+function validateStep1(){
+  const reqs=dealMode==='lease'?REQ_LEASE:REQ_PPA;
+  const emsg=document.getElementById('err1');
+  for(const[id,lbl]of reqs){if(!v(id).trim()){emsg.textContent=lbl+' is required.';emsg.className='emsg show';return false;}}
+  emsg.className='emsg';return true;
+}
+
+// ── JS IRR Engine ──────────────────────────────────────────────────────────
+function npv(rate,cfs){return cfs.reduce((a,c,t)=>a+c/Math.pow(1+rate,t),0);}
+
+function buildCfs(genYr1,ppaRate,ppaEsc,sysPrice,itcPct,rebate,omYr1,leaseYr1,srecYr1,srecProps,nYears,degrad,omEsc,leaseEsc){
+  const netEq=sysPrice*(1-itcPct/100)-rebate;
+  const cfs=[-netEq];
+  for(let t=1;t<=nYears;t++){
+    const i=t-1,gen=genYr1*Math.pow(1-degrad,i);
+    cfs.push(gen*ppaRate*Math.pow(1+ppaEsc,i)+(gen/1000)*srecYr1*(srecProps[i]||0)-omYr1*Math.pow(1+omEsc,i)-leaseYr1*Math.pow(1+leaseEsc,i));
+  }
+  return cfs;
+}
+
+function solvePpa(targetIrr,genYr1,ppaEsc,sysPrice,itcPct,rebate,omYr1,leaseYr1,srecYr1,srecProps,nYears,degrad,omEsc,leaseEsc){
+  let lo=0.04,hi=0.20;
+  for(let i=0;i<200;i++){const m=(lo+hi)/2;npv(targetIrr,buildCfs(genYr1,m,ppaEsc,sysPrice,itcPct,rebate,omYr1,leaseYr1,srecYr1,srecProps,nYears,degrad,omEsc,leaseEsc))>0?hi=m:lo=m;}
+  return(lo+hi)/2;
+}
+
+function calcSavings(ppaRate,ppaEsc,genYr1,utilRate,utilEsc,consump,ctYr1,degrad,nYears=25){
+  let savPpa=0,savCt=0,utilNoSolar=0;
+  for(let t=0;t<nYears;t++){
+    const gen=genYr1*Math.pow(1-degrad,t),uRate=utilRate*Math.pow(1+utilEsc,t),pRate=ppaRate*Math.pow(1+ppaEsc,t);
+    savPpa+=gen*(uRate-pRate);savCt+=ctYr1*Math.pow(1+utilEsc,t);utilNoSolar+=consump*uRate;
+  }
+  return{savPpa:Math.round(savPpa),savCt:Math.round(savCt),total:Math.round(savPpa+savCt),utilNoSolar:Math.round(utilNoSolar),pct:((savPpa+savCt)/utilNoSolar*100)};
+}
+
+function runIRRAnalysis(){
+  if(!validateStep1())return;
+
+  const btn=document.getElementById('irrBtn');
+  btn.disabled=true;
+  document.getElementById('irrPanelSpinner').style.display='flex';
+  document.getElementById('irrPanel').className='irr-panel visible';
+  document.getElementById('selHint').className='sel-hint';
+
+  setTimeout(()=>{
+    try{ computeAndRender(); }
+    catch(e){ console.error(e); }
+    btn.disabled=false;
+    document.getElementById('irrPanelSpinner').style.display='none';
+  },10);
+}
+
+function computeAndRender(){
+  const kw=vf('s1_kw'),genYr1=vf('s1_kwh'),cpw=vf('s1_cpw',3),state=v('s1_state');
+  const itcPct=dealMode==='lease'?vf('s1_itc_lease',30):vf('s1_itc',30);
+  const rebate=dealMode==='lease'?0:vf('s1_rebate');
+  const srecYr1=vf('s1_srec',0);
+  const utilRate=vf('s1_rate',0.114),consump=vf('s1_consump',genYr1/0.3);
+  const acres=getAcres();
+  const sysPrice=kw*cpw*1000;
+  const srecProps=state==='PA'?SREC_PROPS_PA:SREC_PROPS_DEFAULT;
+
+  // Model constants (from Investment Model — degrad 0.5%/yr, lease esc 2%/yr, life 30yr)
+  const degrad=0.005,omEsc=0.02,leaseEsc=0.02,nYears=30;
+  const ppaEsc=0.02; // 2%/yr
+  const omYr1=(APP_OM[v('s1_app')]||12)*kw;
+  const leaseYr1=acres*2500;
+  const utilEsc=0.03;
+  const ppaTermDisplay=25;
+
+  // Cap/trans (customer savings only, not in developer IRR)
+  const capKw=capOn?vf('s1_cap'):0,transKw=capOn?vf('s1_trans'):0;
+  const ctYr1=capKw*60*365/1000+transKw*18;
+
+  const targets=[0.10,0.11,0.12,0.14];
+  irrRows=targets.map(tgt=>{
+    const ppa=solvePpa(tgt,genYr1,ppaEsc,sysPrice,itcPct,rebate,omYr1,leaseYr1,srecYr1,srecProps,nYears,degrad,omEsc,leaseEsc);
+    const sav=calcSavings(ppa,ppaEsc,genYr1,utilRate,utilEsc,consump,ctYr1,degrad,ppaTermDisplay);
+    return{tgt,ppa,ppaEsc,sav};
+  });
+
+  const utilNoSolar=irrRows[0].sav.utilNoSolar;
+  step1Data=buildStep1Params();
+
+  // Render header
+  document.getElementById('irrPanelTitle').textContent='Pricing & IRR Summary — '+v('s1_co');
+  document.getElementById('irrPanelSub').textContent=kw.toLocaleString()+' kW DC · '+v('s1_util')+' · PA SREC $'+srecYr1.toFixed(2)+'/MWh';
+
+  // Assumptions strip
+  document.getElementById('irrAssumptions').innerHTML=`
+    <div class="irr-assumption">ITC <strong>${itcPct.toFixed(0)}%</strong></div>
+    <div class="irr-assumption">SREC <strong>$${srecYr1.toFixed(2)}/MWh</strong></div>
+    <div class="irr-assumption">Utility esc <strong>3%/yr</strong></div>
+    <div class="irr-assumption">Solar degrad <strong>0.50%/yr</strong></div>
+    <div class="irr-assumption">PPA esc <strong>2%/yr</strong></div>
+    <div class="irr-assumption">Term <strong>25 yrs</strong></div>
+    ${ctYr1>0?`<div class="irr-assumption">Cap/Trans yr1 <strong>$${Math.round(ctYr1).toLocaleString()} est.</strong></div>`:''}
+  `;
+
+  // Table rows
+  document.getElementById('irrTableBody').innerHTML=irrRows.map((r,idx)=>{
+    const vs=(utilRate-r.ppa)*100;
+    const pctClass=r.sav.pct>=10?'pct-hi':r.sav.pct>=6?'pct-mid':'pct-lo';
+    const vsStr=vs>=0?`+${vs.toFixed(2)}¢`:`${vs.toFixed(2)}¢`;
+    const vsClass=vs>=0?'pos':'neg';
+    return`<tr class="irr-row${idx===0?' irr-selected':''}" onclick="selectRow(${idx})" id="irrRow${idx}">
+      <td><span class="irr-badge">${(r.tgt*100).toFixed(0)}%</span></td>
+      <td><div class="ppa-cell">$${r.ppa.toFixed(4)}/kWh <span class="${vsClass}" style="font-size:11px;font-weight:400;">(${vsStr} vs utility)</span></div><div class="esc-cell">2.0%/yr escalator</div></td>
+      <td class="r ${r.sav.savPpa>=0?'pos':'neg'}">$${Math.abs(r.sav.savPpa).toLocaleString()}${r.sav.savPpa<0?' (net cost)':''}</td>
+      <td class="r pos">${ctYr1>0?'$'+r.sav.savCt.toLocaleString():'—'}</td>
+      <td class="r" style="font-weight:600;${r.sav.total>=0?'color:#166534':'color:#B91C1C'}">$${Math.abs(r.sav.total).toLocaleString()}</td>
+      <td class="r"><span class="pct-pill ${pctClass}">${r.sav.pct.toFixed(1)}%</span></td>
+    </tr>`;
+  }).join('');
+
+  document.getElementById('irrFooter').innerHTML=`25-yr utility bill without solar: <strong>$${utilNoSolar.toLocaleString()}</strong> &nbsp;·&nbsp; % reduction = total savings ÷ baseline &nbsp;·&nbsp; ${ctYr1>0?'Cap/trans confirmed on full proposal run &nbsp;·&nbsp;':''}Green row = recommended`;
+  document.getElementById('selHint').className='sel-hint show';
+
+  // Auto-select 10% row
+  selectRow(0);
+}
+
+function selectRow(idx){
+  irrRows.forEach((_,i)=>{
+    const row=document.getElementById('irrRow'+i);
+    if(row) row.className='irr-row'+(i===idx?' irr-selected':'');
+    row?.querySelector('.irr-badge')?.classList[i===idx?'add':'remove']('irr-selected');
+  });
+  selectedIRR=irrRows[idx];
+  document.getElementById('continueBtn').disabled=false;
+}
+
+// ── Go to Proposal Details ──────────────────────────────────────────────────
+function goToProposalDetails(){
+  if(!selectedIRR){alert('Please run the IRR analysis and select a target first.');return;}
+  if(!validateStep1())return;
+
+  step1Data=buildStep1Params();
+  const p=step1Data,s=p.sites[0],L=dealMode==='lease';
+
+  // Populate company fields
+  document.getElementById('p_co').value=p.company_name||'';
+  document.getElementById('p_abbr').value=p.abbreviation||'';
+  document.getElementById('p_poc').value=p.prepared_for||'';
+
+  // Summary strip
+  const sav=selectedIRR.sav;
+  document.getElementById('summaryStripRow').innerHTML=`
+    <div class="summary-kv"><strong>IRR Target</strong> ${(selectedIRR.tgt*100).toFixed(0)}%</div>
+    <div class="summary-kv"><strong>PPA Rate</strong> $${selectedIRR.ppa.toFixed(4)}/kWh</div>
+    <div class="summary-kv"><strong>Escalator</strong> 2.0%/yr</div>
+    <div class="summary-kv"><strong>ITC</strong> ${String(s.itc_pct||30)}%</div>
+    <div class="summary-kv"><strong>25-yr Savings</strong> $${sav.total.toLocaleString()}</div>
+    <div class="summary-kv"><strong>Cost Reduction</strong> ${sav.pct.toFixed(1)}%</div>
+  `;
+  document.getElementById('summaryStrip').className='summary-strip visible';
+
+  // Build site panel
+  psites=[{...s,deal_structure:dealMode,ppa_rate:String(selectedIRR.ppa.toFixed(5)),
+    ppa_escalator:'2.0',ppa_term:'25',utility_escalator:'3.0',
+    bonus_dep_pct:'100',client_tax_rate:'0.26',
+    om_per_kw:String(s.om_per_kw||12),system_kw:String(s.system_kw||''),
+    annual_kwh:String(s.annual_kwh||''),cost_per_watt:String(s.cost_per_watt||''),
+    utility_rate:String(s.utility_rate||''),annual_consumption:String(s.annual_consumption||''),
+    itc_pct:String(s.itc_pct||30),rebate:String(s.rebate||0),cash_grants:'0',
+    include_cap_trans:s.include_cap_trans||false,
+    capacity_tag:String(s.capacity_tag||0),transmission_tag:String(s.transmission_tag||0),
+    lease_rate_per_acre:'0',lease_escalator:'1.0',lease_term:'20',
+    target_install_date:'',community_solar_market:s.community_solar_market||''}];
+  psActive=0;renderPSites();
+  goStep(2);
+}
+
+// ── Build Step 1 Params ────────────────────────────────────────────────────
+function buildStep1Params(){
+  const kw=vf('s1_kw'),appType=v('s1_app'),acres=getAcres(),state=v('s1_state'),L=dealMode==='lease';
+  const itc=L?vf('s1_itc_lease',30):vf('s1_itc',30);
+  const rebate=L?0:vf('s1_rebate');
+  return{deal_structure:dealMode,company_name:v('s1_co').trim(),abbreviation:v('s1_abbr').trim(),prepared_for:v('s1_poc').trim(),sites:[{
+    name:v('s1_site').trim(),address:v('s1_addr').trim(),utility:L?'':v('s1_util').trim(),
+    application_type:appType,system_kw:kw,annual_kwh:vf('s1_kwh'),cost_per_watt:vf('s1_cpw',3),
+    state,utility_company:L?'':v('s1_util').trim(),utility_rate:L?0:vf('s1_rate'),
+    annual_consumption:L?0:vf('s1_consump'),itc_pct:itc,rebate,cash_grants:vf('s1_grants')||0,
+    acres:parseFloat(acres.toFixed(2)),include_cap_trans:L?false:capOn,
+    capacity_tag:L?0:vf('s1_cap'),transmission_tag:L?0:vf('s1_trans'),
+    om_per_kw:APP_OM[appType]||12,bonus_dep_pct:100,client_tax_rate:0.26,
+    ppa_escalator:2.0,ppa_term:25,utility_escalator:3.0,
+    ...(L&&{lease_escalator:vf('s1_lease_esc',1),lease_term:vf('s1_lease_term',20),community_solar_market:state})
+  }]};
+}
+
+// ── Site panels ─────────────────────────────────────────────────────────────
+function defPS(){return{deal_structure:dealMode,name:'',address:'',utility:'',system_kw:'',annual_kwh:'',cost_per_watt:'3.00',application_type:'Ground (Fixed)',state:'PA',target_install_date:'',utility_company:'',utility_rate:'0.114',annual_consumption:'',utility_escalator:'3.0',include_cap_trans:false,capacity_tag:'0',transmission_tag:'0',ppa_rate:'',lease_rate_per_acre:'0',ppa_escalator:'2.0',lease_escalator:'1.0',ppa_term:'25',lease_term:'20',itc_pct:'30',bonus_dep_pct:'100',client_tax_rate:'0.26',rebate:'0',cash_grants:'0',om_per_kw:'12',community_solar_market:''};}
+function addPSite(){savePanels();psites.push(defPS());psActive=psites.length-1;renderPSites();}
+function rmPSite(i){if(psites.length<=1)return;savePanels();psites.splice(i,1);if(psActive>=psites.length)psActive=psites.length-1;renderPSites();}
+function swPTab(i){savePanels();psActive=i;renderPSites();}
+function tglCapP(i){savePanels();psites[i].include_cap_trans=!psites[i].include_cap_trans;renderPSites();}
+function appTypeChangedP(i,t){savePanels();psites[i].application_type=t;psites[i].om_per_kw=String(APP_OM[t]||10);renderPSites();}
+function savePanels(){const p=document.querySelector('#p_panels .panel.active');if(!p)return;const i=+p.dataset.i,s=psites[i];p.querySelectorAll('[data-k]').forEach(el=>{s[el.dataset.k]=el.value;});}
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+
+function renderPSites(){
+  const L=dealMode==='lease';
+  document.getElementById('p_tabs').innerHTML=psites.map((s,i)=>`<div class="tab${i===psActive?' active':''}" onclick="swPTab(${i})">${esc(s.name)||'Site #'+(i+1)}</div>`).join('');
+  document.getElementById('p_panels').innerHTML=psites.map((s,i)=>`<div class="panel${i===psActive?' active':''}" data-i="${i}">
+    ${i>0?`<div style="display:flex;justify-content:flex-end;margin-bottom:.5rem"><button class="btn-sm btn-danger" onclick="rmPSite(${i})">Remove site</button></div>`:''}
+    <div class="sub">Site Info</div>
+    <div class="g3" style="margin-bottom:.9rem">
+      <div class="field"><label>Site name *</label><input data-k="name" value="${esc(s.name)}" oninput="psites[${i}].name=this.value;renderPTabs()"></div>
+      <div class="field"><label>Full address</label><input data-k="address" value="${esc(s.address)}"></div>
+      <div class="field"><label>Utility</label><input data-k="utility" value="${esc(s.utility)}"></div>
+    </div>
+    <div class="sub">System Specs</div>
+    <div class="g3" style="margin-bottom:.9rem">
+      <div class="field"><label>System kW DC *</label><input data-k="system_kw" type="number" value="${esc(s.system_kw)}"></div>
+      <div class="field"><label>Annual kWh *</label><input data-k="annual_kwh" type="number" value="${esc(s.annual_kwh)}"></div>
+      <div class="field"><label>$/W *</label><input data-k="cost_per_watt" type="number" step="0.01" value="${esc(s.cost_per_watt)}"></div>
+      <div class="field"><label>Application type</label><select data-k="application_type" onchange="appTypeChangedP(${i},this.value)">${APP_TYPES.map(a=>`<option${a===s.application_type?' selected':''}>${esc(a)}</option>`).join('')}</select></div>
+      <div class="field"><label>State</label><select data-k="state">${STATES.map(st=>`<option${st===s.state?' selected':''}>${st}</option>`).join('')}</select></div>
+      <div class="field"><label>Target install date</label><input data-k="target_install_date" value="${esc(s.target_install_date)}" placeholder="Q4 2026 (auto if blank)"></div>
+    </div>
+    ${L?`
+    <div class="sub">Community Solar</div>
+    <div class="g3" style="margin-bottom:.9rem">
+      <div class="field"><label>Market</label><input data-k="community_solar_market" value="${esc(s.community_solar_market||s.state)}"></div>
+      <div class="field"><label>Lease rate $/acre/yr *</label><input data-k="lease_rate_per_acre" type="number" step="50" value="${esc(s.lease_rate_per_acre)}"></div>
+      <div class="field"><label>Lease escalator %/yr</label><input data-k="lease_escalator" type="number" step="0.5" value="${esc(s.lease_escalator)}"></div>
+      <div class="field"><label>Lease term yrs</label><input data-k="lease_term" type="number" value="${esc(s.lease_term)}"></div>
+    </div>
+    `:`
+    <div class="sub">Utility &amp; Customer Data</div>
+    <div class="g3" style="margin-bottom:.9rem">
+      <div class="field"><label>Utility company *</label><input data-k="utility_company" value="${esc(s.utility_company)}"></div>
+      <div class="field"><label>Utility rate $/kWh *</label><input data-k="utility_rate" type="number" step="0.001" value="${esc(s.utility_rate)}"></div>
+      <div class="field"><label>Annual consumption kWh *</label><input data-k="annual_consumption" type="number" value="${esc(s.annual_consumption)}"></div>
+      <div class="field"><label>Utility escalator %/yr</label><input data-k="utility_escalator" type="number" step="0.1" value="${esc(s.utility_escalator)}"></div>
+      <div class="field">
+        <div class="toggle-row" style="margin-bottom:5px"><div class="tgl${s.include_cap_trans?' on':''}" onclick="tglCapP(${i})"></div><span class="toggle-label">Cap &amp; transmission</span></div>
+        <div class="fe-note" style="margin-bottom:5px">Met-Ed · Penelec · West Penn Power</div>
+        <div style="${s.include_cap_trans?'':'opacity:.4;pointer-events:none;'}display:grid;grid-template-columns:1fr 1fr;gap:8px">
+          <div class="field"><label>Capacity tag kW</label><input data-k="capacity_tag" type="number" value="${esc(s.capacity_tag)}"></div>
+          <div class="field"><label>Trans tag kW</label><input data-k="transmission_tag" type="number" value="${esc(s.transmission_tag||'0')}"></div>
+        </div>
+      </div>
+    </div>
+    <div class="sub">PPA Terms</div>
+    <div class="g3" style="margin-bottom:.9rem">
+      <div class="field"><label>PPA rate $/kWh *</label><input data-k="ppa_rate" type="number" step="0.0001" value="${esc(s.ppa_rate)}" placeholder="from IRR summary"></div>
+      <div class="field"><label>Escalator %/yr</label><input data-k="ppa_escalator" type="number" step="0.1" value="${esc(s.ppa_escalator)}"></div>
+      <div class="field"><label>Term yrs</label><input data-k="ppa_term" type="number" value="${esc(s.ppa_term)}"></div>
+    </div>
+    `}
+    <div class="sub">Incentives &amp; Financials</div>
+    <div class="g3">
+      <div class="field"><label>ITC %</label><input data-k="itc_pct" type="number" value="${esc(s.itc_pct)}"></div>
+      <div class="field"><label>Bonus dep %</label><input data-k="bonus_dep_pct" type="number" value="${esc(s.bonus_dep_pct)}"></div>
+      <div class="field"><label>Client tax rate</label><input data-k="client_tax_rate" type="number" step="0.01" value="${esc(s.client_tax_rate)}"></div>
+      ${L?'':`<div class="field"><label>Utility rebate $</label><input data-k="rebate" type="number" value="${esc(s.rebate)}"></div>
+      <div class="field"><label>Cash grants $</label><input data-k="cash_grants" type="number" value="${esc(s.cash_grants)}"></div>`}
+      <div class="field"><label>O&amp;M $/kW/yr</label><input data-k="om_per_kw" type="number" value="${esc(s.om_per_kw)}"></div>
+    </div>
+  </div>`).join('');
+}
+function renderPTabs(){document.getElementById('p_tabs').innerHTML=psites.map((s,i)=>`<div class="tab${i===psActive?' active':''}" onclick="swPTab(${i})">${esc(s.name)||'Site #'+(i+1)}</div>`).join('');}
+
+// ── Generate Proposal ───────────────────────────────────────────────────────
+function generateProposal(){
+  savePanels();
+  const co=document.getElementById('p_co').value.trim(),poc=document.getElementById('p_poc').value.trim();
+  const emsg=document.getElementById('err2');
+  if(!co){emsg.textContent='Company name required.';emsg.className='emsg show';return;}
+  if(!poc){emsg.textContent='Contact required.';emsg.className='emsg show';return;}
+  emsg.className='emsg';
+
+  const nums=['system_kw','annual_kwh','cost_per_watt','ppa_rate','lease_rate_per_acre','ppa_escalator','lease_escalator','ppa_term','lease_term','utility_rate','annual_consumption','utility_escalator','capacity_tag','transmission_tag','itc_pct','bonus_dep_pct','om_per_kw','rebate','cash_grants'];
+  lastParams={deal_structure:dealMode,company_name:co,abbreviation:document.getElementById('p_abbr').value.trim(),prepared_for:poc,sites:psites.map(s=>{const o={};Object.keys(s).forEach(k=>{if(k==='include_cap_trans')o[k]=s[k];else if(k==='client_tax_rate')o[k]=parseFloat(s[k])||0.26;else if(k==='application_type')o[k]=APP_PIPELINE[s[k]]||'Ground Mount';else if(nums.includes(k))o[k]=parseFloat(s[k])||0;else o[k]=s[k];});if(!o.target_install_date)delete o.target_install_date;return o;})};
+
+  const prompt=`Run the CRP Pricing & Proposal pipeline now — call generate_proposal() directly, copy all outputs to /mnt/user-data/outputs/, and present download links when done.\n\`\`\`json\n${JSON.stringify(lastParams,null,2)}\n\`\`\``;
+
+  if(typeof sendPrompt==='function'){
+    sendPrompt(prompt);
+    document.getElementById('genStatus').className='gen-status show';
+  } else {
+    navigator.clipboard.writeText(prompt).then(()=>{
+      document.getElementById('genStatus').textContent='✓ Prompt copied — paste into Claude to run the pipeline.';
+      document.getElementById('genStatus').className='gen-status show';
+    });
+  }
+}
+
+function startOver(){
+  capOn=false;s1_acresManualMode=false;s1_acresManualVal=null;psites=[];psActive=0;lastParams=null;step1Data={};dealMode='ppa_purchase';selectedIRR=null;irrRows=[];
+  document.getElementById('s1_deal').value='ppa_purchase';onDealChange();
+  document.getElementById('s1_ctgl').className='tgl';
+  document.getElementById('s1_cfields').style.opacity='.4';document.getElementById('s1_cfields').style.pointerEvents='none';
+  document.getElementById('s1_acres_auto').style.display='flex';document.getElementById('s1_acres_input').style.display='none';
+  document.getElementById('s1_acres_lnk').textContent='[override]';
+  document.getElementById('irrPanel').className='irr-panel';
+  document.getElementById('continueBtn').disabled=true;
+  document.getElementById('summaryStrip').className='summary-strip';
+  document.getElementById('genStatus').className='gen-status';
+  ['s1_co','s1_abbr','s1_poc','s1_site','s1_addr','s1_kw','s1_kwh','s1_consump'].forEach(id=>document.getElementById(id).value='');
+  document.getElementById('s1_cpw').value='3.00';document.getElementById('s1_rate').value='0.114';
+  document.getElementById('s1_itc').value='30';document.getElementById('s1_rebate').value='0';
+  document.getElementById('s1_srec').value='22.50';document.getElementById('s1_cap').value='0';document.getElementById('s1_trans').value='0';
+  document.getElementById('s1_app').value='Ground (Fixed)';updateComputed();goStep(1);
+}
+
+updateComputed();
+</script>
+
+</body></html>
