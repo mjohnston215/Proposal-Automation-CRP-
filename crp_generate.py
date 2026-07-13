@@ -34,6 +34,39 @@ def _norm(s):
     return str(s or "").strip().lower()
 
 
+# Safe defaults for PPA/Purchase site fields the pipeline hard-requires.
+# The UI already supplies these; this guards JSON submissions and partial inputs.
+PPA_SITE_DEFAULTS = {
+    "utility_escalator": 3.0,
+    "ppa_escalator": 2.0,
+    "ppa_rate": 0.0,          # solved/overridden by IRR engine when 0
+    "annual_consumption": None,  # falls back to annual_kwh below
+    "utility_rate": 0.114,
+    "itc_pct": 30,
+    "bonus_dep_pct": 100,
+    "client_tax_rate": 0.26,
+    "om_per_kw": 12,
+    "rebate": 0,
+    "cash_grants": 0,
+    "other_incentives": 0,
+    "capacity_tag": 0,
+    "transmission_tag": 0,
+    "include_cap_trans": False,
+}
+
+
+def _fill_ppa_defaults(params):
+    """Ensure every PPA/Purchase site has the fields the pipeline requires."""
+    for site in params.get("sites", []):
+        for k, v in PPA_SITE_DEFAULTS.items():
+            if k not in site or site[k] in (None, ""):
+                if k == "annual_consumption":
+                    site[k] = site.get("annual_kwh")
+                else:
+                    site[k] = v
+    return params
+
+
 def _copy_out(paths):
     os.makedirs(OUTPUTS, exist_ok=True)
     out = []
@@ -55,6 +88,7 @@ def generate(params):
 
     if ds in PPA_ALIASES:
         import crp_pipeline
+        params = _fill_ppa_defaults(params)
         res = crp_pipeline.generate_proposal(params)
         produced = [res.get("proposal_docx")] + list(res.get("financials", []))
         outs = _copy_out(produced)
