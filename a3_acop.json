@@ -1,0 +1,1319 @@
+[
+ {
+  "id": "U132",
+  "rate_class": "Large Load Delivery Class (>400 kW to 1,000 kW, <69 kV), Rate RDS delivery + Rate BESH hourly supply",
+  "schedule": "ComEd Ill. C.C. No.10: Rate RDS (Large Load Delivery Class) with Rate BESH - Basic Electric Service Hourly Pricing",
+  "threshold_note": "Delivery class set by highest 30-min demand in prior 12 months: Medium Load >100-400 kW, Large Load >400-1,000 kW, Very Large Load >1,000-10,000 kW. 634 kW = Large Load. The 1-5 GWh band (~254-1,268 kW at 45% LF) spans Medium, Large and Very Large Load; delivery per-kWh charges are nearly identical across these (IEDT 0.124; EE 0.876 for Medium/Large vs 0.482 'Large N' group for Very Large Load). All customers >=100 kW are in the Competitively Declared Customer Group: no fixed-price Rate BES; utility supply is Rate BESH (hourly) only.",
+  "supply_type": "hourly",
+  "components": [
+   {
+    "name": "Rate BES Electricity Supply Charge (PEC), Demand Non-Electric Space Heating group, nonsummer - proxy: fixed BES not available >=100 kW",
+    "kind": "supply",
+    "c_kwh": 8.47,
+    "effective": "Oct 2026-May 2027 billing periods (Info Sheet No.1, eff. 2026-09-19)",
+    "source_url": "https://www.comed.com/cdn/assets/v3/assets/blt3ebb3fed6084be2a/blt86ebee5fe6ed02f8/6aec8aa9e554d55e1f15bab1/2026_Ratebook.pdf"
+   },
+   {
+    "name": "Transmission Services Charge (Rate BESH PJM Services Charge)",
+    "kind": "transmission",
+    "c_kwh": 1.075,
+    "effective": "Oct-Dec 2026 billing periods (Info Sheet No.5)",
+    "source_url": "https://www.comed.com/cdn/assets/v3/assets/blt3ebb3fed6084be2a/blt86ebee5fe6ed02f8/6aec8aa9e554d55e1f15bab1/2026_Ratebook.pdf"
+   },
+   {
+    "name": "Illinois Electricity Distribution Tax charge (IEDT), Large Load class",
+    "kind": "distribution",
+    "c_kwh": 0.124,
+    "effective": "2026 (Info Sheet No.64.5)",
+    "source_url": "https://www.comed.com/cdn/assets/v3/assets/blt3ebb3fed6084be2a/blt86ebee5fe6ed02f8/6aec8aa9e554d55e1f15bab1/2026_Ratebook.pdf"
+   },
+   {
+    "name": "Rider EEPP Energy Efficiency Programs - Small N&L group (incl. Large Load)",
+    "kind": "rider",
+    "c_kwh": 0.876,
+    "effective": "Jan-Dec 2026 (Info Sheet No.38)",
+    "source_url": "https://www.comed.com/cdn/assets/v3/assets/blt3ebb3fed6084be2a/blt86ebee5fe6ed02f8/6aec8aa9e554d55e1f15bab1/2026_Ratebook.pdf"
+   },
+   {
+    "name": "Rider REA Renewable Portfolio Standard",
+    "kind": "rider",
+    "c_kwh": 0.516,
+    "effective": "Sep 2026-May 2027 (Info Sheet No.36)",
+    "source_url": "https://www.comed.com/cdn/assets/v3/assets/blt3ebb3fed6084be2a/blt86ebee5fe6ed02f8/6aec8aa9e554d55e1f15bab1/2026_Ratebook.pdf"
+   },
+   {
+    "name": "Rider ZEA Zero Emission Standard (nonresidential)",
+    "kind": "rider",
+    "c_kwh": 0.069,
+    "effective": "Sep 2026-May 2027 (Info Sheet No.37)",
+    "source_url": "https://www.comed.com/cdn/assets/v3/assets/blt3ebb3fed6084be2a/blt86ebee5fe6ed02f8/6aec8aa9e554d55e1f15bab1/2026_Ratebook.pdf"
+   },
+   {
+    "name": "Rider CFRA Carbon-Free Resource Adjustment (credit; Dec 2026 base, monthly reconciliation factor TBD)",
+    "kind": "rider",
+    "c_kwh": -1.148,
+    "effective": "Dec 2026 billing period (Info Sheet No.36.1)",
+    "source_url": "https://www.comed.com/cdn/assets/v3/assets/blt3ebb3fed6084be2a/blt86ebee5fe6ed02f8/6aec8aa9e554d55e1f15bab1/2026_Ratebook.pdf"
+   },
+   {
+    "name": "Rider ETAC Energy Transition Assistance Charge",
+    "kind": "rider",
+    "c_kwh": 0.084,
+    "effective": "Jan-Dec 2026 (Info Sheet No.39)",
+    "source_url": "https://www.comed.com/cdn/assets/v3/assets/blt3ebb3fed6084be2a/blt86ebee5fe6ed02f8/6aec8aa9e554d55e1f15bab1/2026_Ratebook.pdf"
+   },
+   {
+    "name": "Rider ECR Environmental Cost Recovery",
+    "kind": "rider",
+    "c_kwh": 0.007,
+    "effective": "Aug-Dec 2026 (Info Sheet No.8)",
+    "source_url": "https://www.comed.com/cdn/assets/v3/assets/blt3ebb3fed6084be2a/blt86ebee5fe6ed02f8/6aec8aa9e554d55e1f15bab1/2026_Ratebook.pdf"
+   },
+   {
+    "name": "Rider CTS Coal to Solar Adjustment",
+    "kind": "rider",
+    "c_kwh": 0.008,
+    "effective": "Oct 2026-Mar 2027 (Info Sheet No.63)",
+    "source_url": "https://www.comed.com/cdn/assets/v3/assets/blt3ebb3fed6084be2a/blt86ebee5fe6ed02f8/6aec8aa9e554d55e1f15bab1/2026_Ratebook.pdf"
+   }
+  ],
+  "acop_c_kwh": 10.081,
+  "acop_prior_c_kwh": 9.943,
+  "prior_note": "Sep 2026 billing period, same method: Demand Non-ESH summer PEC 8.813 + BESH PSC 1.073 + IEDT 0.124 + EE 0.876 + REA 0.516 + ZEA 0.069 + CFRA total -1.628 (incl. Sep reconciliation) + ETAC 0.084 + ECR 0.007 + CTSA 0.009.",
+  "demand_charges_note": "Excluded from ACOP: Large Load customer charge $145.77/mo, standard metering $11.88/mo, secondary Distribution Facilities Charge $12.47/kW (2026, plus Rider DSPR/other adjustments) - ComEd non-residential distribution is billed per kW, not per kWh; BESH capacity charge $10.10121/kW-month of capacity PLC (Sep 2026-May 2027). Rider DSPR reconciliation (0.1391% Nov-Dec 2026) applies as a % of base delivery charges.",
+  "effective_date": "2026-12-01 (Dec 2026 billing period; ComEd Ratebook info sheets as revised through Oct 2026)",
+  "notes": "Supply method: customer is >=100 kW so ComEd offers no fixed-price supply (Rate BESH hourly only). Per the brief, supply uses the closest fixed default price for the nearest smaller class: Rate BES Purchased Electricity Charge for the 'Demand Non-Electric Space Heating' group (<=100 kW demand customers), nonsummer 8.470 c/kWh (summer Jun-Sep 8.867); a 4-summer/8-nonsummer annualized value is 8.602. Excludes the monthly Purchased Electricity Adjustment (Nov 2026 +3.758, Oct -1.551; Dec not yet set). Transmission uses the actual BESH per-kWh PJM Services Charge 1.075 (the BES-group PSC would be 1.672). Hourly alternative for reference: 12-month (Dec 2025-Nov 2026) simple average of ComEd's published real-time hourly prices (hourlypricing.comed.com API) = 4.060 c/kWh energy; BESH supply per kWh would be ~4.060 + MPCC 0.226 + HPEA (monthly, Nov 2026 +1.193) + PSC 1.075, i.e. an hourly-based ACOP of roughly 4.06+0.226+1.075+0.536(riders net) = ~5.9 c/kWh excluding capacity (capacity is a $/kW PLC charge). The fixed-proxy supply (8.470) embeds capacity cost that a BESH customer instead pays per kW of PLC, so the ACOP here overstates what solar avoids for a true BESH customer by roughly the capacity component. CFRA credit varies monthly (Nov 2026 total -2.503, Oct -0.115); Dec base -1.148 used. EE and ETAC values reset Jan 2027. No block-tiered per-kWh charges apply (marginal = average for the per-kWh items used).",
+  "confidence": "Medium",
+  "sources": [
+   [
+    "ComEd 2026 Schedule of Rates (Ill. C.C. No.10) incl. Informational Sheets 1-64",
+    "https://www.comed.com/cdn/assets/v3/assets/blt3ebb3fed6084be2a/blt86ebee5fe6ed02f8/6aec8aa9e554d55e1f15bab1/2026_Ratebook.pdf"
+   ],
+   [
+    "ComEd Hourly Pricing price feed (5-minute/hourly real-time prices)",
+    "https://hourlypricing.comed.com/live-prices"
+   ],
+   [
+    "ICC Plug In Illinois - ComEd Price to Compare",
+    "https://plugin.illinois.gov/understanding-the-price-to-compare/price-to-compare-comed.html"
+   ]
+  ],
+  "class_ladder": [
+   {
+    "class": "Watt-Hour Delivery Class (nonres, no demand meter)",
+    "min_kw": null,
+    "max_kw": 100,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "<69 kV",
+    "fixed_default_supply_max_kw": 100
+   },
+   {
+    "class": "Small Load",
+    "min_kw": null,
+    "max_kw": 100,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "<69 kV",
+    "fixed_default_supply_max_kw": 100
+   },
+   {
+    "class": "Medium Load",
+    "min_kw": 100,
+    "max_kw": 400,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "<69 kV",
+    "fixed_default_supply_max_kw": 100
+   },
+   {
+    "class": "Large Load",
+    "min_kw": 400,
+    "max_kw": 1000,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "<69 kV",
+    "fixed_default_supply_max_kw": 100
+   },
+   {
+    "class": "Very Large Load",
+    "min_kw": 1000,
+    "max_kw": 10000,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "<69 kV",
+    "fixed_default_supply_max_kw": 100
+   },
+   {
+    "class": "Extra Large Load",
+    "min_kw": 10000,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "<69 kV",
+    "fixed_default_supply_max_kw": 100
+   },
+   {
+    "class": "High Voltage",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": ">=69 kV",
+    "fixed_default_supply_max_kw": 100
+   }
+  ]
+ },
+ {
+  "id": "U133",
+  "rate_class": "DS-3 General Delivery Service (150-1,000 kW), Secondary, with Rider HSS hourly supply",
+  "schedule": "Ameren Illinois Ill. C.C. No.1 Rate DS-3 + Rider HSS (Hourly Supply Service)",
+  "threshold_note": "DS-3: max monthly demand >=150 kW (in 2+ of 12 prior-year billing periods) and <1,000 kW; DS-4 >=1,000 kW. 634 kW = DS-3. The 1-5 GWh band at 45% LF (~254-1,268 kW) also reaches DS-4 above ~1,000 kW (DS-4 EE 0.178 vs DS-3 0.370). DS-3 tariff: if the customer takes power from Ameren it is furnished under Rider HSS (hourly) - no fixed-price BGS option.",
+  "supply_type": "hourly",
+  "components": [
+   {
+    "name": "Rider BGS-2 Retail Purchased Electricity Charge, Secondary, non-summer - proxy (DS-3 can only take Rider HSS hourly)",
+    "kind": "supply",
+    "c_kwh": 7.266,
+    "effective": "Dec 2026 (PER prices eff. Oct 2026)",
+    "source_url": "https://www.ameren.com/-/media/rates/illinois/residential/electric-rates/historical-retail-2016-to-present/2026/aiifhss1226.ashx"
+   },
+   {
+    "name": "Supply Cost Adjustment (BGS-2 secondary, incl. EUA supply factor 0.014)",
+    "kind": "supply",
+    "c_kwh": 0.129,
+    "effective": "Dec 2026",
+    "source_url": "https://www.ameren.com/-/media/rates/illinois/residential/electric-rates/historical-retail-2016-to-present/2026/aiifhss1226.ashx"
+   },
+   {
+    "name": "Rider EE - Medium Non-Residential DS-3",
+    "kind": "rider",
+    "c_kwh": 0.37,
+    "effective": "Jan-Dec 2026",
+    "source_url": "https://www.ameren.com/-/media/rates/illinois/residential/electric-rates/other-charges/aielhsrdee.ashx"
+   },
+   {
+    "name": "Rider REA Renewable Energy Adjustment (all customers)",
+    "kind": "rider",
+    "c_kwh": 0.47,
+    "effective": "Sep 2026",
+    "source_url": "https://www.ameren.com/-/media/rates/illinois/residential/electric-rates/other-charges/aielifrdrea.ashx"
+   },
+   {
+    "name": "Rider ETAC Energy Transition Assistance Charge (latest posted info sheet: 2025 value)",
+    "kind": "rider",
+    "c_kwh": 0.072,
+    "effective": "Jan 2025 (2026 update not posted)",
+    "source_url": "https://www.ameren.com/-/media/rates/illinois/residential/electric-rates/other-charges/aielifrdetac.ashx"
+   },
+   {
+    "name": "Rider CEAC Clean Energy Assistance Charge",
+    "kind": "rider",
+    "c_kwh": 0.071,
+    "effective": "Sep 2026-May 2027",
+    "source_url": "https://www.ameren.com/-/media/rates/illinois/residential/electric-rates/other-charges/aielhsrdceac.ashx"
+   },
+   {
+    "name": "Rider CSESC Coal to Solar and Energy Storage Charge",
+    "kind": "rider",
+    "c_kwh": 0.008,
+    "effective": "Oct-Dec 2026",
+    "source_url": "https://www.ameren.com/-/media/rates/illinois/residential/electric-rates/other-charges/aielhscsesc.ashx"
+   },
+   {
+    "name": "Rider USS Utility-Owned Solar and Storage Adjustment",
+    "kind": "rider",
+    "c_kwh": 0.01,
+    "effective": "Jan-Dec 2026",
+    "source_url": "https://www.ameren.com/-/media/rates/illinois/residential/electric-rates/other-charges/aielhsrduss.ashx"
+   },
+   {
+    "name": "Rider EEA Electric Environmental Adjustment, DS-3 (Rate Zone I)",
+    "kind": "rider",
+    "c_kwh": 0.004,
+    "effective": "Dec 2026",
+    "source_url": "https://www.ameren.com/-/media/rates/illinois/residential/electric-rates/other-charges/aielhseeai.ashx"
+   }
+  ],
+  "acop_c_kwh": 8.4,
+  "acop_prior_c_kwh": null,
+  "prior_note": "Not compiled (summer BGS-2 values in Jun-Sep 2026 sheets not extracted).",
+  "demand_charges_note": "Excluded: DS-3 Distribution Delivery Charge per kW of billing demand (per kVA from Jan 2027; e.g. OpenEI Zone 2 primary $9.69/kW, secondary higher) set in Rate PBR-R appendix; customer & meter charges; Rider TS transmission for DS-3 is $0.33644/kW-day (interval metered, eff. Jun 2026) - not per kWh; HSS capacity supplier charge $/PLC-day (winter 0.03597).",
+  "effective_date": "2026-12-01",
+  "notes": "Supply method: DS-3 has no fixed-price default; per the brief used the nearest smaller class's fixed price, BGS-2 (DS-2 small general, <150 kW) Secondary non-summer 7.266 c/kWh (Dec 2026) plus its supply cost adjustments (0.115 + 0.014). Excluded the monthly Purchased Electricity Adjustment (+0.494 Dec 2026). BGS-2 price embeds capacity; actual HSS customer pays MISO LMP + ancillary 0.033 + market settlement 0.004 + supply balancing (-0.459) + procurement 0.022 + EUA 0.014 c/kWh, with capacity per PLC-day - Ameren posts LMPs but no published average, so hourly ACOP not computed. Missing from sum (values not located): Electricity Distribution Tax cost recovery (per kWh, Tax Additions tariff, ~0.1 c/kWh) and any 2026 ETAC update (2025 value 0.072 used). Ameren's ZEC cost appears not as a separate rider sheet; IPA's 2026-27 Utility ZEC cost recovery cap for Ameren is 0.178 c/kWh (not added). Rider EEA is Rate Zone I value; Zones II/III similar magnitude. No block-tiered per-kWh charges apply (marginal = average for the per-kWh items used).",
+  "confidence": "Medium",
+  "sources": [
+   [
+    "Ameren IL HSS/BGS monthly supply charges, eff. Dec 2026",
+    "https://www.ameren.com/-/media/rates/illinois/residential/electric-rates/historical-retail-2016-to-present/2026/aiifhss1226.ashx"
+   ],
+   [
+    "Ameren IL Rate DS-3 tariff",
+    "https://www.ameren.com/-/media/rates/illinois/non-residential/electric-rates/distribution-delivery/aiel13rtds3.ashx"
+   ],
+   [
+    "Ameren IL Rider TS charges eff. Jun 2026",
+    "https://www.ameren.com/-/media/rates/illinois/residential/electric-rates/historical-rider-ts-charges/2026/aiifts626.ashx"
+   ],
+   [
+    "Ameren IL business electric rates page",
+    "https://www.ameren.com/illinois/business/rates/electric-rates"
+   ]
+  ],
+  "class_ladder": [
+   {
+    "class": "DS-2 Small General Delivery",
+    "min_kw": null,
+    "max_kw": 150,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "all",
+    "fixed_default_supply_max_kw": 150
+   },
+   {
+    "class": "DS-3 General Delivery",
+    "min_kw": 150,
+    "max_kw": 1000,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary/primary/high",
+    "fixed_default_supply_max_kw": 150
+   },
+   {
+    "class": "DS-4 Large General Delivery",
+    "min_kw": 1000,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "all",
+    "fixed_default_supply_max_kw": 150
+   }
+  ]
+ },
+ {
+  "id": "U134",
+  "rate_class": "Rate GD - General Demand Service (non-residential, secondary)",
+  "schedule": "MidAmerican Energy Ill. C.C. No.11 Rate GD (bundled)",
+  "threshold_note": "Rate GD is available to any non-residential secondary-voltage customer (no kW cap); LST/VLT require service at untransformed (primary) line voltage. 634 kW secondary = GD (GDT TOU optional). Supply is bundled MidAmerican default (no hourly requirement).",
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "Rate GD Supply Charge, winter, 2nd block (201-400 hours x kW; marginal block at 45% LF ~329 hrs-use)",
+    "kind": "supply",
+    "c_kwh": 1.976,
+    "effective": "Winter Oct-May (sheet eff. 2017-06-22)",
+    "source_url": "https://www.midamericanenergy.com/media/pdf/il-electric-tariffs.pdf"
+   },
+   {
+    "name": "Rider FAC Fuel Adjustment Charge",
+    "kind": "supply",
+    "c_kwh": 1.258,
+    "effective": "Dec 2026 billing (eff. 2026-11-30)",
+    "source_url": "https://www.midamericanenergy.com/media/pdf/il-electric-tariffs.pdf"
+   },
+   {
+    "name": "Rider PE Non-Summer Retail Purchased Electricity Charge factor, GD",
+    "kind": "supply",
+    "c_kwh": -0.689,
+    "effective": "Non-summer (eff. 2026-06-02)",
+    "source_url": "https://www.midamericanenergy.com/media/pdf/il-electric-tariffs.pdf"
+   },
+   {
+    "name": "Rider PE Purchased Electricity Adjustment (PEA)",
+    "kind": "supply",
+    "c_kwh": -0.458,
+    "effective": "eff. 2026-11-30",
+    "source_url": "https://www.midamericanenergy.com/media/pdf/il-electric-tariffs.pdf"
+   },
+   {
+    "name": "Rider PRE IPA renewable resources recovery",
+    "kind": "rider",
+    "c_kwh": 0.115,
+    "effective": "Sep 2026",
+    "source_url": "https://www.midamericanenergy.com/media/pdf/il-electric-tariffs.pdf"
+   },
+   {
+    "name": "Rider PZE IPA zero emission recovery",
+    "kind": "rider",
+    "c_kwh": 0.013,
+    "effective": "Jun 2026",
+    "source_url": "https://www.midamericanenergy.com/media/pdf/il-electric-tariffs.pdf"
+   },
+   {
+    "name": "Rider EECR Energy Efficiency Cost Recovery, non-residential",
+    "kind": "rider",
+    "c_kwh": 0.211,
+    "effective": "Apr 2026",
+    "source_url": "https://www.midamericanenergy.com/media/pdf/il-electric-tariffs.pdf"
+   },
+   {
+    "name": "Rider TERM Tax Expense Revision Mechanism, commercial GD (credit)",
+    "kind": "rider",
+    "c_kwh": -0.301,
+    "effective": "Apr 2024",
+    "source_url": "https://www.midamericanenergy.com/media/pdf/il-electric-tariffs.pdf"
+   }
+  ],
+  "acop_c_kwh": 2.125,
+  "acop_prior_c_kwh": null,
+  "prior_note": "Prior FAC/PEA values not captured.",
+  "demand_charges_note": "Excluded: Basic service $29.42/mo, meter $4.80/mo, Delivery charge $6.00/kW, Rider TS transmission $4.67/kW (GD), Rider UAE $1.25/mo, EAA/RCA monthly charges. GD supply first block (first 200 hrs x kW) priced higher (summer 5.213, winter 2.079) but solar does not change kW so offsets the tail block.",
+  "effective_date": "2026-12-01",
+  "notes": "Rate GD supply is an hours-use (load-factor) block energy charge; a 634 kW / 208,333 kWh-per-month customer uses ~329 hrs, so solar kWh come off the 201-400 hr block. Dec 2026 (winter) value shown. Summer (Jun-Sep) block-2 supply is 4.228 + SRPEC 0.251; a 4-summer/8-winter annualized ACOP is about 3.19 c/kWh (vs 2.125 winter). FAC and PEA change monthly. Very low because MidAmerican IL base supply/delivery are mostly in demand charges. A rate case filed Mar 2026 (ICC) would change rates in 2027. MARGINAL rule: supply priced at block 2 (201-400 hrs x kW), where the last kWh falls (~329 hrs-use). Bill-average winter supply across blocks 1-2 would be 2.039 c/kWh (vs 1.976), giving an average-based ACOP of 2.188.",
+  "confidence": "Medium",
+  "sources": [
+   [
+    "MidAmerican Energy Illinois electric tariff Ill. C.C. No.11",
+    "https://www.midamericanenergy.com/media/pdf/il-electric-tariffs.pdf"
+   ]
+  ],
+  "class_ladder": [
+   {
+    "class": "GE General Energy (non-demand)",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "GD General Demand",
+    "min_kw": 10,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "LST Large Electric TOU (min billing 200 kW)",
+    "min_kw": 200,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary (untransformed line voltage)",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "VLT Very Large Electric TOU",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary (untransformed line voltage)",
+    "fixed_default_supply_max_kw": null
+   }
+  ]
+ },
+ {
+  "id": "U197",
+  "rate_class": "Schedule GL - General Service Large (>=60 kW), secondary, Type II SOS",
+  "schedule": "BGE P.S.C. Md. E-6 Schedule GL with Rider 1 Standard Offer Service (Type II Market-Priced Service)",
+  "threshold_note": "Schedule GL: monthly demand >=60 kW (secondary). SOS type is decided by PJM capacity PLC, not metered peak: Type II if PLC <600 kW, Hourly-Priced Service if PLC >=600 kW. A 634 kW metered-peak customer at 45% LF normally has a PLC below its metered peak (typically ~70-90% of it), so it is priced as Type II (fixed quarterly price); if its PLC is >=600 kW it would be on Hourly-Priced Service (PJM real-time LMP + capacity + admin 0.295 c/kWh). Larger customers in the 1-5 GWh band (>~700 kW) are likely Hourly. Note fixed_default_supply_max_kw=600 is a PJM capacity PLC threshold (not metered kW).",
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "Rider 1 Type II SOS generation, Schedule GL (solar-weighted blend: 20% on-peak 14.906 / 51.4% intermediate 10.523 / 28.6% off-peak 8.889, incl. admin charge & taxes)",
+    "kind": "supply",
+    "c_kwh": 10.932,
+    "effective": "Oct 1-Nov 30, 2026 (latest Type II GL quarter published; Dec 2026-Feb 2027 sheet not located)",
+    "source_url": "https://azure-na-assets.contentstack.com/v3/assets/blt71bfe6e8a1c2d265/blt970ee32f55c20fde/6abe810c794a172f39b99bc0/Rdr_1_9.pdf"
+   },
+   {
+    "name": "Schedule GL Delivery Service Charge (secondary), Rate Year 3",
+    "kind": "distribution",
+    "c_kwh": 2.346,
+    "effective": "2026-01-01",
+    "source_url": "https://azure-na-assets.contentstack.com/v3/assets/blt71bfe6e8a1c2d265/bltf0186c98e3f0d27b/P3_SCH_GL.pdf"
+   },
+   {
+    "name": "EmPOWER Md. charge (Electric Efficiency + Peak Time Rebates), Sch. GL - 2025 value, 2026 GL value not located",
+    "kind": "rider",
+    "c_kwh": 0.603,
+    "effective": "Jan 2025 bills",
+    "source_url": "https://www.bge.com/cdn/assets/v3/assets/blt71bfe6e8a1c2d265/blte65b1dd8c5037101/68b9ab98e477c8355a323b41/POLR_Rates_PTC_MiscCharges.pdf"
+   },
+   {
+    "name": "Maryland Environmental Surcharge (statewide)",
+    "kind": "rider",
+    "c_kwh": 0.015,
+    "effective": "2026-07-01",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/maryland/tariffs/PotomacEdisonRetailTariff.pdf"
+   },
+   {
+    "name": "Maryland franchise tax surcharge (statewide per-kWh state tax)",
+    "kind": "rider",
+    "c_kwh": 0.062,
+    "effective": "ongoing",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/maryland/tariffs/PotomacEdisonRetailTariff.pdf"
+   }
+  ],
+  "acop_c_kwh": 13.958,
+  "acop_prior_c_kwh": null,
+  "prior_note": "Prior Type II GL quarter (Sep 2025 sheet: on 14.806 / int 10.442 / off 7.513) is a year earlier; Jun-Sep 2026 GL values not extracted.",
+  "demand_charges_note": "Excluded: customer charge $97/mo; GL Delivery Service Demand Charge $5.52/kW (2026, any rating period); Type II SOS Transmission Demand Charge $5.78/kW of on-peak billing demand (Oct-Nov 2026). For GL, transmission is billed per kW only (no per-kWh transmission).",
+  "effective_date": "2026-10-01 (latest Type II GL SOS quarter published); delivery 2026-01-01",
+  "notes": "Type II SOS for GL is time-of-use and resets quarterly; the Dec 1, 2026 - Feb 2027 Type II quarter was not available (bge.com blocked automated access; latest tariff page 77-B, filed 08/27/26, covers Oct 1-Nov 30, 2026). Supply blend uses an assumed solar-production split for BGE GL non-summer periods (weekday peak 7-11am & 5-9pm, intermediate 11am-5pm, weekends/nights off-peak): ~20% peak / 51% intermediate / 29% off-peak. Total SOS rates exclude Rider 8 Energy Cost Adjustment (monthly true-up, not located). Not located and not included: Rider 25 Monthly Rate Adjustment, Rider 16 MYP adjustment, Rider 34 Base Distribution Revenue Offset, Rider 10 admin cost adjustment, and the 2026 EmPOWER GL rate (2025 GL value 0.603 used; residential EmPOWER rose ~27% 2025->2026, so GL likely higher). BGE electric rate case filed Jul 2026 pending. Treat as Low confidence - reprice from BGE's Dec 2026 Type II sheet. No block-tiered per-kWh charges apply (marginal = average for the per-kWh items used).",
+  "confidence": "Low",
+  "sources": [
+   [
+    "BGE Rider 1 Standard Offer Service incl. pages 77-A/77-B (Suppl. 755, eff. 10/01/26)",
+    "https://azure-na-assets.contentstack.com/v3/assets/blt71bfe6e8a1c2d265/blt970ee32f55c20fde/6abe810c794a172f39b99bc0/Rdr_1_9.pdf"
+   ],
+   [
+    "BGE Schedule GL tariff (Suppl. 745)",
+    "https://azure-na-assets.contentstack.com/v3/assets/blt71bfe6e8a1c2d265/bltf0186c98e3f0d27b/P3_SCH_GL.pdf"
+   ],
+   [
+    "BGE SOS Rates/Misc Charges sheet (Jun 2025, EmPOWER by schedule)",
+    "https://www.bge.com/cdn/assets/v3/assets/blt71bfe6e8a1c2d265/blte65b1dd8c5037101/68b9ab98e477c8355a323b41/POLR_Rates_PTC_MiscCharges.pdf"
+   ]
+  ],
+  "class_ladder": [
+   {
+    "class": "G / GS (Type I SOS if <25 kW etc.)",
+    "min_kw": null,
+    "max_kw": 60,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": 600
+   },
+   {
+    "class": "GL General Service Large",
+    "min_kw": 60,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary or primary (not Sch. P)",
+    "fixed_default_supply_max_kw": 600
+   },
+   {
+    "class": "P Primary",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary",
+    "fixed_default_supply_max_kw": 600
+   },
+   {
+    "class": "T Transmission",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "transmission",
+    "fixed_default_supply_max_kw": 600
+   }
+  ]
+ },
+ {
+  "id": "U198",
+  "rate_class": "Schedule MGT LV II - Time Metered Medium General Service, Low Voltage, Type II SOS (25-<1,000 kW)",
+  "schedule": "Pepco P.S.C. Md. No. 1 Schedule MGT LV II + Rider SOS (Type II Non-Residential)",
+  "threshold_note": "MGT LV: max 30-min demand >=25 kW and <1,000 kW; GT LV >=1,000 kW. Within MGT LV, the 'II' vs 'III' split is PJM capacity PLC: PLC >=600 kW -> MGT LV III (Hourly Priced Service, Type III). 634 kW metered peak usually means PLC <600 kW -> MGT LV II Type II fixed. Customers >~1,000 kW in the 1-5 GWh band go to GT LV (hourly). fixed_default_supply_max_kw=600 is PJM PLC, not metered kW.",
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "Rider SOS Type II Non-Residential, Schedule MGT LV II, Total SOS kWh charge (all TOU periods equal, incl. admin 0.157)",
+    "kind": "supply",
+    "c_kwh": 11.455,
+    "effective": "2026-02-01 to 2026-02-28 (latest in tariff book located)",
+    "source_url": "https://www.pepco.com/cdn/assets/v3/assets/bltbb7c204688a1a6a8/blte8a580e4cc79e2c4/698a248f7eeabdb1c88466de/2026-02-04_MASTER_MD_DPL_Tariff_Book_1.pdf"
+   },
+   {
+    "name": "Rider SOS Type II transmission kWh charge (MGT LV II)",
+    "kind": "transmission",
+    "c_kwh": 0.863,
+    "effective": "2026-02-01",
+    "source_url": "https://www.pepco.com/cdn/assets/v3/assets/bltbb7c204688a1a6a8/blte8a580e4cc79e2c4/698a248f7eeabdb1c88466de/2026-02-04_MASTER_MD_DPL_Tariff_Book_1.pdf"
+   },
+   {
+    "name": "MGT LV II Distribution kilowatt-hour charge",
+    "kind": "distribution",
+    "c_kwh": 2.392,
+    "effective": "Rate Year 1 (Apr 1, 2024) per Feb 2026 tariff book",
+    "source_url": "https://www.pepco.com/cdn/assets/v3/assets/bltbb7c204688a1a6a8/blte8a580e4cc79e2c4/698a248f7eeabdb1c88466de/2026-02-04_MASTER_MD_DPL_Tariff_Book_1.pdf"
+   },
+   {
+    "name": "Rider E-MD EmPOWER MD charge, MGT LV II/III",
+    "kind": "rider",
+    "c_kwh": 1.199,
+    "effective": "Billing month Jan 2026",
+    "source_url": "https://www.pepco.com/cdn/assets/v3/assets/bltbb7c204688a1a6a8/blte8a580e4cc79e2c4/698a248f7eeabdb1c88466de/2026-02-04_MASTER_MD_DPL_Tariff_Book_1.pdf"
+   },
+   {
+    "name": "Maryland Environmental Surcharge (statewide)",
+    "kind": "rider",
+    "c_kwh": 0.015,
+    "effective": "2026-07-01",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/maryland/tariffs/PotomacEdisonRetailTariff.pdf"
+   },
+   {
+    "name": "Maryland franchise tax (statewide per-kWh state tax)",
+    "kind": "rider",
+    "c_kwh": 0.062,
+    "effective": "ongoing",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/maryland/tariffs/PotomacEdisonRetailTariff.pdf"
+   }
+  ],
+  "acop_c_kwh": 15.986,
+  "acop_prior_c_kwh": null,
+  "prior_note": "Oct 1-Nov 30, 2025 Type II MGT LV II total was 9.888 on / 9.509 int / 9.330 off (tariff book).",
+  "demand_charges_note": "Excluded: customer charge $47.56/mo; distribution kW charge $3.7982/kW; Type II transmission kW charges $1.9081/kW on-peak (summer) + $1.3890/kW maximum; gross receipts tax surcharge 2.0408% on T&D.",
+  "effective_date": "2026-02-01 (stale - latest Pepco MD tariff book obtainable)",
+  "notes": "STALE: pepco.com blocks automated access; the only tariff book obtained is the Feb 4, 2026 master book. Type II SOS resets quarterly (Mar 1, Jun 1, Sep 1, Dec 1) so the Dec 1, 2026 Type II price is not reflected; PSC authorized a ~$51M Pepco MD rate increase on Aug 28, 2026, so distribution charges have likely changed. Not included (not located for 2026): Bill Stabilization Adjustment (monthly per kWh), Rider RDM / MYP adjustment current factors, procurement cost adjustment, Delivery Tax Surcharge (Rider DT), Montgomery County fuel energy tax (local). Must be repriced from Pepco's current MD tariff/SOS page. No block-tiered per-kWh charges apply (marginal = average for the per-kWh items used).",
+  "confidence": "Low",
+  "sources": [
+   [
+    "Pepco Maryland master tariff book (eff. Feb 1, 2026)",
+    "https://www.pepco.com/cdn/assets/v3/assets/bltbb7c204688a1a6a8/blte8a580e4cc79e2c4/698a248f7eeabdb1c88466de/2026-02-04_MASTER_MD_DPL_Tariff_Book_1.pdf"
+   ]
+  ],
+  "class_ladder": [
+   {
+    "class": "GS General Service",
+    "min_kw": null,
+    "max_kw": 25,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "low voltage",
+    "fixed_default_supply_max_kw": 600
+   },
+   {
+    "class": "MGT LV II (Type II SOS)",
+    "min_kw": 25,
+    "max_kw": 1000,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "low voltage",
+    "fixed_default_supply_max_kw": 600
+   },
+   {
+    "class": "MGT LV III (PLC>=600, Hourly SOS)",
+    "min_kw": 25,
+    "max_kw": 1000,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "low voltage",
+    "fixed_default_supply_max_kw": 600
+   },
+   {
+    "class": "GT LV (Hourly SOS)",
+    "min_kw": 1000,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "low voltage",
+    "fixed_default_supply_max_kw": 600
+   },
+   {
+    "class": "MGT 3A / GT 3A",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary",
+    "fixed_default_supply_max_kw": 600
+   }
+  ]
+ },
+ {
+  "id": "U200",
+  "rate_class": "Schedule PH - Power Service (>=50 kW), Type II SOS (PLC <600 kW)",
+  "schedule": "Potomac Edison P.S.C. Md. No. 54 Schedule PH, Electric Supply Charges Type II SOS",
+  "threshold_note": "Schedule PH: loads >=50 kW (PP is >=5,000 kW at 34.5 kV+). SOS type by PJM PLC as of June 1: Type II if PLC <600 kW; Hourly-Priced LCS if PLC >=600 kW. 634 kW metered peak -> PLC likely <600 kW -> Type II. Hourly-priced PH ('PH large') customers pay higher EmPOWER (2.559 vs 1.700) and the LCS admin charge 0.235. fixed_default_supply_max_kw=600 is PJM PLC, not metered kW.",
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "Schedule PH Type II SOS generation energy charge, 2nd block (>100,000 kWh/month)",
+    "kind": "supply",
+    "c_kwh": 5.191,
+    "effective": "2026-12-01 to 2027-02-28",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/maryland/SOS/PEMDProposedSOSRates.pdf"
+   },
+   {
+    "name": "Schedule PH transmission energy charge, 2nd block",
+    "kind": "transmission",
+    "c_kwh": 0.133,
+    "effective": "2026-12-01",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/maryland/tariffs/PEMD-Type-II-SOS-October-2026.pdf"
+   },
+   {
+    "name": "Energy Cost Adjustment Surcharge - Type II SOS",
+    "kind": "supply",
+    "c_kwh": 0.825,
+    "effective": "Dec 2026",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/maryland/tariffs/PotomacEdisonaceca.pdf"
+   },
+   {
+    "name": "Administrative Credit - Type II SOS",
+    "kind": "supply",
+    "c_kwh": -0.121,
+    "effective": "Dec 2026",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/maryland/tariffs/PotomacEdisonaceca.pdf"
+   },
+   {
+    "name": "Schedule PH distribution energy charge",
+    "kind": "distribution",
+    "c_kwh": 0.475,
+    "effective": "2024-03-01",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/maryland/tariffs/PotomacEdisonRetailTariff.pdf"
+   },
+   {
+    "name": "EmPower MD Surcharge - PH (small, Type II eligible)",
+    "kind": "rider",
+    "c_kwh": 1.7,
+    "effective": "2026-01-01",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/maryland/tariffs/PotomacEdisonRetailTariff.pdf"
+   },
+   {
+    "name": "CoGeneration PURPA Project Termination Agreement Surcharge - PH (per kWh part)",
+    "kind": "rider",
+    "c_kwh": 0.421,
+    "effective": "2026-01-01",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/maryland/tariffs/PotomacEdisonRetailTariff.pdf"
+   },
+   {
+    "name": "Grid Programs Surcharge - PH",
+    "kind": "rider",
+    "c_kwh": 0.027,
+    "effective": "2026-11-15",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/maryland/tariffs/PotomacEdisonRetailTariff.pdf"
+   },
+   {
+    "name": "Maryland Environmental Surcharge",
+    "kind": "rider",
+    "c_kwh": 0.015,
+    "effective": "2026-07-01",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/maryland/tariffs/PotomacEdisonRetailTariff.pdf"
+   },
+   {
+    "name": "Franchise Tax Surcharge (per-kWh state tax)",
+    "kind": "rider",
+    "c_kwh": 0.062,
+    "effective": "2000-01-07",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/maryland/tariffs/PotomacEdisonRetailTariff.pdf"
+   }
+  ],
+  "acop_c_kwh": 8.728,
+  "acop_prior_c_kwh": 7.399,
+  "prior_note": "Sep 1-Nov 30, 2026 quarter: Type II PH gen 2nd block 3.889 + trans 0.133 + ECA 0.825 (Oct-Nov) + admin credit -0.121 + dist 0.475 + EmPOWER 1.700 + PURPA 0.421 + MES 0.015 + franchise 0.062 (Grid Programs began Nov 15).",
+  "demand_charges_note": "Excluded: fixed distribution $17.00/mo; distribution capacity $2.19/kW; transmission capacity $0.68/$0.67 per kW; Type II SOS generation capacity charge $25.54/kW (first 500 kW) and $24.84/kW (over 500) for Dec 2026-Feb 2027; PURPA termination surcharge $1.87/kW; reactive $0.40/kVAR.",
+  "effective_date": "2026-12-01",
+  "notes": "PH Type II SOS is split into a large $/kW capacity charge plus a low declining-block energy charge; a 208,333 kWh/month customer is in the >100,000 kWh energy block at the margin, so the 2nd block is used. Dec 2026 rates from Potomac Edison's Nov 4, 2026 compliance filing of approved Oct 26, 2026 bid results (posted sheet still labeled 'proposed'). ECA and admin credit change monthly. A 2027 EmPOWER surcharge filing and a Sep 2026 base rate case are pending. Montgomery County fuel energy tax (local) excluded. MARGINAL rule: PH energy charge priced at block 2 (>100,000 kWh/month; customer uses ~208,333). Bill-average gen+trans energy across both blocks = 5.593 c/kWh (vs 5.324), average-based ACOP 8.997.",
+  "confidence": "High",
+  "sources": [
+   [
+    "Potomac Edison MD SOS rates eff. Dec 1, 2026",
+    "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/maryland/SOS/PEMDProposedSOSRates.pdf"
+   ],
+   [
+    "Potomac Edison Type II SOS tariff filing (Nov 4, 2026)",
+    "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/maryland/tariffs/PEMD-Type-II-SOS-October-2026.pdf"
+   ],
+   [
+    "Potomac Edison MD retail tariff P.S.C. Md. No. 54",
+    "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/maryland/tariffs/PotomacEdisonRetailTariff.pdf"
+   ],
+   [
+    "Potomac Edison ECA / admin credit monthly factors",
+    "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/maryland/tariffs/PotomacEdisonaceca.pdf"
+   ]
+  ],
+  "class_ladder": [
+   {
+    "class": "C / G General Service (Type I <25 kW)",
+    "min_kw": null,
+    "max_kw": 50,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": 600
+   },
+   {
+    "class": "PH Power Service",
+    "min_kw": 50,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "standard voltages",
+    "fixed_default_supply_max_kw": 600
+   },
+   {
+    "class": "PP Large Power Service",
+    "min_kw": 5000,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": ">=34.5 kV",
+    "fixed_default_supply_max_kw": 600
+   }
+  ]
+ },
+ {
+  "id": "U221",
+  "rate_class": "G-2 Medium General Service (TOU, >100 kW avg, <14 kV) - Eastern MA (former NSTAR), Greater Boston",
+  "schedule": "NSTAR Electric d/b/a Eversource Rate G-2 (M.D.P.U. No. 15) + Basic Service (Medium & Large C&I)",
+  "threshold_note": "Eastern MA: G-1 small (<=100 kW avg); G-2 secondary (<14 kV) with demand averaging >100 kW over 12 months; G-3 for service at >=14 kV with customer-owned transformation. 634 kW secondary = G-2. Whole 1-5 GWh band at secondary is G-2. Western MA (former WMECO) territory uses different schedules (not priced here). Medium/Large C&I Basic Service is priced quarterly (3-month fixed) or monthly variable; no hourly default.",
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "Basic Service, Medium & Large C&I (3-month fixed price) \u2014 12-month average basis",
+    "kind": "supply",
+    "c_kwh": 17.353,
+    "effective": "2026-11-01 to 2027-01-31",
+    "source_url": "https://www.boston.gov/sites/default/files/file/2026/09/September%202026_Consumer%20Notification%20Letter%20-%20LP.pdf"
+   },
+   {
+    "name": "G-2 Distribution Energy Charge",
+    "kind": "distribution",
+    "c_kwh": 1.766,
+    "effective": "2026-09-01",
+    "source_url": "https://www.eversource.com/docs/default-source/rates-tariffs/ema-greater-boston-rates.pdf"
+   },
+   {
+    "name": "Revenue Decoupling Charge",
+    "kind": "rider",
+    "c_kwh": -0.025,
+    "effective": "2026-09-01",
+    "source_url": "https://www.eversource.com/docs/default-source/rates-tariffs/ema-greater-boston-rates.pdf"
+   },
+   {
+    "name": "Distributed Solar Charge (SMART)",
+    "kind": "rider",
+    "c_kwh": 0.332,
+    "effective": "2026-09-01",
+    "source_url": "https://www.eversource.com/docs/default-source/rates-tariffs/ema-greater-boston-rates.pdf"
+   },
+   {
+    "name": "Net Metering Recovery Surcharge",
+    "kind": "rider",
+    "c_kwh": 0.355,
+    "effective": "2026-09-01",
+    "source_url": "https://www.eversource.com/docs/default-source/rates-tariffs/ema-greater-boston-rates.pdf"
+   },
+   {
+    "name": "Provisional System Planning Factor",
+    "kind": "rider",
+    "c_kwh": 0.004,
+    "effective": "2026-09-01",
+    "source_url": "https://www.eversource.com/docs/default-source/rates-tariffs/ema-greater-boston-rates.pdf"
+   },
+   {
+    "name": "Electric Sector Modernization Plan",
+    "kind": "rider",
+    "c_kwh": 0.001,
+    "effective": "2026-09-01",
+    "source_url": "https://www.eversource.com/docs/default-source/rates-tariffs/ema-greater-boston-rates.pdf"
+   },
+   {
+    "name": "Electric Vehicle Program Charge",
+    "kind": "rider",
+    "c_kwh": 0.058,
+    "effective": "2026-09-01",
+    "source_url": "https://www.eversource.com/docs/default-source/rates-tariffs/ema-greater-boston-rates.pdf"
+   },
+   {
+    "name": "Transition Energy Charge (credit)",
+    "kind": "rider",
+    "c_kwh": -0.077,
+    "effective": "2026-09-01",
+    "source_url": "https://www.eversource.com/docs/default-source/rates-tariffs/ema-greater-boston-rates.pdf"
+   },
+   {
+    "name": "Transmission Energy Charge (G-2: zero; transmission billed per kW)",
+    "kind": "transmission",
+    "c_kwh": 0.0,
+    "effective": "2026-09-01",
+    "source_url": "https://www.eversource.com/docs/default-source/rates-tariffs/ema-greater-boston-rates.pdf"
+   },
+   {
+    "name": "Energy Efficiency Charge",
+    "kind": "rider",
+    "c_kwh": 1.389,
+    "effective": "2026-09-01",
+    "source_url": "https://www.eversource.com/docs/default-source/rates-tariffs/ema-greater-boston-rates.pdf"
+   },
+   {
+    "name": "Renewable Energy Charge",
+    "kind": "rider",
+    "c_kwh": 0.05,
+    "effective": "2026-09-01",
+    "source_url": "https://www.eversource.com/docs/default-source/rates-tariffs/ema-greater-boston-rates.pdf"
+   }
+  ],
+  "acop_c_kwh": 21.206,
+  "acop_prior_c_kwh": null,
+  "prior_note": "Aug-Oct 2026 Medium & Large C&I Basic Service price not located; May 1-Jul 31, 2026 was 12.541 c/kWh and Feb 1-Apr 30, 2026 17.329 (Boston CCE notices).",
+  "demand_charges_note": "Excluded: customer charge $160/mo (301-1,000 kW tier); Distribution Demand Charge $20.21/kW; Transmission Demand Charge $13.74/kW (G-2 transmission is all per kW).",
+  "effective_date": "2026-11-01 (supply); delivery 2026-09-01",
+  "notes": "QA (Claude): supply annualized to the mean of the three 2026\u201327 quarters found (Feb\u2013Apr 17.329, May\u2013Jul 12.541, Nov\u2013Jan 22.190; Aug\u2013Oct not found) so MA is comparable with other states' annual default prices; the current winter-quarter price 22.19\u00a2 gives a winter ACOP of 26.043\u00a2. Supply = Eversource Eastern MA Medium & Large C&I Basic Service 3-month fixed price for Nov 2026-Jan 2027 (22.190 c/kWh), as published in the City of Boston's Sep 15, 2026 community choice notice (Eversource's own supply page shows residential only to automated readers). This is the winter quarter and is seasonally high; spring/summer quarters in 2026 were 17.329 (Feb-Apr) and 12.541 (May-Jul). No block-tiered per-kWh charges (marginal = average). G-2 peak/off-peak energy rates are equal. Delivery values are the Greater Boston summary eff. Sep 1, 2026 (Cape Cod/Vineyard has a higher EE charge). Delivery charges usually reset Jan 1.",
+  "confidence": "Low",
+  "sources": [
+   [
+    "Eversource 2026 Summary of Eastern MA Electric Rates - Greater Boston (eff. Sep 1, 2026)",
+    "https://www.eversource.com/docs/default-source/rates-tariffs/ema-greater-boston-rates.pdf"
+   ],
+   [
+    "City of Boston CCE consumer notification (Sep 15, 2026) listing Eversource Basic Service by class",
+    "https://www.boston.gov/sites/default/files/file/2026/09/September%202026_Consumer%20Notification%20Letter%20-%20LP.pdf"
+   ]
+  ],
+  "class_ladder": [
+   {
+    "class": "G-1 Small General",
+    "min_kw": null,
+    "max_kw": 100,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "G-2 Medium General (TOU)",
+    "min_kw": 100,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "<14 kV",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "G-3 Large General (TOU)",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": ">=14 kV, customer-owned transformation",
+    "fixed_default_supply_max_kw": null
+   }
+  ]
+ },
+ {
+  "id": "U222",
+  "rate_class": "G-3 Time-of-Use (demand >200 kW), secondary",
+  "schedule": "Massachusetts Electric d/b/a National Grid Rate G-3 (M.D.P.U. No. 1591) + Basic Service (Industrial G-2/G-3)",
+  "threshold_note": "National Grid MA: G-1 small general; G-2 general service-demand (roughly 10-200 kW); G-3 time-of-use for demand >200 kW. 634 kW = G-3; the 1-5 GWh band at 45% LF (~254-1,268 kW) is all G-3. Basic Service for G-2/G-3 is a 3-month fixed option or monthly variable (default is monthly variable); no hourly default. Class kW bounds are from National Grid's class descriptions, not re-read from the tariff in this pass.",
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "Basic Service G-2/G-3 Fixed Price Option, WCMA zone \u2014 12-month average basis",
+    "kind": "supply",
+    "c_kwh": 15.5,
+    "effective": "2026-11-01 to 2027-01-31",
+    "source_url": "https://www.nationalgridus.com/media/pdfs/billing-payments/electric-rates/ma/indtable.pdf"
+   },
+   {
+    "name": "G-3 net distribution rate, peak kWh (incl. distribution adjustment factors)",
+    "kind": "distribution",
+    "c_kwh": 1.585,
+    "effective": "2026-05-01",
+    "source_url": "https://www.nationalgridus.com/media/pdfs/billing-payments/tariffs/mae/2026/5.1.26_massachusetts_electric_company_summary_of_rates_tariff_delivery.pdf"
+   },
+   {
+    "name": "Net transition charge",
+    "kind": "rider",
+    "c_kwh": -0.029,
+    "effective": "2026-03-01",
+    "source_url": "https://www.nationalgridus.com/media/pdfs/billing-payments/tariffs/mae/2026/5.1.26_massachusetts_electric_company_summary_of_rates_tariff_delivery.pdf"
+   },
+   {
+    "name": "Net energy efficiency charge (EE reconciling factor 0.514 + EE charge 0.250)",
+    "kind": "rider",
+    "c_kwh": 0.764,
+    "effective": "2026-05-01",
+    "source_url": "https://www.nationalgridus.com/media/pdfs/billing-payments/tariffs/mae/2026/5.1.26_massachusetts_electric_company_summary_of_rates_tariff_delivery.pdf"
+   },
+   {
+    "name": "Renewables charge",
+    "kind": "rider",
+    "c_kwh": 0.05,
+    "effective": "2003-01-01",
+    "source_url": "https://www.nationalgridus.com/media/pdfs/billing-payments/tariffs/mae/2026/5.1.26_massachusetts_electric_company_summary_of_rates_tariff_delivery.pdf"
+   },
+   {
+    "name": "Net metering recovery surcharge",
+    "kind": "rider",
+    "c_kwh": 0.858,
+    "effective": "2026-03-01",
+    "source_url": "https://www.nationalgridus.com/media/pdfs/billing-payments/tariffs/mae/2026/5.1.26_massachusetts_electric_company_summary_of_rates_tariff_delivery.pdf"
+   },
+   {
+    "name": "Distributed solar (SMART) charge",
+    "kind": "rider",
+    "c_kwh": 0.328,
+    "effective": "2026-01-01",
+    "source_url": "https://www.nationalgridus.com/media/pdfs/billing-payments/tariffs/mae/2026/5.1.26_massachusetts_electric_company_summary_of_rates_tariff_delivery.pdf"
+   },
+   {
+    "name": "Electric vehicle program factor",
+    "kind": "rider",
+    "c_kwh": 0.061,
+    "effective": "2025-07-01",
+    "source_url": "https://www.nationalgridus.com/media/pdfs/billing-payments/tariffs/mae/2026/5.1.26_massachusetts_electric_company_summary_of_rates_tariff_delivery.pdf"
+   },
+   {
+    "name": "Transmission charge (per kWh)",
+    "kind": "transmission",
+    "c_kwh": 3.455,
+    "effective": "2026-03-01",
+    "source_url": "https://www.nationalgridus.com/media/pdfs/billing-payments/tariffs/mae/2026/5.1.26_massachusetts_electric_company_summary_of_rates_tariff_delivery.pdf"
+   }
+  ],
+  "acop_c_kwh": 22.572,
+  "acop_prior_c_kwh": 17.924,
+  "prior_note": "Aug 1-Oct 31, 2026 G-2/G-3 fixed WCMA Basic Service 10.852 + same delivery (7.072).",
+  "demand_charges_note": "Excluded: customer charge $350/mo; distribution demand $10.48/kW; optional transmission coincident-peak demand $21.91/kW. Transmission is otherwise billed per kWh (3.455 peak) for G-3.",
+  "effective_date": "2026-11-01 (supply); delivery summary eff. 2026-05-01 (latest obtained)",
+  "notes": "QA (Claude): supply annualized to the four 2026\u201327 Fixed Price Option quarters, WCMA (~15.5\u00a2) so MA is comparable with other states' annual default prices; the current winter-quarter price 21.784\u00a2 gives a winter ACOP of 28.856\u00a2. Supply uses the 3-month Fixed Price Option for Nov 2026-Jan 2027, WCMA zone (SEMA 21.893, NEMA 21.746); the default monthly variable price for Dec 2026 is 22.976 WCMA (Nov 12.562, Jan 2027 29.018). Winter quarter is seasonally high; the four 2026-27 fixed quarters average ~15.5 c/kWh (WCMA). G-3 delivery uses the peak-period kWh total 7.072 (off-peak 6.802, difference is distribution only) since solar output falls mostly in peak hours. No block tiers (marginal = average). STALE delivery risk: the newest delivery summary obtained is May 1, 2026; National Grid filed later summaries (Aug/Oct/Nov 2026) that were not reachable (nationalgrid.com 403).",
+  "confidence": "Medium",
+  "sources": [
+   [
+    "National Grid MA Summary of Electric Delivery Service Rates eff. May 1, 2026",
+    "https://www.nationalgridus.com/media/pdfs/billing-payments/tariffs/mae/2026/5.1.26_massachusetts_electric_company_summary_of_rates_tariff_delivery.pdf"
+   ],
+   [
+    "National Grid MA Basic Service rates - industrial G-2/G-3",
+    "https://www.nationalgridus.com/media/pdfs/billing-payments/electric-rates/ma/indtable.pdf"
+   ]
+  ],
+  "class_ladder": [
+   {
+    "class": "G-1 General Service (small)",
+    "min_kw": null,
+    "max_kw": 10,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "G-2 General Service-Demand",
+    "min_kw": 10,
+    "max_kw": 200,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary/primary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "G-3 Time-of-Use",
+    "min_kw": 200,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "all",
+    "fixed_default_supply_max_kw": null
+   }
+  ]
+ },
+ {
+  "id": "U265",
+  "rate_class": "Schedule GS-3 Large General Service, Secondary Voltage (>=500 kW)",
+  "schedule": "Dominion Energy Virginia Schedule GS-3 (bundled) + Exhibit of Applicable Riders (eff. 11-01-26)",
+  "threshold_note": "GS-1 <30 kW; GS-2 30-<500 kW (at least 3 peaks >=30 kW and not more than 2 >=500 kW in 12 months); GS-3 secondary >=500 kW in 3+ of 12 months; GS-4 primary. 634 kW = GS-3. The low end of the 1-5 GWh band (~254-500 kW at 45% LF) is GS-2, where most riders (T1 2.9476 non-demand, GEN, SNA, OSW, CE, DIST, E, etc.) are per kWh and the ACOP is much higher. Bundled service, no hourly default.",
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "GS-3 Generation kWh charge (blend 71% on-peak 0.4648 / 29% off-peak 0.3299, solar-weighted)",
+    "kind": "supply",
+    "c_kwh": 0.426,
+    "effective": "2026-01-01",
+    "source_url": "https://www.dominionenergy.com/-/media/content/rates-and-tariffs/pdfs/virginia/large-business/schedule-gs3.pdf"
+   },
+   {
+    "name": "Rider A fuel charge",
+    "kind": "supply",
+    "c_kwh": 3.765,
+    "effective": "2026-07-01 (interim)",
+    "source_url": "https://www.dominionenergy.com/-/media/content/rates-and-tariffs/pdfs/virginia/shared/rider-a.pdf"
+   },
+   {
+    "name": "Deferred Fuel Cost Charge (non-bypassable)",
+    "kind": "supply",
+    "c_kwh": 0.29,
+    "effective": "2026-08-01",
+    "source_url": "https://www.dominionenergy.com/-/media/content/rates-and-tariffs/pdfs/virginia/shared/deferred-fuel-cost-charge-tariff.pdf"
+   },
+   {
+    "name": "GS-3 Distribution kWh charge",
+    "kind": "distribution",
+    "c_kwh": 0.011,
+    "effective": "2026-01-01",
+    "source_url": "https://www.dominionenergy.com/-/media/content/rates-and-tariffs/pdfs/virginia/large-business/schedule-gs3.pdf"
+   },
+   {
+    "name": "Rider C1A peak-shaving increment (GS-3)",
+    "kind": "rider",
+    "c_kwh": 0.027,
+    "effective": "2026-09-01",
+    "source_url": "https://www.dominionenergy.com/-/media/content/rates-and-tariffs/pdfs/virginia/shared/rider-c1a.pdf"
+   },
+   {
+    "name": "Rider C4A energy efficiency increment (GS-3)",
+    "kind": "rider",
+    "c_kwh": 0.083,
+    "effective": "2026-09-01",
+    "source_url": "https://www.dominionenergy.com/-/media/content/rates-and-tariffs/pdfs/virginia/shared/rider-c4a.pdf"
+   },
+   {
+    "name": "Rider RPS renewable portfolio standard (non-bypassable)",
+    "kind": "rider",
+    "c_kwh": 0.552,
+    "effective": "2026-09-01",
+    "source_url": "https://www.dominionenergy.com/-/media/content/rates-and-tariffs/pdfs/virginia/shared/rider-rps.pdf"
+   },
+   {
+    "name": "Rider CCR coal combustion residuals (non-bypassable)",
+    "kind": "rider",
+    "c_kwh": 0.176,
+    "effective": "2026-01-01",
+    "source_url": "https://www.dominionenergy.com/-/media/content/rates-and-tariffs/pdfs/virginia/shared/rider-ccr.pdf"
+   },
+   {
+    "name": "Rider PIPP universal service fee",
+    "kind": "rider",
+    "c_kwh": 0.016,
+    "effective": "2026-11-01",
+    "source_url": "https://www.dominionenergy.com/-/media/content/rates-and-tariffs/pdfs/virginia/shared/rider-pipp.pdf"
+   },
+   {
+    "name": "Rider RGGI",
+    "kind": "rider",
+    "c_kwh": 0.0,
+    "effective": "2025-04-01",
+    "source_url": "https://www.dominionenergy.com/-/media/content/rates-and-tariffs/pdfs/virginia/shared/rider-rggi.pdf"
+   }
+  ],
+  "acop_c_kwh": 5.346,
+  "acop_prior_c_kwh": null,
+  "prior_note": "Pre-Jul-2026 Rider A fuel factor not captured.",
+  "demand_charges_note": "Excluded (all $/kW for GS-3): basic customer $185.34/mo; distribution demand $3.316/kW; rkVA $0.235; on-peak generation demand $8.976/kW, off-peak $0.320/kW; transmission demand $2.277/kW; Rider T1 $3.972/kW; GEN $1.118; SNA $1.073; OSW $2.911; CE $1.090; DIST $0.403; E $0.207; CERC $0.189; SMR $0.044 per kW. Sales & use surcharge 0.0518 c/kWh and consumption tax excluded as taxes.",
+  "effective_date": "2026-12-01 (rates as filed through 11-01-26)",
+  "notes": "GS-3 recovers most generation, transmission and rider costs through kW demand charges, so the per-kWh ACOP is low (fuel dominates). GS-3 generation kWh is TOU not block-tiered: on-peak (Oct-May 7am-10pm, Jun-Sep 10am-10pm weekdays) 0.4648, off-peak 0.3299; blend assumes ~71% of solar kWh on-peak (weekdays) - all on-peak would be 5.386 c/kWh, all off-peak 5.252. No block tiers (marginal = average). Rider A fuel 3.7648 is interim pending SCC final order; Rider E/CERC etc. apply per kW only for GS-3.",
+  "confidence": "High",
+  "sources": [
+   [
+    "Dominion VA Schedule GS-3",
+    "https://www.dominionenergy.com/-/media/content/rates-and-tariffs/pdfs/virginia/large-business/schedule-gs3.pdf"
+   ],
+   [
+    "Dominion VA Exhibit of Applicable Riders (eff. 11-01-26)",
+    "https://www.dominionenergy.com/-/media/content/rates-and-tariffs/pdfs/virginia/shared/exhibit-of-applicable-riders.pdf"
+   ],
+   [
+    "Dominion VA Rider A fuel",
+    "https://www.dominionenergy.com/-/media/content/rates-and-tariffs/pdfs/virginia/shared/rider-a.pdf"
+   ],
+   [
+    "Dominion VA business rates page",
+    "https://www.dominionenergy.com/virginia/rates-and-tariffs/business-rates"
+   ]
+  ],
+  "class_ladder": [
+   {
+    "class": "GS-1 Small General",
+    "min_kw": null,
+    "max_kw": 30,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "GS-2 Intermediate General",
+    "min_kw": 30,
+    "max_kw": 500,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "GS-3 Large General Secondary",
+    "min_kw": 500,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "GS-4 Large General Primary",
+    "min_kw": 500,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary",
+    "fixed_default_supply_max_kw": null
+   }
+  ]
+ },
+ {
+  "id": "U266",
+  "rate_class": "Schedule G.S. General Service, Secondary (avg demand >25 kW and <1,000 kW)",
+  "schedule": "Appalachian Power VA S.C.C. Tariff No. 28, Schedule G.S. code 261 (bundled) + riders",
+  "threshold_note": "S.G.S. <=25 kW average metered demand; G.S. >25 kW up to <1,000 kW average; >=1,000 kW average moves to L.P.S.-T.O.D. (Large Power). 634 kW = G.S. secondary; the 1-5 GWh band at 45% LF (~254-1,268 kW) is G.S. except the top (~>1,000 kW) which is LPS. There is no 'LGS' schedule for this size (LGS-TOD exists only as a TOD variant). Bundled service; no hourly default.",
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "G.S. secondary base generation energy, Block 2 (150-400 kWh per kW)",
+    "kind": "supply",
+    "c_kwh": 1.781,
+    "effective": "2025-01-01",
+    "source_url": "https://www.appalachianpower.com/lib/docs/ratesandtariffs/Virginia/Tariff_28_November_1_2026_Update-PIPP.pdf"
+   },
+   {
+    "name": "Rider S.B.B.R. securitization base-rate reduction credit (-39.24% x base generation energy)",
+    "kind": "supply",
+    "c_kwh": -0.699,
+    "effective": "2026-05-27",
+    "source_url": "https://www.appalachianpower.com/lib/docs/ratesandtariffs/Virginia/Tariff_28_November_1_2026_Update-PIPP.pdf"
+   },
+   {
+    "name": "Rider F.F.R. fuel factor",
+    "kind": "supply",
+    "c_kwh": 3.133,
+    "effective": "2025-11-01",
+    "source_url": "https://www.appalachianpower.com/lib/docs/ratesandtariffs/Virginia/Tariff_28_November_1_2026_Update-PIPP.pdf"
+   },
+   {
+    "name": "G.S. secondary base distribution energy, Block 2",
+    "kind": "distribution",
+    "c_kwh": 1.563,
+    "effective": "2025-01-01",
+    "source_url": "https://www.appalachianpower.com/lib/docs/ratesandtariffs/Virginia/Tariff_28_November_1_2026_Update-PIPP.pdf"
+   },
+   {
+    "name": "Rider T-R.A.C. transmission, GS-Secondary Block 2",
+    "kind": "transmission",
+    "c_kwh": 1.581,
+    "effective": "2026-03-15",
+    "source_url": "https://www.appalachianpower.com/lib/docs/ratesandtariffs/Virginia/Tariff_28_November_1_2026_Update-PIPP.pdf"
+   },
+   {
+    "name": "Rider E-R.A.C. environmental, Block 2",
+    "kind": "rider",
+    "c_kwh": 0.329,
+    "effective": "2026-03-01",
+    "source_url": "https://www.appalachianpower.com/lib/docs/ratesandtariffs/Virginia/Tariff_28_November_1_2026_Update-PIPP.pdf"
+   },
+   {
+    "name": "Rider G-R.A.C. generation, Block 2",
+    "kind": "rider",
+    "c_kwh": 0.1,
+    "effective": "2025-11-01",
+    "source_url": "https://www.appalachianpower.com/lib/docs/ratesandtariffs/Virginia/Tariff_28_November_1_2026_Update-PIPP.pdf"
+   },
+   {
+    "name": "Rider E.E.-R.A.C. energy efficiency, Block 2",
+    "kind": "rider",
+    "c_kwh": 0.237,
+    "effective": "2024-09-01",
+    "source_url": "https://www.appalachianpower.com/lib/docs/ratesandtariffs/Virginia/Tariff_28_November_1_2026_Update-PIPP.pdf"
+   },
+   {
+    "name": "Rider DR-R.A.C. demand response, Block 2",
+    "kind": "rider",
+    "c_kwh": 0.005,
+    "effective": "2026-03-01",
+    "source_url": "https://www.appalachianpower.com/lib/docs/ratesandtariffs/Virginia/Tariff_28_November_1_2026_Update-PIPP.pdf"
+   },
+   {
+    "name": "Rider P.I.P.P. universal service fee",
+    "kind": "rider",
+    "c_kwh": 0.082,
+    "effective": "2026-11-01",
+    "source_url": "https://www.appalachianpower.com/lib/docs/ratesandtariffs/Virginia/Tariff_28_November_1_2026_Update-PIPP.pdf"
+   },
+   {
+    "name": "Rider B.C.-R.A.C. (non-bypassable), Block 2",
+    "kind": "rider",
+    "c_kwh": 0.067,
+    "effective": "2026-09-24",
+    "source_url": "https://www.appalachianpower.com/lib/docs/ratesandtariffs/Virginia/Tariff_28_November_1_2026_Update-PIPP.pdf"
+   },
+   {
+    "name": "Rider A.5 RPS-Compliance, GS-Secondary",
+    "kind": "rider",
+    "c_kwh": 0.32,
+    "effective": "2026-03-01",
+    "source_url": "https://www.appalachianpower.com/lib/docs/ratesandtariffs/Virginia/Tariff_28_November_1_2026_Update-PIPP.pdf"
+   },
+   {
+    "name": "Rider A.5 PCAP Capacity, Block 2",
+    "kind": "rider",
+    "c_kwh": 0.021,
+    "effective": "2026-03-01",
+    "source_url": "https://www.appalachianpower.com/lib/docs/ratesandtariffs/Virginia/Tariff_28_November_1_2026_Update-PIPP.pdf"
+   },
+   {
+    "name": "Rider A.6 RPS Renewables Capacity & Energy, Block 2",
+    "kind": "rider",
+    "c_kwh": 0.08,
+    "effective": "2026-03-01",
+    "source_url": "https://www.appalachianpower.com/lib/docs/ratesandtariffs/Virginia/Tariff_28_November_1_2026_Update-PIPP.pdf"
+   },
+   {
+    "name": "Rider S.A.C. securitized asset cost, Block 2",
+    "kind": "rider",
+    "c_kwh": 0.396,
+    "effective": "2026-05-27",
+    "source_url": "https://www.appalachianpower.com/lib/docs/ratesandtariffs/Virginia/Tariff_28_November_1_2026_Update-PIPP.pdf"
+   }
+  ],
+  "acop_c_kwh": 8.996,
+  "acop_prior_c_kwh": null,
+  "prior_note": "Not compiled.",
+  "demand_charges_note": "Excluded: basic service $14.01/mo; demand $4.48/kW (G 3.37 + D 1.11) and off-peak excess $0.79/kW; T-RAC $2.11/kW (+$0.84 off-peak excess); E-RAC $0.04/kW; G-RAC $0.18/kW; S.A.C. $1.05/kW; DR-RAC $0.01/kW; PCAP $0.03/kW; A.6 $0.14/kW; SBBR credit -$1.32/kW; reactive $0.85/kVAR (>=300 kW). Sales & use tax surcharge 0.014 c/kWh and local consumption/utility taxes excluded.",
+  "effective_date": "2026-11-01",
+  "notes": "G.S. energy charges and most riders are hours-use blocks per kW of billing demand: Block 1 <=150 kWh/kW, Block 2 150-400 kWh/kW, Block 3 >400. MARGINAL rule: standard customer uses 208,333 kWh/634 kW = ~329 kWh/kW per month, so the last kWh is in Block 2 and all block-tiered items are priced at Block 2. Block 1 all-in per-kWh rate (APCo illustrative sheet Nov 1, 2026, excl. 0.014 S.U.T.) is 13.286; bill-average per-kWh ACOP across Blocks 1-2 = 10.954 c/kWh. Note solar also shifts kWh out of Block 2 only as long as monthly use stays >150 kWh/kW. Fuel factor 3.133 under review (PUR-2025-00147).",
+  "confidence": "High",
+  "sources": [
+   [
+    "APCo VA Tariff No. 28 (Nov 1, 2026 update)",
+    "https://www.appalachianpower.com/lib/docs/ratesandtariffs/Virginia/Tariff_28_November_1_2026_Update-PIPP.pdf"
+   ],
+   [
+    "APCo VA Select Schedule Charges and Associated Rider Charges, Nov 1, 2026",
+    "https://www.appalachianpower.com/lib/docs/ratesandtariffs/Virginia/Select_Residential_and_Non-Residential_Charges-Nov_1_2026.pdf"
+   ],
+   [
+    "APCo VA rates page",
+    "https://www.appalachianpower.com/company/about/rates/va"
+   ]
+  ],
+  "class_ladder": [
+   {
+    "class": "S.G.S. Small General",
+    "min_kw": null,
+    "max_kw": 25,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "G.S. General Service",
+    "min_kw": 25,
+    "max_kw": 1000,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary/primary/subtransmission/transmission",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "L.P.S.-T.O.D. Large Power",
+    "min_kw": 1000,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "all",
+    "fixed_default_supply_max_kw": null
+   }
+  ]
+ }
+]

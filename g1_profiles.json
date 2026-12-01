@@ -1,0 +1,591 @@
+[
+ {
+  "id": "U001",
+  "programs": "PA net metering (52 Pa. Code ch. 75): non-residential systems up to 3 MW (3-5 MW if made available to the grid in emergencies/microgrids); monthly excess credited and annual surplus paid at the price-to-compare; virtual meter aggregation allowed for same-customer properties at customer expense. PPL offers Act 129 Phase V EE&C business programs (Efficient Energy for small C&I, Custom for large C&I) for June 2026-May 2031; Phase V incentive rates not confirmed. No statewide community solar: HB 504 (Community Energy) passed the House 114-89 on 5/7/2025 but its last action is referral to the Senate Consumer Protection committee (5/22/2025); the 2025-26 session ended 11/30/2026 without enactment per the bill history.",
+  "ix": "PA uses standard review levels: Level 2 for certified inverter systems <=2 MW on radial circuits, Level 3 up to 5 MW, and Level 4 expedited review for non-exporting facilities. PPL does not publish a hosting-capacity map and will not give feeder-specific hosting capacity; it offers an optional DER pre-application aimed at projects >=500 kW, and applications go through its Renewable Energy Connection portal. PUC (Nov 2025) made PPL's DER Management program permanent - PPL can monitor/manage smart-inverter settings and must file a DER Orchestration Plan, incl. flexible-interconnection evaluation, within 12 months.",
+  "considerations": "PUC approved a ~$275M/yr distribution increase (first since 2016; requested $356.3M) for service on/after 7/1/2026, with a 2-year stay-out and new large-load (data center) tariff provisions; the order also narrowed which 'no-load' net-metering facilities face a special classification (ag biogas exempted). Residential price-to-compare rose only 1.5% to 13.147 c/kWh on 6/1/2026; small-business PTC held steady or dropped slightly. Retail choice territory.",
+  "sources": [
+   [
+    "52 Pa. Code \u00a7 75.13 - Net metering general provisions (Cornell LII)",
+    "https://law.cornell.edu/regulations/pennsylvania/52-Pa-Code-SS-75-13"
+   ],
+   [
+    "PA PUC Net Metering & Interconnection Report 2021-2023",
+    "https://www.puc.pa.gov/media/2652/net-metering-interconnection-report-2021-2023_final.pdf"
+   ],
+   [
+    "PA General Assembly - HB 504 (Community Energy) bill history",
+    "https://www.palegis.us/legislation/bills/2025/hb504"
+   ],
+   [
+    "PA PUC - Consumer reminder: summer electric price changes begin 6/1/26",
+    "https://www.puc.pa.gov/press-release/2026/consumer-reminder-summer-electric-price-changes-begin-today-6-1-26"
+   ],
+   [
+    "PA PUC - PUC issues decision in PPL Electric rate proceeding (6/4/2026)",
+    "https://www.puc.pa.gov/press-release/2026/puc-issues-decision-in-ppl-electric-rate-proceeding-06042026"
+   ],
+   [
+    "PA PUC - PUC approves modified plan for PPL's second DER management program (11/20/2025)",
+    "https://www.puc.pa.gov/press-release/2025/puc-approves-modified-plan-for-ppl-s-second-distributed-energy-resource-management-program-11202025"
+   ],
+   [
+    "PPL - Customer-owned generation FAQ",
+    "https://www.pplelectric.com/utility/about-us/electric-rates-and-rules/customer-owned-generation/frequently-asked-questions"
+   ],
+   [
+    "PPL - Resources and updates for Act 129 participation",
+    "https://www.pplelectric.com/ways-to-save/for-act-129-stakeholders.aspx"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U002",
+  "programs": "PA net metering (52 Pa. Code ch. 75): non-residential systems up to 3 MW (3-5 MW if made available to the grid in emergencies/microgrids); monthly excess credited and annual surplus paid at the price-to-compare; virtual meter aggregation allowed for same-customer properties at customer expense. PECO buys annual excess generation each May 31; non-residential customers net meter under Rate GS and larger classes. No statewide community solar: HB 504 (Community Energy) passed the House 114-89 on 5/7/2025 but its last action is referral to the Senate Consumer Protection committee (5/22/2025); the 2025-26 session ended 11/30/2026 without enactment per the bill history.",
+  "ix": "PA uses standard review levels: Level 2 for certified inverter systems <=2 MW on radial circuits, Level 3 up to 5 MW, and Level 4 expedited review for non-exporting facilities. No PECO hosting-capacity map was found. PUC filings describe PECO assigning queue positions and reserving distribution capacity on approval, which can block later applications on the same circuit until the earlier project is built or withdrawn. Applications are submitted via PECO's online portal (PECO.com/MyGPC), usually by the installer.",
+  "considerations": "PECO filed a ~$429M (11%) electric distribution increase (R-2026-3060859) on 3/30/2026 but the PUC approved its petition to withdraw on 4/30/2026, so distribution rates stay at current levels for now - a refiling is possible. Default supply rose: residential PTC +6.67% to 11.759 c/kWh and small-business PTC up ~17% on 6/1/2026, which strengthens solar savings for small C&I. Retail choice territory.",
+  "sources": [
+   [
+    "52 Pa. Code \u00a7 75.13 - Net metering general provisions (Cornell LII)",
+    "https://law.cornell.edu/regulations/pennsylvania/52-Pa-Code-SS-75-13"
+   ],
+   [
+    "PA PUC Net Metering & Interconnection Report 2021-2023",
+    "https://www.puc.pa.gov/media/2652/net-metering-interconnection-report-2021-2023_final.pdf"
+   ],
+   [
+    "PA General Assembly - HB 504 (Community Energy) bill history",
+    "https://www.palegis.us/legislation/bills/2025/hb504"
+   ],
+   [
+    "PA PUC - Consumer reminder: summer electric price changes begin 6/1/26",
+    "https://www.puc.pa.gov/press-release/2026/consumer-reminder-summer-electric-price-changes-begin-today-6-1-26"
+   ],
+   [
+    "Utility Dive - PECO seeks rate hike (2026)",
+    "https://www.utilitydive.com/news/peco-energy-rate-hike-puc/816302/"
+   ],
+   [
+    "PA PUC filing - PECO FARS adjustment letter citing withdrawal of R-2026-3060859 (6/16/2026)",
+    "https://www.puc.pa.gov/pcdocs/1935569.pdf"
+   ],
+   [
+    "EnergySage - PECO net metering",
+    "https://www.energysage.com/net-metering/peco-energy/"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U003",
+  "programs": "PA net metering (52 Pa. Code ch. 75): non-residential systems up to 3 MW (3-5 MW if made available to the grid in emergencies/microgrids); monthly excess credited and annual surplus paid at the price-to-compare; virtual meter aggregation allowed for same-customer properties at customer expense. Duquesne net metering is under Tariff Rider No. 21. No statewide community solar: HB 504 (Community Energy) passed the House 114-89 on 5/7/2025 but its last action is referral to the Senate Consumer Protection committee (5/22/2025); the 2025-26 session ended 11/30/2026 without enactment per the bill history.",
+  "ix": "PA uses standard review levels: Level 2 for certified inverter systems <=2 MW on radial circuits, Level 3 up to 5 MW, and Level 4 expedited review for non-exporting facilities. No Duquesne hosting-capacity map was found. Duquesne publishes 'Distribution System Generation Interconnection Requirements' (Rev. 0, 9/9/2024) and takes applications via an online interconnection portal; fee schedule not confirmed.",
+  "considerations": "Last base rate case (R-2024-3046523) settled at a $85.1M net distribution increase effective 12/20/2024 (rates through a FPFTY ending 12/31/2025); no 2026 base rate case was found. Residential PTC rose 2.84% to 14.14 c/kWh on 6/1/2026 while small-business PTC held steady or dipped. Retail choice territory.",
+  "sources": [
+   [
+    "52 Pa. Code \u00a7 75.13 - Net metering general provisions (Cornell LII)",
+    "https://law.cornell.edu/regulations/pennsylvania/52-Pa-Code-SS-75-13"
+   ],
+   [
+    "PA PUC Net Metering & Interconnection Report 2021-2023",
+    "https://www.puc.pa.gov/media/2652/net-metering-interconnection-report-2021-2023_final.pdf"
+   ],
+   [
+    "PA General Assembly - HB 504 (Community Energy) bill history",
+    "https://www.palegis.us/legislation/bills/2025/hb504"
+   ],
+   [
+    "PA PUC - Consumer reminder: summer electric price changes begin 6/1/26",
+    "https://www.puc.pa.gov/press-release/2026/consumer-reminder-summer-electric-price-changes-begin-today-6-1-26"
+   ],
+   [
+    "PA PUC filing - Duquesne Light 2024 rate case Joint Petition for Settlement (8/16/2024)",
+    "https://www.puc.pa.gov/pcdocs/1845175.pdf"
+   ],
+   [
+    "Duquesne Light - Distribution System Generation Interconnection Requirements (via PJM)",
+    "https://ftp.pjm.com/-/media/planning/plan-standards/private-duquesne/duquesne-light-connection-standards.ashx"
+   ]
+  ],
+  "confidence": "Low"
+ },
+ {
+  "id": "U004",
+  "programs": "PA net metering (52 Pa. Code ch. 75): non-residential systems up to 3 MW (3-5 MW if made available to the grid in emergencies/microgrids); monthly excess credited and annual surplus paid at the price-to-compare; virtual meter aggregation allowed for same-customer properties at customer expense. FirstEnergy PA net metering is via its Net Energy Metering Rider; excess generation is not tracked or credited until FE installs the bi-directional meter after approval to operate (can take weeks). No statewide community solar: HB 504 (Community Energy) passed the House 114-89 on 5/7/2025 but its last action is referral to the Senate Consumer Protection committee (5/22/2025); the 2025-26 session ended 11/30/2026 without enactment per the bill history.",
+  "ix": "PA uses standard review levels: Level 2 for certified inverter systems <=2 MW on radial circuits, Level 3 up to 5 MW, and Level 4 expedited review for non-exporting facilities. Shared across all four FE PA districts: one online portal (interconnect.firstenergycorp.com), fees of $100 (Level 1), $250+$1/kW (Level 2), $350+$2/kW (Level 3/4), and IEEE 1547-2018 inverter settings required. No PA hosting-capacity map found (FirstEnergy publishes one only for Ohio/NJ). Since June 2025, net-metering applications >=500 kW at Level 3/4 go to the PA PUC for a net-metering eligibility ruling in parallel with scoping and studies; upgrades are paid 10%/40%/50% under a Construction Services Agreement. District contact: ME_interconnection@firstenergycorp.com.",
+  "considerations": "The four districts are now one company (FirstEnergy Pennsylvania Electric Co.) but keep separate tariff rates; the last base case (R-2024-3047068) settled at ~$225M/yr combined (vs. ~$502M asked), effective 1/1/2025, with a stay-out until at least 1/1/2027, so a new FE PA filing is possible in 2027. Retail choice territory. Met-Ed-specific: the 2024 settlement raised a 1,000 kWh residential bill 1.9%; residential PTC rose 7.6% to 13.951 c/kWh on 6/1/2026, while Met-Ed's small-business PTC held steady or dipped slightly.",
+  "sources": [
+   [
+    "52 Pa. Code \u00a7 75.13 - Net metering general provisions (Cornell LII)",
+    "https://law.cornell.edu/regulations/pennsylvania/52-Pa-Code-SS-75-13"
+   ],
+   [
+    "PA PUC Net Metering & Interconnection Report 2021-2023",
+    "https://www.puc.pa.gov/media/2652/net-metering-interconnection-report-2021-2023_final.pdf"
+   ],
+   [
+    "PA General Assembly - HB 504 (Community Energy) bill history",
+    "https://www.palegis.us/legislation/bills/2025/hb504"
+   ],
+   [
+    "FirstEnergy - Pennsylvania Interconnection (Met-Ed, Penelec, Penn Power, West Penn)",
+    "https://firstenergycorp.com/feconnect/pennsylvania.html"
+   ],
+   [
+    "FirstEnergy PA - Net metering process flow for applications 500 kW or greater",
+    "https://www.firstenergycorp.com/content/dam/feconnect/files/retail/pa/FEPA-500kW-or-Greater-Net-Metering-Application-Process-Flow-Chart.pdf"
+   ],
+   [
+    "PA PUC - PUC approves settlement for FirstEnergy electric distribution rates (11/21/2024)",
+    "https://www.puc.pa.gov/press-release/2024/puc-approves-settlement-for-substantially-smaller-rate-changes-for-firstenergy-s-electric-distribution-services-11212024"
+   ],
+   [
+    "PA PUC - Consumer reminder: summer electric price changes begin 6/1/26",
+    "https://www.puc.pa.gov/press-release/2026/consumer-reminder-summer-electric-price-changes-begin-today-6-1-26"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U005",
+  "programs": "PA net metering (52 Pa. Code ch. 75): non-residential systems up to 3 MW (3-5 MW if made available to the grid in emergencies/microgrids); monthly excess credited and annual surplus paid at the price-to-compare; virtual meter aggregation allowed for same-customer properties at customer expense. FirstEnergy PA net metering is via its Net Energy Metering Rider; excess generation is not tracked or credited until FE installs the bi-directional meter after approval to operate (can take weeks). No statewide community solar: HB 504 (Community Energy) passed the House 114-89 on 5/7/2025 but its last action is referral to the Senate Consumer Protection committee (5/22/2025); the 2025-26 session ended 11/30/2026 without enactment per the bill history.",
+  "ix": "PA uses standard review levels: Level 2 for certified inverter systems <=2 MW on radial circuits, Level 3 up to 5 MW, and Level 4 expedited review for non-exporting facilities. Shared across all four FE PA districts: one online portal (interconnect.firstenergycorp.com), fees of $100 (Level 1), $250+$1/kW (Level 2), $350+$2/kW (Level 3/4), and IEEE 1547-2018 inverter settings required. No PA hosting-capacity map found (FirstEnergy publishes one only for Ohio/NJ). Since June 2025, net-metering applications >=500 kW at Level 3/4 go to the PA PUC for a net-metering eligibility ruling in parallel with scoping and studies; upgrades are paid 10%/40%/50% under a Construction Services Agreement. District contact: PN_interconnection@firstenergycorp.com.",
+  "considerations": "The four districts are now one company (FirstEnergy Pennsylvania Electric Co.) but keep separate tariff rates; the last base case (R-2024-3047068) settled at ~$225M/yr combined (vs. ~$502M asked), effective 1/1/2025, with a stay-out until at least 1/1/2027, so a new FE PA filing is possible in 2027. Retail choice territory. Penelec-specific: the 2024 settlement raised a 1,000 kWh residential bill 4.1%; on 6/1/2026 residential PTC rose 11.88% to 13.142 c/kWh (largest among FE PA districts) and small-business PTC rose more than 6% - supportive of solar savings.",
+  "sources": [
+   [
+    "52 Pa. Code \u00a7 75.13 - Net metering general provisions (Cornell LII)",
+    "https://law.cornell.edu/regulations/pennsylvania/52-Pa-Code-SS-75-13"
+   ],
+   [
+    "PA PUC Net Metering & Interconnection Report 2021-2023",
+    "https://www.puc.pa.gov/media/2652/net-metering-interconnection-report-2021-2023_final.pdf"
+   ],
+   [
+    "PA General Assembly - HB 504 (Community Energy) bill history",
+    "https://www.palegis.us/legislation/bills/2025/hb504"
+   ],
+   [
+    "FirstEnergy - Pennsylvania Interconnection (Met-Ed, Penelec, Penn Power, West Penn)",
+    "https://firstenergycorp.com/feconnect/pennsylvania.html"
+   ],
+   [
+    "FirstEnergy PA - Net metering process flow for applications 500 kW or greater",
+    "https://www.firstenergycorp.com/content/dam/feconnect/files/retail/pa/FEPA-500kW-or-Greater-Net-Metering-Application-Process-Flow-Chart.pdf"
+   ],
+   [
+    "PA PUC - PUC approves settlement for FirstEnergy electric distribution rates (11/21/2024)",
+    "https://www.puc.pa.gov/press-release/2024/puc-approves-settlement-for-substantially-smaller-rate-changes-for-firstenergy-s-electric-distribution-services-11212024"
+   ],
+   [
+    "PA PUC - Consumer reminder: summer electric price changes begin 6/1/26",
+    "https://www.puc.pa.gov/press-release/2026/consumer-reminder-summer-electric-price-changes-begin-today-6-1-26"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U006",
+  "programs": "PA net metering (52 Pa. Code ch. 75): non-residential systems up to 3 MW (3-5 MW if made available to the grid in emergencies/microgrids); monthly excess credited and annual surplus paid at the price-to-compare; virtual meter aggregation allowed for same-customer properties at customer expense. FirstEnergy PA net metering is via its Net Energy Metering Rider; excess generation is not tracked or credited until FE installs the bi-directional meter after approval to operate (can take weeks). No statewide community solar: HB 504 (Community Energy) passed the House 114-89 on 5/7/2025 but its last action is referral to the Senate Consumer Protection committee (5/22/2025); the 2025-26 session ended 11/30/2026 without enactment per the bill history.",
+  "ix": "PA uses standard review levels: Level 2 for certified inverter systems <=2 MW on radial circuits, Level 3 up to 5 MW, and Level 4 expedited review for non-exporting facilities. Shared across all four FE PA districts: one online portal (interconnect.firstenergycorp.com), fees of $100 (Level 1), $250+$1/kW (Level 2), $350+$2/kW (Level 3/4), and IEEE 1547-2018 inverter settings required. No PA hosting-capacity map found (FirstEnergy publishes one only for Ohio/NJ). Since June 2025, net-metering applications >=500 kW at Level 3/4 go to the PA PUC for a net-metering eligibility ruling in parallel with scoping and studies; upgrades are paid 10%/40%/50% under a Construction Services Agreement. District contact: PP_interconnection@firstenergycorp.com.",
+  "considerations": "The four districts are now one company (FirstEnergy Pennsylvania Electric Co.) but keep separate tariff rates; the last base case (R-2024-3047068) settled at ~$225M/yr combined (vs. ~$502M asked), effective 1/1/2025, with a stay-out until at least 1/1/2027, so a new FE PA filing is possible in 2027. Retail choice territory. Penn Power-specific: the 2024 settlement raised a 1,000 kWh residential bill 4.5%; residential PTC rose 6.9% to 13.477 c/kWh on 6/1/2026, while small-business PTC held steady or dipped slightly.",
+  "sources": [
+   [
+    "52 Pa. Code \u00a7 75.13 - Net metering general provisions (Cornell LII)",
+    "https://law.cornell.edu/regulations/pennsylvania/52-Pa-Code-SS-75-13"
+   ],
+   [
+    "PA PUC Net Metering & Interconnection Report 2021-2023",
+    "https://www.puc.pa.gov/media/2652/net-metering-interconnection-report-2021-2023_final.pdf"
+   ],
+   [
+    "PA General Assembly - HB 504 (Community Energy) bill history",
+    "https://www.palegis.us/legislation/bills/2025/hb504"
+   ],
+   [
+    "FirstEnergy - Pennsylvania Interconnection (Met-Ed, Penelec, Penn Power, West Penn)",
+    "https://firstenergycorp.com/feconnect/pennsylvania.html"
+   ],
+   [
+    "FirstEnergy PA - Net metering process flow for applications 500 kW or greater",
+    "https://www.firstenergycorp.com/content/dam/feconnect/files/retail/pa/FEPA-500kW-or-Greater-Net-Metering-Application-Process-Flow-Chart.pdf"
+   ],
+   [
+    "PA PUC - PUC approves settlement for FirstEnergy electric distribution rates (11/21/2024)",
+    "https://www.puc.pa.gov/press-release/2024/puc-approves-settlement-for-substantially-smaller-rate-changes-for-firstenergy-s-electric-distribution-services-11212024"
+   ],
+   [
+    "PA PUC - Consumer reminder: summer electric price changes begin 6/1/26",
+    "https://www.puc.pa.gov/press-release/2026/consumer-reminder-summer-electric-price-changes-begin-today-6-1-26"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U007",
+  "programs": "PA net metering (52 Pa. Code ch. 75): non-residential systems up to 3 MW (3-5 MW if made available to the grid in emergencies/microgrids); monthly excess credited and annual surplus paid at the price-to-compare; virtual meter aggregation allowed for same-customer properties at customer expense. FirstEnergy PA net metering is via its Net Energy Metering Rider; excess generation is not tracked or credited until FE installs the bi-directional meter after approval to operate (can take weeks). No statewide community solar: HB 504 (Community Energy) passed the House 114-89 on 5/7/2025 but its last action is referral to the Senate Consumer Protection committee (5/22/2025); the 2025-26 session ended 11/30/2026 without enactment per the bill history.",
+  "ix": "PA uses standard review levels: Level 2 for certified inverter systems <=2 MW on radial circuits, Level 3 up to 5 MW, and Level 4 expedited review for non-exporting facilities. Shared across all four FE PA districts: one online portal (interconnect.firstenergycorp.com), fees of $100 (Level 1), $250+$1/kW (Level 2), $350+$2/kW (Level 3/4), and IEEE 1547-2018 inverter settings required. No PA hosting-capacity map found (FirstEnergy publishes one only for Ohio/NJ). Since June 2025, net-metering applications >=500 kW at Level 3/4 go to the PA PUC for a net-metering eligibility ruling in parallel with scoping and studies; upgrades are paid 10%/40%/50% under a Construction Services Agreement. District contact: WP_interconnection@firstenergycorp.com.",
+  "considerations": "The four districts are now one company (FirstEnergy Pennsylvania Electric Co.) but keep separate tariff rates; the last base case (R-2024-3047068) settled at ~$225M/yr combined (vs. ~$502M asked), effective 1/1/2025, with a stay-out until at least 1/1/2027, so a new FE PA filing is possible in 2027. Retail choice territory. West Penn-specific: the 2024 settlement raised a 1,000 kWh residential bill 6.2% (largest of the four); residential PTC rose 10.3% to 12.075 c/kWh on 6/1/2026 but remains the lowest FE PA default price, and small-business PTC held steady or dipped slightly.",
+  "sources": [
+   [
+    "52 Pa. Code \u00a7 75.13 - Net metering general provisions (Cornell LII)",
+    "https://law.cornell.edu/regulations/pennsylvania/52-Pa-Code-SS-75-13"
+   ],
+   [
+    "PA PUC Net Metering & Interconnection Report 2021-2023",
+    "https://www.puc.pa.gov/media/2652/net-metering-interconnection-report-2021-2023_final.pdf"
+   ],
+   [
+    "PA General Assembly - HB 504 (Community Energy) bill history",
+    "https://www.palegis.us/legislation/bills/2025/hb504"
+   ],
+   [
+    "FirstEnergy - Pennsylvania Interconnection (Met-Ed, Penelec, Penn Power, West Penn)",
+    "https://firstenergycorp.com/feconnect/pennsylvania.html"
+   ],
+   [
+    "FirstEnergy PA - Net metering process flow for applications 500 kW or greater",
+    "https://www.firstenergycorp.com/content/dam/feconnect/files/retail/pa/FEPA-500kW-or-Greater-Net-Metering-Application-Process-Flow-Chart.pdf"
+   ],
+   [
+    "PA PUC - PUC approves settlement for FirstEnergy electric distribution rates (11/21/2024)",
+    "https://www.puc.pa.gov/press-release/2024/puc-approves-settlement-for-substantially-smaller-rate-changes-for-firstenergy-s-electric-distribution-services-11212024"
+   ],
+   [
+    "PA PUC - Consumer reminder: summer electric price changes begin 6/1/26",
+    "https://www.puc.pa.gov/press-release/2026/consumer-reminder-summer-electric-price-changes-begin-today-6-1-26"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U297",
+  "programs": "Ohio net metering (OAC 4901:1-10-28): on-premises systems sized <=120% of the customer's annual requirements; monthly excess is a bill credit at the energy component of the utility's standard service offer, carried forward with no required cash payout (shopping customers get whatever their CRES contract offers). No utility-administered solar rebates were found. Community solar: HB 303 (Community Energy Pilot, up to 1,500 MW) passed the House 77-8 on 11/19/2025 and had a Senate Energy Committee hearing in April 2026; not enacted per latest sources found.",
+  "ix": "Ohio interconnection rules (OAC 4901:1-22, revised eff. 7/20/2026): $300 pre-application report due within 14 days showing circuit/substation capacity, existing and queued generation, and available capacity; receipt notice within 14 days (Level 1) or 21 days (Levels 2-3). HB 15 required every EDU to post a hosting-capacity map by 5/31/2026 with at least quarterly updates; PUCO (docket 25-0765-EL-UNC) declined nodal detail, monthly updates or downloadable data. AEP Ohio publishes a hosting-capacity map (load and generation views; existing-DER data refreshed daily) at https://www.aepohio.com/company/about/hosting-capacity (questions: AEPOH-HostingCapacity@aep.com), and posts its Minimum Requirements for Interconnection Service (rev. 7/20/2026).",
+  "considerations": "HB 15 (signed May 2025) ends electric security plans, requires distribution rate cases every 3 years, repeals the HB 6 coal-plant subsidies, and lets behind-the-meter generation sit on adjacent property rather than only the customer's premises - helpful for C&I and multi-business 'self-power' setups. Retail choice state. PUCO approved a settlement in AEP Ohio's distribution case (25-0392-EL-AIR) on 4/1/2026: +$11M base distribution revenue vs. $97M asked, offset by a temporary credit (-$1.22/mo for a 1,000 kWh residential customer), but a transmission-charge increase two weeks earlier means most bills still rose net. Commercial-class impacts not found.",
+  "sources": [
+   [
+    "Ohio Adm. Code 4901:1-10-28 - Net metering",
+    "https://codes.ohio.gov/ohio-administrative-code/rule-4901:1-10-28"
+   ],
+   [
+    "Ohio Adm. Code 4901:1-22-04 - Interconnection application process (eff. 7/20/2026)",
+    "https://codes.ohio.gov/ohio-administrative-code/rule-4901:1-22-04"
+   ],
+   [
+    "Ohio House - HB 303 (Community Energy Pilot) committee activity",
+    "https://www.ohiohouse.gov/legislation/136/hb303/committee"
+   ],
+   [
+    "Solar Power World - Ohio House passes bipartisan bill to enable community solar (Nov 2025)",
+    "https://www.solarpowerworldonline.com/2025/11/ohio-house-passes-bipartisan-bill-to-enable-community-solar-programs/"
+   ],
+   [
+    "Canary Media - Why the solar industry is counting Ohio's newest energy law (HB 15) as a win",
+    "https://www.canarymedia.com/articles/solar/ohio-law-power-generation-hb-15"
+   ],
+   [
+    "PUCO bulletin - Rate cases, reimagined (3/31/2026; HB 15 hosting capacity maps due 5/31/2026)",
+    "https://content.govdelivery.com/accounts/OHPUC/bulletins/40eba7c"
+   ],
+   [
+    "IREC - Ruling by Ohio regulators undermines grid data transparency (5/13/2026)",
+    "https://irecusa.org/blog/irec-news/ruling-by-ohio-regulators-undermines-grid-data-transparency-and-efficient-energy-and-ev-charger-development/"
+   ],
+   [
+    "AEP Ohio - Hosting capacity",
+    "https://www.aepohio.com/company/about/hosting-capacity"
+   ],
+   [
+    "AEP Ohio - Minimum Requirements for Interconnection Service (7/20/2026)",
+    "https://www.aepohio.com/lib/docs/business/builders/Minimum_Requirements_for_Interconnection_Service_20260720.pdf"
+   ],
+   [
+    "Ohio Environmental Council - Statement on PUCO approval of AEP Ohio distribution rate increase (4/1/2026)",
+    "https://theoec.org/news-and-information/statement-on-pucos-approval-of-aep-ohios-distribution-rate-increase/"
+   ],
+   [
+    "WYSU - State utilities commission approves AEP Ohio rate changes (4/2/2026)",
+    "https://wysu.org/ohio-news/2026-04-02/state-utilities-commission-approves-aep-ohio-rate-changes"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U298",
+  "programs": "Ohio net metering (OAC 4901:1-10-28): on-premises systems sized <=120% of the customer's annual requirements; monthly excess is a bill credit at the energy component of the utility's standard service offer, carried forward with no required cash payout (shopping customers get whatever their CRES contract offers). No utility-administered solar rebates were found. Community solar: HB 303 (Community Energy Pilot, up to 1,500 MW) passed the House 77-8 on 11/19/2025 and had a Senate Energy Committee hearing in April 2026; not enacted per latest sources found.",
+  "ix": "Ohio interconnection rules (OAC 4901:1-22, revised eff. 7/20/2026): $300 pre-application report due within 14 days showing circuit/substation capacity, existing and queued generation, and available capacity; receipt notice within 14 days (Level 1) or 21 days (Levels 2-3). HB 15 required every EDU to post a hosting-capacity map by 5/31/2026 with at least quarterly updates; PUCO (docket 25-0765-EL-UNC) declined nodal detail, monthly updates or downloadable data. Duke Energy Ohio is subject to the same HB 15 map mandate, but its Ohio hosting-capacity map URL could not be confirmed; ask Duke for a pre-application report before siting.",
+  "considerations": "HB 15 (signed May 2025) ends electric security plans, requires distribution rate cases every 3 years, repeals the HB 6 coal-plant subsidies, and lets behind-the-meter generation sit on adjacent property rather than only the customer's premises - helpful for C&I and multi-business 'self-power' setups. Retail choice state. Duke Energy Ohio has a pending distribution rate case (26-0132-EL-AIR, filed spring 2026; first increase since 2021) that OCC describes as a ~38% increase in distribution charges (~$8.32/mo typical residential), with rates effective in 2027 if approved and public hearings Dec 1 and Dec 10, 2026. Commercial-class impacts not found.",
+  "sources": [
+   [
+    "Ohio Adm. Code 4901:1-10-28 - Net metering",
+    "https://codes.ohio.gov/ohio-administrative-code/rule-4901:1-10-28"
+   ],
+   [
+    "Ohio Adm. Code 4901:1-22-04 - Interconnection application process (eff. 7/20/2026)",
+    "https://codes.ohio.gov/ohio-administrative-code/rule-4901:1-22-04"
+   ],
+   [
+    "Ohio House - HB 303 (Community Energy Pilot) committee activity",
+    "https://www.ohiohouse.gov/legislation/136/hb303/committee"
+   ],
+   [
+    "Solar Power World - Ohio House passes bipartisan bill to enable community solar (Nov 2025)",
+    "https://www.solarpowerworldonline.com/2025/11/ohio-house-passes-bipartisan-bill-to-enable-community-solar-programs/"
+   ],
+   [
+    "Canary Media - Why the solar industry is counting Ohio's newest energy law (HB 15) as a win",
+    "https://www.canarymedia.com/articles/solar/ohio-law-power-generation-hb-15"
+   ],
+   [
+    "PUCO bulletin - Rate cases, reimagined (3/31/2026; HB 15 hosting capacity maps due 5/31/2026)",
+    "https://content.govdelivery.com/accounts/OHPUC/bulletins/40eba7c"
+   ],
+   [
+    "IREC - Ruling by Ohio regulators undermines grid data transparency (5/13/2026)",
+    "https://irecusa.org/blog/irec-news/ruling-by-ohio-regulators-undermines-grid-data-transparency-and-efficient-energy-and-ev-charger-development/"
+   ],
+   [
+    "Ohio Consumers' Counsel - Duke Energy Ohio rate increase 26-0132-EL-AIR",
+    "https://occ.ohio.gov/factsheet/duke-energy-ohio-rate-increase-26-0132-el-air"
+   ]
+  ],
+  "confidence": "Low"
+ },
+ {
+  "id": "U299",
+  "programs": "Ohio net metering (OAC 4901:1-10-28): on-premises systems sized <=120% of the customer's annual requirements; monthly excess is a bill credit at the energy component of the utility's standard service offer, carried forward with no required cash payout (shopping customers get whatever their CRES contract offers). No utility-administered solar rebates were found. Community solar: HB 303 (Community Energy Pilot, up to 1,500 MW) passed the House 77-8 on 11/19/2025 and had a Senate Energy Committee hearing in April 2026; not enacted per latest sources found.",
+  "ix": "Ohio interconnection rules (OAC 4901:1-22, revised eff. 7/20/2026): $300 pre-application report due within 14 days showing circuit/substation capacity, existing and queued generation, and available capacity; receipt notice within 14 days (Level 1) or 21 days (Levels 2-3). HB 15 required every EDU to post a hosting-capacity map by 5/31/2026 with at least quarterly updates; PUCO (docket 25-0765-EL-UNC) declined nodal detail, monthly updates or downloadable data. AES Ohio publishes an HB 15 hosting-capacity map (generation or load view; queued load/generation refreshed quarterly, full analysis yearly; thermal and voltage constraints only, excludes 1- and 2-phase lines): https://aesohio.maps.arcgis.com/apps/dashboards/c860ca4f410241bca364a139806c8b04",
+  "considerations": "HB 15 (signed May 2025) ends electric security plans, requires distribution rate cases every 3 years, repeals the HB 6 coal-plant subsidies, and lets behind-the-meter generation sit on adjacent property rather than only the customer's premises - helpful for C&I and multi-business 'self-power' setups. Retail choice state. PUCO accepted a settlement on 11/5/2025 in case 24-1009-EL-AIR raising base distribution revenue $168M/yr (vs. $235M asked). AES Ohio then filed the first HB 15 multi-year case (25-0958-EL-AIR) seeking ~$143M over 2027-2029 (residential +3.5%/+2.5%/+1.2% per year); pending. AES says its T&D rates remain the lowest among Ohio IOUs.",
+  "sources": [
+   [
+    "Ohio Adm. Code 4901:1-10-28 - Net metering",
+    "https://codes.ohio.gov/ohio-administrative-code/rule-4901:1-10-28"
+   ],
+   [
+    "Ohio Adm. Code 4901:1-22-04 - Interconnection application process (eff. 7/20/2026)",
+    "https://codes.ohio.gov/ohio-administrative-code/rule-4901:1-22-04"
+   ],
+   [
+    "Ohio House - HB 303 (Community Energy Pilot) committee activity",
+    "https://www.ohiohouse.gov/legislation/136/hb303/committee"
+   ],
+   [
+    "Solar Power World - Ohio House passes bipartisan bill to enable community solar (Nov 2025)",
+    "https://www.solarpowerworldonline.com/2025/11/ohio-house-passes-bipartisan-bill-to-enable-community-solar-programs/"
+   ],
+   [
+    "Canary Media - Why the solar industry is counting Ohio's newest energy law (HB 15) as a win",
+    "https://www.canarymedia.com/articles/solar/ohio-law-power-generation-hb-15"
+   ],
+   [
+    "PUCO bulletin - Rate cases, reimagined (3/31/2026; HB 15 hosting capacity maps due 5/31/2026)",
+    "https://content.govdelivery.com/accounts/OHPUC/bulletins/40eba7c"
+   ],
+   [
+    "IREC - Ruling by Ohio regulators undermines grid data transparency (5/13/2026)",
+    "https://irecusa.org/blog/irec-news/ruling-by-ohio-regulators-undermines-grid-data-transparency-and-efficient-energy-and-ev-charger-development/"
+   ],
+   [
+    "AES Ohio - Hosting capacity map",
+    "https://www.aes-ohio.com/hosting-capacity-map"
+   ],
+   [
+    "PUCO bulletin - PUCO accepts settlement agreement in AES Ohio rate case",
+    "https://content.govdelivery.com/accounts/OHPUC/bulletins/3fa2d6d"
+   ],
+   [
+    "AES Ohio - PUCO approves AES Ohio distribution rate case",
+    "https://www.aes-ohio.com/press-release/puco-approves-aes-ohio-distribution-rate-case"
+   ],
+   [
+    "Ohio Consumers' Counsel - AES Ohio rate increase 25-0958-EL-AIR",
+    "https://occ.ohio.gov/factsheet/aes-ohio-rate-increase-25-0958-el-air"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U300",
+  "programs": "Ohio net metering (OAC 4901:1-10-28): on-premises systems sized <=120% of the customer's annual requirements; monthly excess is a bill credit at the energy component of the utility's standard service offer, carried forward with no required cash payout (shopping customers get whatever their CRES contract offers). No utility-administered solar rebates were found. Community solar: HB 303 (Community Energy Pilot, up to 1,500 MW) passed the House 77-8 on 11/19/2025 and had a Senate Energy Committee hearing in April 2026; not enacted per latest sources found.",
+  "ix": "Ohio interconnection rules (OAC 4901:1-22, revised eff. 7/20/2026): $300 pre-application report due within 14 days showing circuit/substation capacity, existing and queued generation, and available capacity; receipt notice within 14 days (Level 1) or 21 days (Levels 2-3). HB 15 required every EDU to post a hosting-capacity map by 5/31/2026 with at least quarterly updates; PUCO (docket 25-0765-EL-UNC) declined nodal detail, monthly updates or downloadable data. FirstEnergy's Ohio map (shared by Ohio Edison, CEI and Toledo Edison) shows generation, load and battery hosting capacity by hexagon/feeder with limiting factor (thermal, voltage, 3V0 ground-fault overvoltage) and queued/in-service DER; queues refresh quarterly, full analysis yearly, networked feeders not mapped, and applicants pay required upgrades: https://experience.arcgis.com/experience/48c0a5e1d9f64ea5aa77388b0a2399d9",
+  "considerations": "HB 15 (signed May 2025) ends electric security plans, requires distribution rate cases every 3 years, repeals the HB 6 coal-plant subsidies, and lets behind-the-meter generation sit on adjacent property rather than only the customer's premises - helpful for C&I and multi-business 'self-power' setups. Retail choice state. Shared FE Ohio context: PUCO's 11/19/2025 order in 24-0468-EL-AIR lifted the base-rate freeze for a $34M combined net revenue increase at a 9.63% ROE; in Feb 2026 PUCO spread $245M of storm costs over a longer period to soften bills. The three utilities filed their first HB 15 Three-Year Rate Plan (26-0347-EL-AIR) on 5/26/2026, pending. Ohio Edison-specific: the plan proposes an average 2.2%/yr increase (~$4.26/mo residential) over three years.",
+  "sources": [
+   [
+    "Ohio Adm. Code 4901:1-10-28 - Net metering",
+    "https://codes.ohio.gov/ohio-administrative-code/rule-4901:1-10-28"
+   ],
+   [
+    "Ohio Adm. Code 4901:1-22-04 - Interconnection application process (eff. 7/20/2026)",
+    "https://codes.ohio.gov/ohio-administrative-code/rule-4901:1-22-04"
+   ],
+   [
+    "Ohio House - HB 303 (Community Energy Pilot) committee activity",
+    "https://www.ohiohouse.gov/legislation/136/hb303/committee"
+   ],
+   [
+    "Solar Power World - Ohio House passes bipartisan bill to enable community solar (Nov 2025)",
+    "https://www.solarpowerworldonline.com/2025/11/ohio-house-passes-bipartisan-bill-to-enable-community-solar-programs/"
+   ],
+   [
+    "Canary Media - Why the solar industry is counting Ohio's newest energy law (HB 15) as a win",
+    "https://www.canarymedia.com/articles/solar/ohio-law-power-generation-hb-15"
+   ],
+   [
+    "PUCO bulletin - Rate cases, reimagined (3/31/2026; HB 15 hosting capacity maps due 5/31/2026)",
+    "https://content.govdelivery.com/accounts/OHPUC/bulletins/40eba7c"
+   ],
+   [
+    "IREC - Ruling by Ohio regulators undermines grid data transparency (5/13/2026)",
+    "https://irecusa.org/blog/irec-news/ruling-by-ohio-regulators-undermines-grid-data-transparency-and-efficient-energy-and-ev-charger-development/"
+   ],
+   [
+    "FirstEnergy - Ohio Distribution System Hosting Capacity Map",
+    "https://www.firstenergycorp.com/feconnect/ohio-interconnection/oh-hosting-capacity-map.html"
+   ],
+   [
+    "FirstEnergy - Ohio base rate case order summary (24-0468-EL-AIR, 11/19/2025)",
+    "https://s27.q4cdn.com/655807321/files/doc_downloads/2025/11/OH-Base-Rate-Case_11-19-25_Final.pdf"
+   ],
+   [
+    "FirstEnergy - Ohio electric companies file three-year rate plan (5/26/2026)",
+    "https://www.firstenergycorp.com/newsroom/news_articles/oh-electric-companies-file-three-year-rate-plan.html"
+   ],
+   [
+    "FirstEnergy - Ohio electric companies plan to file first three-year rate plan (per-company increases)",
+    "https://www.firstenergycorp.com/newsroom/news_articles/oh-electric-companies-plan-to-file-three-year-rate-plan.html"
+   ],
+   [
+    "Ohio Consumers' Counsel - FirstEnergy rate increase 26-0347-EL-AIR",
+    "https://occ.ohio.gov/factsheet/firstenergy-rate-increase-26-0347-el-air"
+   ],
+   [
+    "PUCO bulletin - PUCO orders FirstEnergy's Ohio utilities to reduce bill impact of distribution rate change (Feb 2026)",
+    "https://content.govdelivery.com/accounts/OHPUC/bulletins/40a718d"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U301",
+  "programs": "Ohio net metering (OAC 4901:1-10-28): on-premises systems sized <=120% of the customer's annual requirements; monthly excess is a bill credit at the energy component of the utility's standard service offer, carried forward with no required cash payout (shopping customers get whatever their CRES contract offers). No utility-administered solar rebates were found. Community solar: HB 303 (Community Energy Pilot, up to 1,500 MW) passed the House 77-8 on 11/19/2025 and had a Senate Energy Committee hearing in April 2026; not enacted per latest sources found.",
+  "ix": "Ohio interconnection rules (OAC 4901:1-22, revised eff. 7/20/2026): $300 pre-application report due within 14 days showing circuit/substation capacity, existing and queued generation, and available capacity; receipt notice within 14 days (Level 1) or 21 days (Levels 2-3). HB 15 required every EDU to post a hosting-capacity map by 5/31/2026 with at least quarterly updates; PUCO (docket 25-0765-EL-UNC) declined nodal detail, monthly updates or downloadable data. FirstEnergy's Ohio map (shared by Ohio Edison, CEI and Toledo Edison) shows generation, load and battery hosting capacity by hexagon/feeder with limiting factor (thermal, voltage, 3V0 ground-fault overvoltage) and queued/in-service DER; queues refresh quarterly, full analysis yearly, networked feeders not mapped, and applicants pay required upgrades: https://experience.arcgis.com/experience/48c0a5e1d9f64ea5aa77388b0a2399d9",
+  "considerations": "HB 15 (signed May 2025) ends electric security plans, requires distribution rate cases every 3 years, repeals the HB 6 coal-plant subsidies, and lets behind-the-meter generation sit on adjacent property rather than only the customer's premises - helpful for C&I and multi-business 'self-power' setups. Retail choice state. Shared FE Ohio context: PUCO's 11/19/2025 order in 24-0468-EL-AIR lifted the base-rate freeze for a $34M combined net revenue increase at a 9.63% ROE; in Feb 2026 PUCO spread $245M of storm costs over a longer period to soften bills. The three utilities filed their first HB 15 Three-Year Rate Plan (26-0347-EL-AIR) on 5/26/2026, pending. CEI-specific: the plan proposes an average 2.6%/yr increase (~$5.15/mo residential) over three years.",
+  "sources": [
+   [
+    "Ohio Adm. Code 4901:1-10-28 - Net metering",
+    "https://codes.ohio.gov/ohio-administrative-code/rule-4901:1-10-28"
+   ],
+   [
+    "Ohio Adm. Code 4901:1-22-04 - Interconnection application process (eff. 7/20/2026)",
+    "https://codes.ohio.gov/ohio-administrative-code/rule-4901:1-22-04"
+   ],
+   [
+    "Ohio House - HB 303 (Community Energy Pilot) committee activity",
+    "https://www.ohiohouse.gov/legislation/136/hb303/committee"
+   ],
+   [
+    "Solar Power World - Ohio House passes bipartisan bill to enable community solar (Nov 2025)",
+    "https://www.solarpowerworldonline.com/2025/11/ohio-house-passes-bipartisan-bill-to-enable-community-solar-programs/"
+   ],
+   [
+    "Canary Media - Why the solar industry is counting Ohio's newest energy law (HB 15) as a win",
+    "https://www.canarymedia.com/articles/solar/ohio-law-power-generation-hb-15"
+   ],
+   [
+    "PUCO bulletin - Rate cases, reimagined (3/31/2026; HB 15 hosting capacity maps due 5/31/2026)",
+    "https://content.govdelivery.com/accounts/OHPUC/bulletins/40eba7c"
+   ],
+   [
+    "IREC - Ruling by Ohio regulators undermines grid data transparency (5/13/2026)",
+    "https://irecusa.org/blog/irec-news/ruling-by-ohio-regulators-undermines-grid-data-transparency-and-efficient-energy-and-ev-charger-development/"
+   ],
+   [
+    "FirstEnergy - Ohio Distribution System Hosting Capacity Map",
+    "https://www.firstenergycorp.com/feconnect/ohio-interconnection/oh-hosting-capacity-map.html"
+   ],
+   [
+    "FirstEnergy - Ohio base rate case order summary (24-0468-EL-AIR, 11/19/2025)",
+    "https://s27.q4cdn.com/655807321/files/doc_downloads/2025/11/OH-Base-Rate-Case_11-19-25_Final.pdf"
+   ],
+   [
+    "FirstEnergy - Ohio electric companies file three-year rate plan (5/26/2026)",
+    "https://www.firstenergycorp.com/newsroom/news_articles/oh-electric-companies-file-three-year-rate-plan.html"
+   ],
+   [
+    "FirstEnergy - Ohio electric companies plan to file first three-year rate plan (per-company increases)",
+    "https://www.firstenergycorp.com/newsroom/news_articles/oh-electric-companies-plan-to-file-three-year-rate-plan.html"
+   ],
+   [
+    "Ohio Consumers' Counsel - FirstEnergy rate increase 26-0347-EL-AIR",
+    "https://occ.ohio.gov/factsheet/firstenergy-rate-increase-26-0347-el-air"
+   ],
+   [
+    "PUCO bulletin - PUCO orders FirstEnergy's Ohio utilities to reduce bill impact of distribution rate change (Feb 2026)",
+    "https://content.govdelivery.com/accounts/OHPUC/bulletins/40a718d"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U302",
+  "programs": "Ohio net metering (OAC 4901:1-10-28): on-premises systems sized <=120% of the customer's annual requirements; monthly excess is a bill credit at the energy component of the utility's standard service offer, carried forward with no required cash payout (shopping customers get whatever their CRES contract offers). No utility-administered solar rebates were found. Community solar: HB 303 (Community Energy Pilot, up to 1,500 MW) passed the House 77-8 on 11/19/2025 and had a Senate Energy Committee hearing in April 2026; not enacted per latest sources found.",
+  "ix": "Ohio interconnection rules (OAC 4901:1-22, revised eff. 7/20/2026): $300 pre-application report due within 14 days showing circuit/substation capacity, existing and queued generation, and available capacity; receipt notice within 14 days (Level 1) or 21 days (Levels 2-3). HB 15 required every EDU to post a hosting-capacity map by 5/31/2026 with at least quarterly updates; PUCO (docket 25-0765-EL-UNC) declined nodal detail, monthly updates or downloadable data. FirstEnergy's Ohio map (shared by Ohio Edison, CEI and Toledo Edison) shows generation, load and battery hosting capacity by hexagon/feeder with limiting factor (thermal, voltage, 3V0 ground-fault overvoltage) and queued/in-service DER; queues refresh quarterly, full analysis yearly, networked feeders not mapped, and applicants pay required upgrades: https://experience.arcgis.com/experience/48c0a5e1d9f64ea5aa77388b0a2399d9",
+  "considerations": "HB 15 (signed May 2025) ends electric security plans, requires distribution rate cases every 3 years, repeals the HB 6 coal-plant subsidies, and lets behind-the-meter generation sit on adjacent property rather than only the customer's premises - helpful for C&I and multi-business 'self-power' setups. Retail choice state. Shared FE Ohio context: PUCO's 11/19/2025 order in 24-0468-EL-AIR lifted the base-rate freeze for a $34M combined net revenue increase at a 9.63% ROE; in Feb 2026 PUCO spread $245M of storm costs over a longer period to soften bills. The three utilities filed their first HB 15 Three-Year Rate Plan (26-0347-EL-AIR) on 5/26/2026, pending. Toledo Edison-specific: the plan proposes an average 2.8%/yr increase (~$5.30/mo residential), the highest of the three.",
+  "sources": [
+   [
+    "Ohio Adm. Code 4901:1-10-28 - Net metering",
+    "https://codes.ohio.gov/ohio-administrative-code/rule-4901:1-10-28"
+   ],
+   [
+    "Ohio Adm. Code 4901:1-22-04 - Interconnection application process (eff. 7/20/2026)",
+    "https://codes.ohio.gov/ohio-administrative-code/rule-4901:1-22-04"
+   ],
+   [
+    "Ohio House - HB 303 (Community Energy Pilot) committee activity",
+    "https://www.ohiohouse.gov/legislation/136/hb303/committee"
+   ],
+   [
+    "Solar Power World - Ohio House passes bipartisan bill to enable community solar (Nov 2025)",
+    "https://www.solarpowerworldonline.com/2025/11/ohio-house-passes-bipartisan-bill-to-enable-community-solar-programs/"
+   ],
+   [
+    "Canary Media - Why the solar industry is counting Ohio's newest energy law (HB 15) as a win",
+    "https://www.canarymedia.com/articles/solar/ohio-law-power-generation-hb-15"
+   ],
+   [
+    "PUCO bulletin - Rate cases, reimagined (3/31/2026; HB 15 hosting capacity maps due 5/31/2026)",
+    "https://content.govdelivery.com/accounts/OHPUC/bulletins/40eba7c"
+   ],
+   [
+    "IREC - Ruling by Ohio regulators undermines grid data transparency (5/13/2026)",
+    "https://irecusa.org/blog/irec-news/ruling-by-ohio-regulators-undermines-grid-data-transparency-and-efficient-energy-and-ev-charger-development/"
+   ],
+   [
+    "FirstEnergy - Ohio Distribution System Hosting Capacity Map",
+    "https://www.firstenergycorp.com/feconnect/ohio-interconnection/oh-hosting-capacity-map.html"
+   ],
+   [
+    "FirstEnergy - Ohio base rate case order summary (24-0468-EL-AIR, 11/19/2025)",
+    "https://s27.q4cdn.com/655807321/files/doc_downloads/2025/11/OH-Base-Rate-Case_11-19-25_Final.pdf"
+   ],
+   [
+    "FirstEnergy - Ohio electric companies file three-year rate plan (5/26/2026)",
+    "https://www.firstenergycorp.com/newsroom/news_articles/oh-electric-companies-file-three-year-rate-plan.html"
+   ],
+   [
+    "FirstEnergy - Ohio electric companies plan to file first three-year rate plan (per-company increases)",
+    "https://www.firstenergycorp.com/newsroom/news_articles/oh-electric-companies-plan-to-file-three-year-rate-plan.html"
+   ],
+   [
+    "Ohio Consumers' Counsel - FirstEnergy rate increase 26-0347-EL-AIR",
+    "https://occ.ohio.gov/factsheet/firstenergy-rate-increase-26-0347-el-air"
+   ],
+   [
+    "PUCO bulletin - PUCO orders FirstEnergy's Ohio utilities to reduce bill impact of distribution rate change (Feb 2026)",
+    "https://content.govdelivery.com/accounts/OHPUC/bulletins/40a718d"
+   ]
+  ],
+  "confidence": "Medium"
+ }
+]

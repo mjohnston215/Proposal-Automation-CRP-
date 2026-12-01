@@ -1,0 +1,727 @@
+{
+ "segments": [
+  {
+   "segment": "Manufacturing - 1 shift (<=2,600 operating h/yr)",
+   "lf": 0.35,
+   "lf_low": 0.27,
+   "lf_high": 0.45,
+   "basis": "ITAC median (IQR) for plants reporting <=2,600 production hours: 0.348 (0.274-0.448), n=2,240; FY>=2010 subset 0.353 (n=1,143). Monthly-billed-demand basis (see notes) so true annual-peak LF likely a few points lower.",
+   "sources": [
+    [
+     "DOE Industrial Training and Assessment Center (ITAC/IAC) database, ASSESS table (23,099 assessments, file dated 2026-12-01); LF = 12 x annual kWh / (annual kW-months x 8760), medians/IQR computed by CRP research",
+     "https://itac.university/download"
+    ],
+    [
+     "ORNL/TM-2013/407 Assessment of Industrial Load for Demand Response across U.S. Regions of the Western Interconnect (Fig. 2.5, LF by 2-digit SIC from IAC field data)",
+     "https://info.ornl.gov/sites/publications/files/pub45942.pdf"
+    ]
+   ],
+   "confidence": "medium-high"
+  },
+  {
+   "segment": "Manufacturing - 2 shift (3,500-5,200 h/yr)",
+   "lf": 0.46,
+   "lf_low": 0.37,
+   "lf_high": 0.55,
+   "basis": "ITAC median (IQR) 0.461 (0.370-0.548), n=3,070; FY>=2010 0.458. Monthly-demand basis.",
+   "sources": [
+    [
+     "DOE Industrial Training and Assessment Center (ITAC/IAC) database, ASSESS table (23,099 assessments, file dated 2026-12-01); LF = 12 x annual kWh / (annual kW-months x 8760), medians/IQR computed by CRP research",
+     "https://itac.university/download"
+    ],
+    [
+     "ORNL/TM-2013/407 Assessment of Industrial Load for Demand Response across U.S. Regions of the Western Interconnect (Fig. 2.5, LF by 2-digit SIC from IAC field data)",
+     "https://info.ornl.gov/sites/publications/files/pub45942.pdf"
+    ]
+   ],
+   "confidence": "medium-high"
+  },
+  {
+   "segment": "Manufacturing - 3 shift, 24x5/6 (5,200-7,000 h/yr)",
+   "lf": 0.56,
+   "lf_low": 0.46,
+   "lf_high": 0.64,
+   "basis": "ITAC median (IQR) 0.557 (0.463-0.635), n=3,749. Monthly-demand basis.",
+   "sources": [
+    [
+     "DOE Industrial Training and Assessment Center (ITAC/IAC) database, ASSESS table (23,099 assessments, file dated 2026-12-01); LF = 12 x annual kWh / (annual kW-months x 8760), medians/IQR computed by CRP research",
+     "https://itac.university/download"
+    ],
+    [
+     "ORNL/TM-2013/407 Assessment of Industrial Load for Demand Response across U.S. Regions of the Western Interconnect (Fig. 2.5, LF by 2-digit SIC from IAC field data)",
+     "https://info.ornl.gov/sites/publications/files/pub45942.pdf"
+    ]
+   ],
+   "confidence": "medium-high"
+  },
+  {
+   "segment": "Manufacturing - continuous 24x7 (>=8,000 h/yr)",
+   "lf": 0.69,
+   "lf_low": 0.59,
+   "lf_high": 0.78,
+   "basis": "ITAC median (IQR) 0.693 (0.585-0.779), n=2,787; 7,000-8,000 h bin 0.608. ORNL IAC-derived 2-digit SIC LFs range 0.43 (lumber) to 0.81 (chemicals), most 0.58-0.72. Monthly-demand basis.",
+   "sources": [
+    [
+     "DOE Industrial Training and Assessment Center (ITAC/IAC) database, ASSESS table (23,099 assessments, file dated 2026-12-01); LF = 12 x annual kWh / (annual kW-months x 8760), medians/IQR computed by CRP research",
+     "https://itac.university/download"
+    ],
+    [
+     "ORNL/TM-2013/407 Assessment of Industrial Load for Demand Response across U.S. Regions of the Western Interconnect (Fig. 2.5, LF by 2-digit SIC from IAC field data)",
+     "https://info.ornl.gov/sites/publications/files/pub45942.pdf"
+    ]
+   ],
+   "confidence": "medium-high"
+  },
+  {
+   "segment": "Food processing (NAICS 311 / SIC 20)",
+   "lf": 0.6,
+   "lf_low": 0.48,
+   "lf_high": 0.69,
+   "basis": "ITAC median (IQR) 0.595 (0.478-0.686), n=1,541; meat/poultry 0.634, dairy products 0.625, frozen food 0.562. ORNL SIC 20 = 0.66. Monthly-demand basis.",
+   "sources": [
+    [
+     "DOE Industrial Training and Assessment Center (ITAC/IAC) database, ASSESS table (23,099 assessments, file dated 2026-12-01); LF = 12 x annual kWh / (annual kW-months x 8760), medians/IQR computed by CRP research",
+     "https://itac.university/download"
+    ],
+    [
+     "ORNL/TM-2013/407 Assessment of Industrial Load for Demand Response across U.S. Regions of the Western Interconnect (Fig. 2.5, LF by 2-digit SIC from IAC field data)",
+     "https://info.ornl.gov/sites/publications/files/pub45942.pdf"
+    ]
+   ],
+   "confidence": "medium-high"
+  },
+  {
+   "segment": "Cold storage / refrigerated warehouse (NAICS 493120 / SIC 4222)",
+   "lf": 0.55,
+   "lf_low": 0.47,
+   "lf_high": 0.73,
+   "basis": "ITAC median (IQR) 0.548 (0.467-0.727), n=13 (product-keyword cross-check n=7, median 0.53). Small sample. Legacy design table lists 20-25% for cold storage warehouse, which looks outdated vs. measured data. Austin Energy data cited by FPRF put refrigerated warehouses among the few types with LF >50%.",
+   "sources": [
+    [
+     "DOE Industrial Training and Assessment Center (ITAC/IAC) database, ASSESS table (23,099 assessments, file dated 2026-12-01); LF = 12 x annual kWh / (annual kW-months x 8760), medians/IQR computed by CRP research",
+     "https://itac.university/download"
+    ],
+    [
+     "Fire Protection Research Foundation, Branch Circuit Loading Phase 1 (2017), Sec. 6.1 citing Austin Energy commercial demand estimation data",
+     "https://www.mikeholt.com/files/PDF/RFBranchCircuitLoadingPhase1.pdf"
+    ],
+    [
+     "J. Paul Guyer, An Introduction to Electric Power Requirements for Buildings (CED course E02-006), Table 2.1 Factors for Individual Facilities (legacy design-guide values)",
+     "https://www.cedengineering.com/userfiles/Intro%20to%20Electric%20Power%20Requirements.pdf"
+    ]
+   ],
+   "confidence": "low-medium"
+  },
+  {
+   "segment": "Dry warehouse - storage, mostly 1 shift",
+   "lf": 0.3,
+   "lf_low": 0.23,
+   "lf_high": 0.35,
+   "basis": "ComStock Warehouse NJ+MD weighted median (IQR) 0.296 (0.234-0.352), n=34,456; buildings >=1 GWh/yr median 0.322; gas-heated 0.314 vs electric-heated 0.146. DOE reference warehouse 0.31-0.32 (hourly). Legacy design table: general warehouse 23-28%.",
+   "sources": [
+    [
+     "NREL ComStock AMY2018 2025 Release 3, metadata_and_annual_results (NJ+MD, baseline upgrade0); LF = annual kWh / (out.electricity.total.peak_demand kW x 8760), sample-weighted quantiles computed by CRP research",
+     "https://oedi-data-lake.s3.amazonaws.com/nrel-pds-building-stock/end-use-load-profiles-for-us-building-stock/2025/comstock_amy2018_release_3/README.md"
+    ],
+    [
+     "DOE Commercial Reference Buildings - hourly load profiles for all TMY3 locations (OpenEI dataset 961); LF computed by CRP research from Electricity:Facility kW for Newark NJ, BWI MD, Chicago O'Hare IL, Albany NY",
+     "https://openei.org/datasets/files/961/pub/COMMERCIAL_LOAD_DATA_E_PLUS_OUTPUT/"
+    ],
+    [
+     "J. Paul Guyer, An Introduction to Electric Power Requirements for Buildings (CED course E02-006), Table 2.1 Factors for Individual Facilities (legacy design-guide values)",
+     "https://www.cedengineering.com/userfiles/Intro%20to%20Electric%20Power%20Requirements.pdf"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "segment": "Distribution center - multi-shift (NAICS 493110 / SIC 4225)",
+   "lf": 0.55,
+   "lf_low": 0.46,
+   "lf_high": 0.66,
+   "basis": "ITAC median (IQR) 0.55 (0.457-0.659), n=14 general warehousing assessments (these tend to be larger, conveyorized, multi-shift sites). Monthly-demand basis; small sample.",
+   "sources": [
+    [
+     "DOE Industrial Training and Assessment Center (ITAC/IAC) database, ASSESS table (23,099 assessments, file dated 2026-12-01); LF = 12 x annual kWh / (annual kW-months x 8760), medians/IQR computed by CRP research",
+     "https://itac.university/download"
+    ]
+   ],
+   "confidence": "low-medium"
+  },
+  {
+   "segment": "Data center",
+   "lf": 0.85,
+   "lf_low": 0.8,
+   "lf_high": 0.9,
+   "basis": "E3 (June 2026): data centers typically operate at a load factor of 80-90%; E3 also converts EPRI MWh to MW assuming 85% LF. Applies to dedicated/colocation facilities, not server rooms inside offices.",
+   "sources": [
+    [
+     "E3, Beyond the Headlines: An Empirical Analysis of Data Center Grid Utilization, Cost-of-Service and Revenue Contributions (June 2026)",
+     "https://www.ethree.com/wp-content/uploads/2026/06/E3_Large-Load-Economics_June-2026.pdf"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "segment": "Hospital",
+   "lf": 0.6,
+   "lf_low": 0.4,
+   "lf_high": 0.73,
+   "basis": "Sources diverge: DOE reference hospital 0.68-0.73 (hourly, 4 NJ/MD/IL/NY sites); ITAC hospitals median 0.66 (IQR 0.56-0.70, n=19, monthly-demand basis); ComStock Hospital 0.403 (IQR 0.374-0.449, n=78, 15-min peak). Legacy design table 45-50%. Point value is a judgment within these sources (= CRP prior).",
+   "sources": [
+    [
+     "DOE Commercial Reference Buildings - hourly load profiles for all TMY3 locations (OpenEI dataset 961); LF computed by CRP research from Electricity:Facility kW for Newark NJ, BWI MD, Chicago O'Hare IL, Albany NY",
+     "https://openei.org/datasets/files/961/pub/COMMERCIAL_LOAD_DATA_E_PLUS_OUTPUT/"
+    ],
+    [
+     "DOE Industrial Training and Assessment Center (ITAC/IAC) database, ASSESS table (23,099 assessments, file dated 2026-12-01); LF = 12 x annual kWh / (annual kW-months x 8760), medians/IQR computed by CRP research",
+     "https://itac.university/download"
+    ],
+    [
+     "NREL ComStock AMY2018 2025 Release 3, metadata_and_annual_results (NJ+MD, baseline upgrade0); LF = annual kWh / (out.electricity.total.peak_demand kW x 8760), sample-weighted quantiles computed by CRP research",
+     "https://oedi-data-lake.s3.amazonaws.com/nrel-pds-building-stock/end-use-load-profiles-for-us-building-stock/2025/comstock_amy2018_release_3/README.md"
+    ],
+    [
+     "J. Paul Guyer, An Introduction to Electric Power Requirements for Buildings (CED course E02-006), Table 2.1 Factors for Individual Facilities (legacy design-guide values)",
+     "https://www.cedengineering.com/userfiles/Intro%20to%20Electric%20Power%20Requirements.pdf"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "segment": "Nursing home / senior care",
+   "lf": 0.49,
+   "lf_low": 0.46,
+   "lf_high": 0.52,
+   "basis": "ITAC: 3 facilities (skilled nursing 0.49, assisted living 0.46, nursing home 0.52), monthly-demand basis. No ComStock/DOE reference prototype. Very small sample.",
+   "sources": [
+    [
+     "DOE Industrial Training and Assessment Center (ITAC/IAC) database, ASSESS table (23,099 assessments, file dated 2026-12-01); LF = 12 x annual kWh / (annual kW-months x 8760), medians/IQR computed by CRP research",
+     "https://itac.university/download"
+    ]
+   ],
+   "confidence": "low"
+  },
+  {
+   "segment": "Hotel",
+   "lf": 0.5,
+   "lf_low": 0.38,
+   "lf_high": 0.6,
+   "basis": "DOE reference large hotel 0.58-0.60, small hotel 0.49-0.51 (hourly); ComStock LargeHotel median 0.376 (>=1 GWh: 0.445), SmallHotel 0.400 (gas-heated 0.544, electric-heated 0.320); ITAC hotels median 0.656 (n=21, monthly basis). Point = CRP prior, consistent with mid of sources.",
+   "sources": [
+    [
+     "DOE Commercial Reference Buildings - hourly load profiles for all TMY3 locations (OpenEI dataset 961); LF computed by CRP research from Electricity:Facility kW for Newark NJ, BWI MD, Chicago O'Hare IL, Albany NY",
+     "https://openei.org/datasets/files/961/pub/COMMERCIAL_LOAD_DATA_E_PLUS_OUTPUT/"
+    ],
+    [
+     "NREL ComStock AMY2018 2025 Release 3, metadata_and_annual_results (NJ+MD, baseline upgrade0); LF = annual kWh / (out.electricity.total.peak_demand kW x 8760), sample-weighted quantiles computed by CRP research",
+     "https://oedi-data-lake.s3.amazonaws.com/nrel-pds-building-stock/end-use-load-profiles-for-us-building-stock/2025/comstock_amy2018_release_3/README.md"
+    ],
+    [
+     "DOE Industrial Training and Assessment Center (ITAC/IAC) database, ASSESS table (23,099 assessments, file dated 2026-12-01); LF = 12 x annual kWh / (annual kW-months x 8760), medians/IQR computed by CRP research",
+     "https://itac.university/download"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "segment": "Office",
+   "lf": 0.35,
+   "lf_low": 0.22,
+   "lf_high": 0.45,
+   "basis": "ComStock (NJ+MD) medians: LargeOffice 0.303 (>=1 GWh 0.359; gas-heated 0.376, electric 0.194), MediumOffice 0.273 (>=1 GWh 0.320), SmallOffice 0.228. DOE reference large office 0.41-0.47, medium 0.27-0.29, small 0.37-0.38. CRP prior 0.42 fits only large gas-heated offices.",
+   "sources": [
+    [
+     "NREL ComStock AMY2018 2025 Release 3, metadata_and_annual_results (NJ+MD, baseline upgrade0); LF = annual kWh / (out.electricity.total.peak_demand kW x 8760), sample-weighted quantiles computed by CRP research",
+     "https://oedi-data-lake.s3.amazonaws.com/nrel-pds-building-stock/end-use-load-profiles-for-us-building-stock/2025/comstock_amy2018_release_3/README.md"
+    ],
+    [
+     "DOE Commercial Reference Buildings - hourly load profiles for all TMY3 locations (OpenEI dataset 961); LF computed by CRP research from Electricity:Facility kW for Newark NJ, BWI MD, Chicago O'Hare IL, Albany NY",
+     "https://openei.org/datasets/files/961/pub/COMMERCIAL_LOAD_DATA_E_PLUS_OUTPUT/"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "segment": "K-12 school",
+   "lf": 0.22,
+   "lf_low": 0.17,
+   "lf_high": 0.31,
+   "basis": "ComStock PrimarySchool median 0.205 (IQR 0.171-0.235), SecondarySchool 0.189 (0.168-0.216); >=1 GWh 0.195-0.229; electric-heated schools 0.11-0.15. DOE reference schools 0.27-0.31 (hourly). ITAC schools 0.331 (n=77, monthly basis). Legacy design table 10-17%. CRP prior 0.30 looks high.",
+   "sources": [
+    [
+     "NREL ComStock AMY2018 2025 Release 3, metadata_and_annual_results (NJ+MD, baseline upgrade0); LF = annual kWh / (out.electricity.total.peak_demand kW x 8760), sample-weighted quantiles computed by CRP research",
+     "https://oedi-data-lake.s3.amazonaws.com/nrel-pds-building-stock/end-use-load-profiles-for-us-building-stock/2025/comstock_amy2018_release_3/README.md"
+    ],
+    [
+     "DOE Commercial Reference Buildings - hourly load profiles for all TMY3 locations (OpenEI dataset 961); LF computed by CRP research from Electricity:Facility kW for Newark NJ, BWI MD, Chicago O'Hare IL, Albany NY",
+     "https://openei.org/datasets/files/961/pub/COMMERCIAL_LOAD_DATA_E_PLUS_OUTPUT/"
+    ],
+    [
+     "DOE Industrial Training and Assessment Center (ITAC/IAC) database, ASSESS table (23,099 assessments, file dated 2026-12-01); LF = 12 x annual kWh / (annual kW-months x 8760), medians/IQR computed by CRP research",
+     "https://itac.university/download"
+    ],
+    [
+     "J. Paul Guyer, An Introduction to Electric Power Requirements for Buildings (CED course E02-006), Table 2.1 Factors for Individual Facilities (legacy design-guide values)",
+     "https://www.cedengineering.com/userfiles/Intro%20to%20Electric%20Power%20Requirements.pdf"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "segment": "College / university campus",
+   "lf": 0.6,
+   "lf_low": 0.45,
+   "lf_high": 0.64,
+   "basis": "Computed from published annual MWh and peak hourly kW (Table 3): Colorado School of Mines 39,059 MWh / 6,989 kW = 0.638; UC Davis 212,946 / 42,811 = 0.568; Clemson 135,321 / 25,072 = 0.616. ITAC colleges median 0.452 (IQR 0.251-0.538, n=22; smaller campuses/single buildings). Use low end for small/teaching-only colleges.",
+   "sources": [
+    [
+     "A Statistical Framework for District Energy Long-term Electric Load Forecasting (arXiv 2502.01531), Table 3 campus annual MWh and peak hourly kW",
+     "https://arxiv.org/html/2502.01531v1"
+    ],
+    [
+     "DOE Industrial Training and Assessment Center (ITAC/IAC) database, ASSESS table (23,099 assessments, file dated 2026-12-01); LF = 12 x annual kWh / (annual kW-months x 8760), medians/IQR computed by CRP research",
+     "https://itac.university/download"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "segment": "Retail - big-box / general (non-food)",
+   "lf": 0.28,
+   "lf_low": 0.21,
+   "lf_high": 0.35,
+   "basis": "ComStock RetailStandalone median 0.271 (IQR 0.212-0.296; >=1 GWh 0.255; electric-heated 0.155), RetailStripmall 0.286 (0.256-0.310). DOE reference stand-alone retail 0.33-0.35, strip mall 0.34-0.35. Legacy design table retail 25-32%.",
+   "sources": [
+    [
+     "NREL ComStock AMY2018 2025 Release 3, metadata_and_annual_results (NJ+MD, baseline upgrade0); LF = annual kWh / (out.electricity.total.peak_demand kW x 8760), sample-weighted quantiles computed by CRP research",
+     "https://oedi-data-lake.s3.amazonaws.com/nrel-pds-building-stock/end-use-load-profiles-for-us-building-stock/2025/comstock_amy2018_release_3/README.md"
+    ],
+    [
+     "DOE Commercial Reference Buildings - hourly load profiles for all TMY3 locations (OpenEI dataset 961); LF computed by CRP research from Electricity:Facility kW for Newark NJ, BWI MD, Chicago O'Hare IL, Albany NY",
+     "https://openei.org/datasets/files/961/pub/COMMERCIAL_LOAD_DATA_E_PLUS_OUTPUT/"
+    ],
+    [
+     "J. Paul Guyer, An Introduction to Electric Power Requirements for Buildings (CED course E02-006), Table 2.1 Factors for Individual Facilities (legacy design-guide values)",
+     "https://www.cedengineering.com/userfiles/Intro%20to%20Electric%20Power%20Requirements.pdf"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "segment": "Grocery / supermarket (incl. supercenter food share)",
+   "lf": 0.56,
+   "lf_low": 0.5,
+   "lf_high": 0.7,
+   "basis": "ComStock Grocery median 0.558 (IQR 0.519-0.591; gas-heated 0.573, electric 0.423). DOE reference supermarket 0.49-0.51. ITAC grocery median 0.708 (n=6). Austin Energy data (via FPRF) show 79% for large food stores.",
+   "sources": [
+    [
+     "NREL ComStock AMY2018 2025 Release 3, metadata_and_annual_results (NJ+MD, baseline upgrade0); LF = annual kWh / (out.electricity.total.peak_demand kW x 8760), sample-weighted quantiles computed by CRP research",
+     "https://oedi-data-lake.s3.amazonaws.com/nrel-pds-building-stock/end-use-load-profiles-for-us-building-stock/2025/comstock_amy2018_release_3/README.md"
+    ],
+    [
+     "DOE Commercial Reference Buildings - hourly load profiles for all TMY3 locations (OpenEI dataset 961); LF computed by CRP research from Electricity:Facility kW for Newark NJ, BWI MD, Chicago O'Hare IL, Albany NY",
+     "https://openei.org/datasets/files/961/pub/COMMERCIAL_LOAD_DATA_E_PLUS_OUTPUT/"
+    ],
+    [
+     "DOE Industrial Training and Assessment Center (ITAC/IAC) database, ASSESS table (23,099 assessments, file dated 2026-12-01); LF = 12 x annual kWh / (annual kW-months x 8760), medians/IQR computed by CRP research",
+     "https://itac.university/download"
+    ],
+    [
+     "Fire Protection Research Foundation, Branch Circuit Loading Phase 1 (2017), Sec. 6.1 citing Austin Energy commercial demand estimation data",
+     "https://www.mikeholt.com/files/PDF/RFBranchCircuitLoadingPhase1.pdf"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "segment": "Restaurant",
+   "lf": 0.34,
+   "lf_low": 0.25,
+   "lf_high": 0.4,
+   "basis": "ComStock FullServiceRestaurant median 0.338 (IQR 0.292-0.367), QuickService 0.352 (0.302-0.403). DOE reference restaurants 0.51-0.55 (fixed schedules, likely overstated). Legacy design table 15-25%. Austin Energy data: restaurants <50%.",
+   "sources": [
+    [
+     "NREL ComStock AMY2018 2025 Release 3, metadata_and_annual_results (NJ+MD, baseline upgrade0); LF = annual kWh / (out.electricity.total.peak_demand kW x 8760), sample-weighted quantiles computed by CRP research",
+     "https://oedi-data-lake.s3.amazonaws.com/nrel-pds-building-stock/end-use-load-profiles-for-us-building-stock/2025/comstock_amy2018_release_3/README.md"
+    ],
+    [
+     "DOE Commercial Reference Buildings - hourly load profiles for all TMY3 locations (OpenEI dataset 961); LF computed by CRP research from Electricity:Facility kW for Newark NJ, BWI MD, Chicago O'Hare IL, Albany NY",
+     "https://openei.org/datasets/files/961/pub/COMMERCIAL_LOAD_DATA_E_PLUS_OUTPUT/"
+    ],
+    [
+     "J. Paul Guyer, An Introduction to Electric Power Requirements for Buildings (CED course E02-006), Table 2.1 Factors for Individual Facilities (legacy design-guide values)",
+     "https://www.cedengineering.com/userfiles/Intro%20to%20Electric%20Power%20Requirements.pdf"
+    ],
+    [
+     "Fire Protection Research Foundation, Branch Circuit Loading Phase 1 (2017), Sec. 6.1 citing Austin Energy commercial demand estimation data",
+     "https://www.mikeholt.com/files/PDF/RFBranchCircuitLoadingPhase1.pdf"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "segment": "Municipal water & wastewater treatment",
+   "lf": 0.66,
+   "lf_low": 0.57,
+   "lf_high": 0.75,
+   "basis": "ITAC wastewater (NAICS 221320/SIC 4952) median 0.675 (IQR 0.584-0.763), n=247; water supply (221310/4941) 0.626 (0.531-0.728), n=108; combined 0.657 (0.571-0.754). Monthly-demand basis.",
+   "sources": [
+    [
+     "DOE Industrial Training and Assessment Center (ITAC/IAC) database, ASSESS table (23,099 assessments, file dated 2026-12-01); LF = 12 x annual kWh / (annual kW-months x 8760), medians/IQR computed by CRP research",
+     "https://itac.university/download"
+    ]
+   ],
+   "confidence": "medium-high"
+  },
+  {
+   "segment": "Municipal - general buildings (town hall, police, library)",
+   "lf": null,
+   "lf_low": null,
+   "lf_high": null,
+   "basis": "No dedicated dataset pulled. Use Office row for admin buildings. Legacy design table: police station 20-25%, library 30-35%, fire station 13-17% (design values, weak).",
+   "sources": [
+    [
+     "J. Paul Guyer, An Introduction to Electric Power Requirements for Buildings (CED course E02-006), Table 2.1 Factors for Individual Facilities (legacy design-guide values)",
+     "https://www.cedengineering.com/userfiles/Intro%20to%20Electric%20Power%20Requirements.pdf"
+    ]
+   ],
+   "confidence": "low"
+  },
+  {
+   "segment": "Agriculture - dairy farm",
+   "lf": 0.49,
+   "lf_low": 0.45,
+   "lf_high": 0.58,
+   "basis": "ITAC dairy farms (NAICS 112120/SIC 0241) median 0.492 (IQR 0.451-0.579), n=5. Penn State Extension: 60% is a worthy farm goal, 80% is the excellent ceiling, <50% warrants review. Small sample.",
+   "sources": [
+    [
+     "DOE Industrial Training and Assessment Center (ITAC/IAC) database, ASSESS table (23,099 assessments, file dated 2026-12-01); LF = 12 x annual kWh / (annual kW-months x 8760), medians/IQR computed by CRP research",
+     "https://itac.university/download"
+    ],
+    [
+     "Penn State Extension, Managing Your Electrical Demand",
+     "https://extension.psu.edu/managing-your-electrical-demand"
+    ]
+   ],
+   "confidence": "low"
+  },
+  {
+   "segment": "Agriculture - greenhouse",
+   "lf": null,
+   "lf_low": null,
+   "lf_high": null,
+   "basis": "Left blank: ITAC has only 3 greenhouse assessments (median 0.525) plus one cannabis grow at 0.20; lit vs. unlit greenhouses differ by ~10x in kWh (IESO Ontario study), so a single LF is not supportable. Get interval data.",
+   "sources": [
+    [
+     "DOE Industrial Training and Assessment Center (ITAC/IAC) database, ASSESS table (23,099 assessments, file dated 2026-12-01); LF = 12 x annual kWh / (annual kW-months x 8760), medians/IQR computed by CRP research",
+     "https://itac.university/download"
+    ],
+    [
+     "IESO (Ontario) Greenhouse Energy Profile Study",
+     "https://ieso.ca/-/media/Files/SaveOnEnergy/Industry/Greenhouse-Energy-Profile-Study.ashx"
+    ]
+   ],
+   "confidence": "insufficient"
+  },
+  {
+   "segment": "Agriculture - poultry (broiler/layer)",
+   "lf": null,
+   "lf_low": null,
+   "lf_high": null,
+   "basis": "Left blank: ITAC has 1 poultry farm (0.51) and a few egg/hatchery sites (0.43-0.55). Broiler houses are ventilation-dominated (fans ~88% of demand) with strong summer peaks, which implies a low annual LF, but no published LF was found.",
+   "sources": [
+    [
+     "DOE Industrial Training and Assessment Center (ITAC/IAC) database, ASSESS table (23,099 assessments, file dated 2026-12-01); LF = 12 x annual kWh / (annual kW-months x 8760), medians/IQR computed by CRP research",
+     "https://itac.university/download"
+    ],
+    [
+     "University of Arkansas Cooperative Extension, Chicken house electricity audit provides clues to curbing peak demand (Sept 2024)",
+     "https://uaex.uada.edu/media-resources/news/2024/september2024/09-16-2024-ark-broiler-house-electricity-usage.aspx"
+    ]
+   ],
+   "confidence": "insufficient"
+  },
+  {
+   "segment": "Church / house of worship / small nonprofit",
+   "lf": 0.25,
+   "lf_low": 0.1,
+   "lf_high": 0.35,
+   "basis": "Weak evidence: legacy design table gives churches 5-25%; ITAC religious organizations (NAICS 8131) median 0.341 (IQR 0.225-0.561, n=7, includes facilities with schools/shelters). Point is a judgment within these; nonprofits in office space should use the Office row.",
+   "sources": [
+    [
+     "J. Paul Guyer, An Introduction to Electric Power Requirements for Buildings (CED course E02-006), Table 2.1 Factors for Individual Facilities (legacy design-guide values)",
+     "https://www.cedengineering.com/userfiles/Intro%20to%20Electric%20Power%20Requirements.pdf"
+    ],
+    [
+     "DOE Industrial Training and Assessment Center (ITAC/IAC) database, ASSESS table (23,099 assessments, file dated 2026-12-01); LF = 12 x annual kWh / (annual kW-months x 8760), medians/IQR computed by CRP research",
+     "https://itac.university/download"
+    ]
+   ],
+   "confidence": "low"
+  }
+ ],
+ "notes": {
+  "definition": "LF = annual kWh / (annual peak kW x 8760).",
+  "basis_differences": "Three bases are mixed and they bias LF differently. (1) ITAC uses annual kW-months of billed demand, so its LF is relative to the AVERAGE monthly peak, not the annual peak; this overstates annual LF. In the DOE reference buildings (NJ), annual peak / average monthly peak was 1.02 hospital, 1.05 large hotel, 1.07 large office, 1.13 outpatient, 1.18 small hotel, 1.21 supermarket, 1.24-1.25 restaurants, 1.27 warehouse, 1.28-1.30 schools, 1.34 medium office, 1.36-1.37 retail. Process-dominated industrial loads should sit near the low end, but this was not measured. Billing ratchets/minimum demands could push the other way. (2) DOE reference buildings give hourly peaks with fixed schedules and gas heat, which overstates LF compared with a utility 15-minute peak. (3) ComStock reports annual peak from 15-min data across a realistic stock (mixed fuels and schedules); it is closest to a billing peak but is still a simulation.",
+  "electric_heat": "In ComStock NJ+MD, electrically heated buildings have much lower LF (winter peaks): e.g. office 0.16-0.19 vs 0.30-0.38 gas-heated; warehouse 0.15 vs 0.31; school 0.11-0.15 vs 0.19-0.21; retail 0.16-0.21 vs 0.28-0.29. Ask the prospect for their heating fuel.",
+  "prior_CRP_check": "data center 88% - consistent with E3 80-90% (E3 uses 85%). Multi-shift mfg 68% - fits 24x7 continuous (0.69) but too high for 2-shift (0.46) or 24x5 (0.56). Hospital 60% (55-65) - within sources, though they span 0.40-0.73. Hotel 50% - consistent. Dry warehouse 48% - too high for storage warehouse (0.30); fits a multi-shift DC (ITAC 0.55). Small mfg 43% (35-50) - ITAC 1-shift 0.35, 2-shift 0.46. Office 42% - high; 0.35 typical, 0.42 only for large gas-heated. Restaurant 33% (25-40) - confirmed by ComStock. School 30% - high; ComStock 0.19-0.21. Cold storage - now 0.55 (ITAC, small n).",
+  "use": "peak_kW = annual_kWh / (LF x 8760). Prefer actual interval data or 12 months of bills (max billed kW) whenever available; these LFs are for screening only.",
+  "locations": "DOE reference LFs computed for Newark NJ, BWI MD, Chicago O'Hare IL, Albany NY TMY3; ComStock for all NJ and MD counties.",
+  "not_found": "No public peer-reviewed LF found for greenhouses, poultry houses, churches or nursing homes; a Montana DEQ nursing-care-center report seen only in a search snippet (approx. 1.02 GWh, 156 kW, implying ~0.74) could not be opened (HTTP 503) and is not used."
+ },
+ "derived_peak_kw_by_annual_GWh": [
+  {
+   "segment": "Manufacturing - 1 shift (<=2,600 operating h/yr)",
+   "lf": 0.35,
+   "peak_kw": {
+    "1": 326,
+    "2.5": 815,
+    "5": 1631,
+    "7.5": 2446,
+    "10": 3262,
+    "20": 6523
+   }
+  },
+  {
+   "segment": "Manufacturing - 2 shift (3,500-5,200 h/yr)",
+   "lf": 0.46,
+   "peak_kw": {
+    "1": 248,
+    "2.5": 620,
+    "5": 1241,
+    "7.5": 1861,
+    "10": 2482,
+    "20": 4963
+   }
+  },
+  {
+   "segment": "Manufacturing - 3 shift, 24x5/6 (5,200-7,000 h/yr)",
+   "lf": 0.56,
+   "peak_kw": {
+    "1": 204,
+    "2.5": 510,
+    "5": 1019,
+    "7.5": 1529,
+    "10": 2038,
+    "20": 4077
+   }
+  },
+  {
+   "segment": "Manufacturing - continuous 24x7 (>=8,000 h/yr)",
+   "lf": 0.69,
+   "peak_kw": {
+    "1": 165,
+    "2.5": 414,
+    "5": 827,
+    "7.5": 1241,
+    "10": 1654,
+    "20": 3309
+   }
+  },
+  {
+   "segment": "Food processing (NAICS 311 / SIC 20)",
+   "lf": 0.6,
+   "peak_kw": {
+    "1": 190,
+    "2.5": 476,
+    "5": 951,
+    "7.5": 1427,
+    "10": 1903,
+    "20": 3805
+   }
+  },
+  {
+   "segment": "Cold storage / refrigerated warehouse (NAICS 493120 / SIC 4222)",
+   "lf": 0.55,
+   "peak_kw": {
+    "1": 208,
+    "2.5": 519,
+    "5": 1038,
+    "7.5": 1557,
+    "10": 2076,
+    "20": 4151
+   }
+  },
+  {
+   "segment": "Dry warehouse - storage, mostly 1 shift",
+   "lf": 0.3,
+   "peak_kw": {
+    "1": 381,
+    "2.5": 951,
+    "5": 1903,
+    "7.5": 2854,
+    "10": 3805,
+    "20": 7610
+   }
+  },
+  {
+   "segment": "Distribution center - multi-shift (NAICS 493110 / SIC 4225)",
+   "lf": 0.55,
+   "peak_kw": {
+    "1": 208,
+    "2.5": 519,
+    "5": 1038,
+    "7.5": 1557,
+    "10": 2076,
+    "20": 4151
+   }
+  },
+  {
+   "segment": "Data center",
+   "lf": 0.85,
+   "peak_kw": {
+    "1": 134,
+    "2.5": 336,
+    "5": 672,
+    "7.5": 1007,
+    "10": 1343,
+    "20": 2686
+   }
+  },
+  {
+   "segment": "Hospital",
+   "lf": 0.6,
+   "peak_kw": {
+    "1": 190,
+    "2.5": 476,
+    "5": 951,
+    "7.5": 1427,
+    "10": 1903,
+    "20": 3805
+   }
+  },
+  {
+   "segment": "Nursing home / senior care",
+   "lf": 0.49,
+   "peak_kw": {
+    "1": 233,
+    "2.5": 582,
+    "5": 1165,
+    "7.5": 1747,
+    "10": 2330,
+    "20": 4659
+   }
+  },
+  {
+   "segment": "Hotel",
+   "lf": 0.5,
+   "peak_kw": {
+    "1": 228,
+    "2.5": 571,
+    "5": 1142,
+    "7.5": 1712,
+    "10": 2283,
+    "20": 4566
+   }
+  },
+  {
+   "segment": "Office",
+   "lf": 0.35,
+   "peak_kw": {
+    "1": 326,
+    "2.5": 815,
+    "5": 1631,
+    "7.5": 2446,
+    "10": 3262,
+    "20": 6523
+   }
+  },
+  {
+   "segment": "K-12 school",
+   "lf": 0.22,
+   "peak_kw": {
+    "1": 519,
+    "2.5": 1297,
+    "5": 2594,
+    "7.5": 3892,
+    "10": 5189,
+    "20": 10378
+   }
+  },
+  {
+   "segment": "College / university campus",
+   "lf": 0.6,
+   "peak_kw": {
+    "1": 190,
+    "2.5": 476,
+    "5": 951,
+    "7.5": 1427,
+    "10": 1903,
+    "20": 3805
+   }
+  },
+  {
+   "segment": "Retail - big-box / general (non-food)",
+   "lf": 0.28,
+   "peak_kw": {
+    "1": 408,
+    "2.5": 1019,
+    "5": 2038,
+    "7.5": 3058,
+    "10": 4077,
+    "20": 8154
+   }
+  },
+  {
+   "segment": "Grocery / supermarket (incl. supercenter food share)",
+   "lf": 0.56,
+   "peak_kw": {
+    "1": 204,
+    "2.5": 510,
+    "5": 1019,
+    "7.5": 1529,
+    "10": 2038,
+    "20": 4077
+   }
+  },
+  {
+   "segment": "Restaurant",
+   "lf": 0.34,
+   "peak_kw": {
+    "1": 336,
+    "2.5": 839,
+    "5": 1679,
+    "7.5": 2518,
+    "10": 3358,
+    "20": 6715
+   }
+  },
+  {
+   "segment": "Municipal water & wastewater treatment",
+   "lf": 0.66,
+   "peak_kw": {
+    "1": 173,
+    "2.5": 432,
+    "5": 865,
+    "7.5": 1297,
+    "10": 1730,
+    "20": 3459
+   }
+  },
+  {
+   "segment": "Agriculture - dairy farm",
+   "lf": 0.49,
+   "peak_kw": {
+    "1": 233,
+    "2.5": 582,
+    "5": 1165,
+    "7.5": 1747,
+    "10": 2330,
+    "20": 4659
+   }
+  },
+  {
+   "segment": "Church / house of worship / small nonprofit",
+   "lf": 0.25,
+   "peak_kw": {
+    "1": 457,
+    "2.5": 1142,
+    "5": 2283,
+    "7.5": 3425,
+    "10": 4566,
+    "20": 9132
+   }
+  }
+ ]
+}

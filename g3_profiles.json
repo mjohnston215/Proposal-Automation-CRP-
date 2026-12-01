@@ -1,0 +1,478 @@
+[
+ {
+  "id": "U132",
+  "programs": "Illinois Shines (IPA adjustable block REC program) pays upfront REC contracts; 2026-27 small DG prices are e.g. $70.37/REC (0-10 kW, Group A) and $60.92 (>10-25 kW, Group A), with larger DG tiers lower. ComEd DG (smart-inverter) rebate: $300/kW of generation and $300/kWh of storage; systems must have a smart inverter set per ComEd's tariff, max 5,000 kW; storage rebate requires an hourly/peak-time/TOU rate (CUB cites Rate BESH). Net metering for systems applying on/after Jan 1, 2025 credits supply charges only (no delivery/taxes). CRGA (SB25, signed Jan 2026, effective June 1, 2026) sets a 3,000 MW statewide storage target; reported changes to standalone-storage rebate values are not yet confirmed from a ComEd tariff.",
+  "ix": "ComEd publishes a hosting-capacity map for circuits 34 kV and below, updated monthly since Nov 2024 with near-real-time queue data; ComEd is reported to be investigating dynamic hosting capacity.",
+  "considerations": "ComEd is delivery-only in practice (retail choice); PJM 2025-26 capacity prices rose ~9x, adding roughly 1.5-3 c/kWh, and 2026-27 cleared at the $329.17/MW-day cap, so supply costs are high - but post-2025 net metering only credits the supply portion, which favors self-consumption sizing. ICC granted ComEd a $243M delivery increase in Dec 2025.",
+  "sources": [
+   [
+    "BusinessWire - ComEd Hosting Capacity Map Now Updated Monthly (Nov 2024)",
+    "https://www.businesswire.com/news/home/20241108347510/en/ComEd-Hosting-Capacity-Map-Now-Updated-Monthly-to-Enhance-Interconnection-Process-for-Solar-Developers"
+   ],
+   [
+    "LBNL i2x webinar - Illinois presentation (June 2025)",
+    "https://eta-publications.lbl.gov/sites/default/files/2025-06/i2x_webinar_il_presentation_2-jun-2025.pdf"
+   ],
+   [
+    "Illinois Shines - Final 2026-27 REC Prices (PY starting June 1, 2026)",
+    "https://illinoisshines.com/wp-content/uploads/2026/05/Final-2026-27-REC-Prices-Applicable-for-the-Program-Year-starting-June-1-2026.pdf"
+   ],
+   [
+    "Illinois Solar Energy Association - Net Metering",
+    "https://illinoissolar.org/net-metering"
+   ],
+   [
+    "EnergySage - Illinois solar rebates and incentives 2026",
+    "https://www.energysage.com/solar-rebates-incentives/il"
+   ],
+   [
+    "Utility Dive - Illinois sets 3 GW energy storage target (CRGA)",
+    "https://www.utilitydive.com/news/illinois-sets-3-gw-energy-storage-target-requires-utilities-to-develop-vir/809189/"
+   ],
+   [
+    "CUB - Report on 2026 electric rates",
+    "https://www.citizensutilityboard.org/blog/2026/01/19/cubs-report-on-2026-electric-rates/"
+   ],
+   [
+    "IRMA - Resources for businesses facing higher capacity charges",
+    "https://irma.org/resources-for-businesses-facing-higher-capacity-charges/"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U133",
+  "programs": "Illinois Shines REC contracts apply (2026-27 small DG e.g. $70.37/REC 0-10 kW Group A). Ameren Illinois DG (smart-inverter) rebate: a 2025 third-party summary lists $300 per installed DC kW ($250 for DS-3 and larger customers), inverters must meet Ameren specs; storage rebate requires enrollment in Ameren's SD VPP program (DER Bulletin 2026-04). Net metering for new systems since Jan 1, 2025 credits supply only.",
+  "ix": "Free hosting-capacity map (https://www.ameren.com/partners/hosting-capacity-map): distribution map for 15 kV and below (projects up to ~5 MVA) and a subtransmission map for 34.5/69 kV (projects >=5-10 MVA); Ameren states it is less accurate than the formal application and queued projects can reduce capacity. Ameren publishes a DG/storage interconnection queue and a flexible interconnection plan; April 2026 bulletin updated stability screening, limited/non-export guidance and typical cost estimates.",
+  "considerations": "MISO zone (not PJM): MISO capacity increase was expected to add ~1.2-1.8 c/kWh and raise typical summer bills 18-22%. ICC granted Ameren a $48M delivery increase in Dec 2025. Retail choice available; capacity charges pass through regardless of supplier.",
+  "sources": [
+   [
+    "Ameren - Hosting Capacity Map",
+    "https://www.ameren.com/partners/hosting-capacity-map"
+   ],
+   [
+    "Ameren Illinois - Developer Info",
+    "https://www.ameren.com/illinois/electric-choice/renewables/developer-info"
+   ],
+   [
+    "Ameren DER Bulletin 2026-04",
+    "https://www.ameren.com/-/media/files/account/service-options/renewables/illinois/bulletins/2026-04.ashx"
+   ],
+   [
+    "Illinois Electrical Board doc listing Ameren DG rebate (Apr 2025)",
+    "https://electricalboard.org/wp-content/uploads/2025/04/2BRADB1.pdf"
+   ],
+   [
+    "LBNL i2x webinar - Illinois presentation (June 2025)",
+    "https://eta-publications.lbl.gov/sites/default/files/2025-06/i2x_webinar_il_presentation_2-jun-2025.pdf"
+   ],
+   [
+    "Illinois Shines - Final 2026-27 REC Prices (PY starting June 1, 2026)",
+    "https://illinoisshines.com/wp-content/uploads/2026/05/Final-2026-27-REC-Prices-Applicable-for-the-Program-Year-starting-June-1-2026.pdf"
+   ],
+   [
+    "Illinois Solar Energy Association - Net Metering",
+    "https://illinoissolar.org/net-metering"
+   ],
+   [
+    "IRMA - Resources for businesses facing higher capacity charges",
+    "https://irma.org/resources-for-businesses-facing-higher-capacity-charges/"
+   ],
+   [
+    "CUB - Report on 2026 electric rates",
+    "https://www.citizensutilityboard.org/blog/2026/01/19/cubs-report-on-2026-electric-rates/"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U134",
+  "programs": "Illinois Shines REC contracts apply statewide to IOU territories. MidAmerican (IL) offers a Net Metering Rate and Rate QF; under state law, new net-metering customers from Jan 1, 2025 get supply-only crediting in ComEd, Ameren and MidAmerican territories. Illinois Shines FAQ says the DG rebates are only offered by ComEd and Ameren (CUB lists MidAmerican as possibly eligible) - confirm with MidAmerican.",
+  "ix": "MidAmerican requires a net-metering application (eligibility confirmed within 10 days) then a generator interconnection application within 30 business days; Level 1 form for <25 kW. No hosting-capacity map found.",
+  "considerations": "Very low commercial rate (~7.5 c/kWh bundled average) makes savings-based solar economics weak; MISO territory.",
+  "sources": [
+   [
+    "MidAmerican - Customer Interconnection",
+    "https://midamericanenergy.com/customer-interconnection"
+   ],
+   [
+    "MidAmerican - Illinois Net Metering Application",
+    "https://www.midamericanenergy.com/media/pdf/illinois-net-metering-application.pdf"
+   ],
+   [
+    "Illinois Shines - FAQs on Changes to Illinois Net Metering (July 2024)",
+    "https://illinoisshines.com/wp-content/uploads/2024/07/FAQs-Related-to-Changes-in-Net-Metering-In-Illinois-AVs-and-Designees-26July2024-1.pdf"
+   ],
+   [
+    "CUB - Net Metering Post-2025",
+    "https://www.citizensutilityboard.org/wp-content/uploads/2025/06/Net-Metering-Post2025.pdf"
+   ]
+  ],
+  "confidence": "Low"
+ },
+ {
+  "id": "U197",
+  "programs": "Maryland net metering (NEM 1.0) credits BTM and community solar at full retail; statewide cap 3,000 MW - PSC reported 1,321 MW BTM + 216 MW community solar installed as of 6/30/2025 and a ~2,911 MW community-solar pipeline (148% of cap). Utility RELIEF Act (HB 1532, signed May 2026) creates NEM 2.0 (lower compensation; PSC framework due 2/1/2027, effective 7/1/2027) under a 6,000 MW combined cap; NEM 1.0 closes to new community solar 7/1/2027 or at the 3,000 MW cap, with grandfathering for projects holding a queue position + 50% interconnection deposit and COD by 7/1/2030. Community solar program is permanent, projects up to 5 MW.",
+  "ix": "BGE publishes a restricted-circuits map (https://www.bge.com/smart-energy/my-green-power-connection/developers-contractors/restricted-circuits-map) rather than a full hosting-capacity map. Maryland rules require the largest utilities to publish a monthly-updated interconnection queue for requests >500 kW; PSC proposed regulations (RM 94, 2026) add hosting-capacity map definitions, 'closed circuit' (no hosting capacity) and hosting-capacity upgrade plans.",
+  "considerations": "BGE was the first utility on Maryland's multi-year rate plan pilot, which the PSC ended Oct 1, 2026 citing lack of customer benefits; the RELIEF Act (May 2026) limits MRPs and bans forward test years, so future increases should be slower. In Dec 2025 the PSC substantially reduced BGE's MRP Year-3 reconciliation request. Retail choice available; PJM capacity costs elevated.",
+  "sources": [
+   [
+    "DOE - U.S. Atlas of Electric Distribution System Hosting Capacity Maps",
+    "https://www.energy.gov/eere/us-atlas-electric-distribution-system-hosting-capacity-maps"
+   ],
+   [
+    "Gordon Feinblatt - Maryland's Utility RELIEF Act (Apr 2026)",
+    "https://www.gfrlaw.com/what-we-do/insights/marylands-utility-relief-act"
+   ],
+   [
+    "MD PSC - Net Metering status report (Nov 2025)",
+    "https://dlslibrary.state.md.us/publications/Exec/PSC/PU7-306(j)_2025.pdf"
+   ],
+   [
+    "MD HB 440 (2022) community solar 5 MW",
+    "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/HB0440?ys=2022rs"
+   ],
+   [
+    "Utility Dive - Maryland legislature passes utility RELIEF Act",
+    "https://utilitydive.com/news/maryland-legislature-utility-rate-relief-act-exelon-firstenergy/817431/"
+   ],
+   [
+    "Fox Baltimore - Maryland PSC ends multi-year rate plan pilot (Oct 2026)",
+    "https://foxbaltimore.com/news/local/maryland-public-service-commission-ends-multi-year-rate-plan-pilot-program-lack-customer-benefits-bge-ratemaking-utility-relief-act"
+   ],
+   [
+    "MD PSC - Substantially Reduces BGE Y3 Reconciliation Request (Dec 2025)",
+    "https://psc.maryland.gov/wp-content/uploads/2026/01/MD-PSC-Substantially-Reduces-BGE-Y3-Reconciliation-Request_12222025.pdf"
+   ],
+   [
+    "MD DNR PPRP - Hosting Capacity FAQ",
+    "https://dnr.maryland.gov/pprp/pages/hosting-capacity-faq.aspx"
+   ],
+   [
+    "MD PSC - Proposed Regulations RM 94 (Feb 2026)",
+    "https://psc.maryland.gov/wp-content/uploads/2026/02/Proposed-Regulations-RM-94.pdf"
+   ],
+   [
+    "COMAR 20.50.09.06 - Small generator interconnection general requirements",
+    "https://www.law.cornell.edu/regulations/maryland/COMAR-20-50-09-06"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U198",
+  "programs": "Maryland net metering (NEM 1.0) credits BTM and community solar at full retail; statewide cap 3,000 MW - PSC reported 1,321 MW BTM + 216 MW community solar installed as of 6/30/2025 and a ~2,911 MW community-solar pipeline (148% of cap). Utility RELIEF Act (HB 1532, signed May 2026) creates NEM 2.0 (lower compensation; PSC framework due 2/1/2027, effective 7/1/2027) under a 6,000 MW combined cap; NEM 1.0 closes to new community solar 7/1/2027 or at the 3,000 MW cap, with grandfathering for projects holding a queue position + 50% interconnection deposit and COD by 7/1/2030. Community solar program is permanent, projects up to 5 MW.",
+  "ix": "Pepco (PHI) publishes a DG hosting-capacity map: https://www.pepco.com/smart-energy/my-green-power-connection/developers-contractors/technical-consideration/hosting-capacity-map (a 2023 MD solar task force held up PHI's maps as the model for other utilities). Maryland rules require the largest utilities to publish a monthly-updated interconnection queue for requests >500 kW; PSC proposed regulations (RM 94, 2026) add hosting-capacity map definitions, 'closed circuit' (no hosting capacity) and hosting-capacity upgrade plans.",
+  "considerations": "Pepco filed a new base rate case in Oct 2025 (separate from its MRP reconciliation, which the PSC substantially reduced); MRP pilot ended Oct 2026 and the RELIEF Act limits MRPs/forward test years. OPC data show Pepco's average residential volumetric delivery rate rose from 4.65 to 7.57 c/kWh 2020-2026. Retail choice available.",
+  "sources": [
+   [
+    "DOE - U.S. Atlas of Electric Distribution System Hosting Capacity Maps",
+    "https://www.energy.gov/eere/us-atlas-electric-distribution-system-hosting-capacity-maps"
+   ],
+   [
+    "Gordon Feinblatt - Maryland's Utility RELIEF Act (Apr 2026)",
+    "https://www.gfrlaw.com/what-we-do/insights/marylands-utility-relief-act"
+   ],
+   [
+    "MD PSC - Net Metering status report (Nov 2025)",
+    "https://dlslibrary.state.md.us/publications/Exec/PSC/PU7-306(j)_2025.pdf"
+   ],
+   [
+    "MD HB 440 (2022) community solar 5 MW",
+    "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/HB0440?ys=2022rs"
+   ],
+   [
+    "MD PSC - Substantially Reduces Pepco MRP Reconciliation Request",
+    "https://psc.maryland.gov/?p=4996"
+   ],
+   [
+    "Fox Baltimore - Maryland PSC ends multi-year rate plan pilot (Oct 2026)",
+    "https://foxbaltimore.com/news/local/maryland-public-service-commission-ends-multi-year-rate-plan-pilot-program-lack-customer-benefits-bge-ratemaking-utility-relief-act"
+   ],
+   [
+    "MD OPC - MRP Rates Comparison (Mar 2026)",
+    "https://opc.maryland.gov/Portals/0/Files/Publications/Others/20260328%20OPC%20MRP%20Rates%20Comparison.pdf"
+   ],
+   [
+    "MD 2023 Solar Task Force draft (AECOM)",
+    "https://energy.maryland.gov/SiteAssets/Pages/SolarTaskForce/DRAFT_AECOM_MD_Solar_Task_Force_20231108_MEA.pdf"
+   ],
+   [
+    "MD PSC - Proposed Regulations RM 94 (Feb 2026)",
+    "https://psc.maryland.gov/wp-content/uploads/2026/02/Proposed-Regulations-RM-94.pdf"
+   ],
+   [
+    "COMAR 20.50.09.06 - Small generator interconnection general requirements",
+    "https://www.law.cornell.edu/regulations/maryland/COMAR-20-50-09-06"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U199",
+  "programs": "Maryland net metering (NEM 1.0) credits BTM and community solar at full retail; statewide cap 3,000 MW - PSC reported 1,321 MW BTM + 216 MW community solar installed as of 6/30/2025 and a ~2,911 MW community-solar pipeline (148% of cap). Utility RELIEF Act (HB 1532, signed May 2026) creates NEM 2.0 (lower compensation; PSC framework due 2/1/2027, effective 7/1/2027) under a 6,000 MW combined cap; NEM 1.0 closes to new community solar 7/1/2027 or at the 3,000 MW cap, with grandfathering for projects holding a queue position + 50% interconnection deposit and COD by 7/1/2030. Community solar program is permanent, projects up to 5 MW. RELIEF Act adds a separate community-solar cap in the DPL and PE territories (150% of CSEGS capacity in queue but not in service as of 4/1/2026); once hit, NEM 1.0 closes to CSEGS applicants without queue positions.",
+  "ix": "Delmarva publishes a DG hosting-capacity map: https://www.delmarva.com/smart-energy/my-green-power-connection/developers-contractors/technical-consideration/hosting-capacity-map. ~70% of Maryland's proposed/operating solar projects are on the Eastern Shore and DNR notes projects there are taking longer to come online. Maryland rules require the largest utilities to publish a monthly-updated interconnection queue for requests >500 kW; PSC proposed regulations (RM 94, 2026) add hosting-capacity map definitions, 'closed circuit' (no hosting capacity) and hosting-capacity upgrade plans.",
+  "considerations": "Highest commercial rate in the group (~21 c/kWh bundled avg) supports savings, but Eastern Shore saturation and the territory-specific community-solar cap tighten interconnection. Delmarva was also on the now-ended MRP pilot; RELIEF Act limits future MRPs. Retail choice available.",
+  "sources": [
+   [
+    "DOE - U.S. Atlas of Electric Distribution System Hosting Capacity Maps",
+    "https://www.energy.gov/eere/us-atlas-electric-distribution-system-hosting-capacity-maps"
+   ],
+   [
+    "Gordon Feinblatt - Maryland's Utility RELIEF Act (Apr 2026)",
+    "https://www.gfrlaw.com/what-we-do/insights/marylands-utility-relief-act"
+   ],
+   [
+    "MD PSC - Net Metering status report (Nov 2025)",
+    "https://dlslibrary.state.md.us/publications/Exec/PSC/PU7-306(j)_2025.pdf"
+   ],
+   [
+    "MD DNR PPRP - Hosting Capacity FAQ",
+    "https://dnr.maryland.gov/pprp/pages/hosting-capacity-faq.aspx"
+   ],
+   [
+    "Fox Baltimore - Maryland PSC ends multi-year rate plan pilot (Oct 2026)",
+    "https://foxbaltimore.com/news/local/maryland-public-service-commission-ends-multi-year-rate-plan-pilot-program-lack-customer-benefits-bge-ratemaking-utility-relief-act"
+   ],
+   [
+    "MD PSC - Proposed Regulations RM 94 (Feb 2026)",
+    "https://psc.maryland.gov/wp-content/uploads/2026/02/Proposed-Regulations-RM-94.pdf"
+   ],
+   [
+    "COMAR 20.50.09.06 - Small generator interconnection general requirements",
+    "https://www.law.cornell.edu/regulations/maryland/COMAR-20-50-09-06"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U200",
+  "programs": "Maryland net metering (NEM 1.0) credits BTM and community solar at full retail; statewide cap 3,000 MW - PSC reported 1,321 MW BTM + 216 MW community solar installed as of 6/30/2025 and a ~2,911 MW community-solar pipeline (148% of cap). Utility RELIEF Act (HB 1532, signed May 2026) creates NEM 2.0 (lower compensation; PSC framework due 2/1/2027, effective 7/1/2027) under a 6,000 MW combined cap; NEM 1.0 closes to new community solar 7/1/2027 or at the 3,000 MW cap, with grandfathering for projects holding a queue position + 50% interconnection deposit and COD by 7/1/2030. Community solar program is permanent, projects up to 5 MW. RELIEF Act adds a separate community-solar cap in the DPL and PE territories (150% of CSEGS capacity in queue but not in service as of 4/1/2026).",
+  "ix": "Potomac Edison (FirstEnergy) DG information is via FirstEnergy's FE Connect portal (https://www.firstenergycorp.com/feconnect.html), listed in DOE's hosting-capacity atlas. Maryland rules require the largest utilities to publish a monthly-updated interconnection queue for requests >500 kW; PSC proposed regulations (RM 94, 2026) add hosting-capacity map definitions, 'closed circuit' (no hosting capacity) and hosting-capacity upgrade plans.",
+  "considerations": "Last base rate case found: Case 9695 (2023), PSC approved $28.0M vs. $50.4M requested; no 2025-26 decision found. Retail choice available; PJM capacity costs elevated.",
+  "sources": [
+   [
+    "DOE - U.S. Atlas of Electric Distribution System Hosting Capacity Maps",
+    "https://www.energy.gov/eere/us-atlas-electric-distribution-system-hosting-capacity-maps"
+   ],
+   [
+    "Gordon Feinblatt - Maryland's Utility RELIEF Act (Apr 2026)",
+    "https://www.gfrlaw.com/what-we-do/insights/marylands-utility-relief-act"
+   ],
+   [
+    "MD PSC - Net Metering status report (Nov 2025)",
+    "https://dlslibrary.state.md.us/publications/Exec/PSC/PU7-306(j)_2025.pdf"
+   ],
+   [
+    "Daily Record - MD PSC OKs $28M Potomac Edison rate hike (Oct 2023)",
+    "https://thedailyrecord.com/2023/10/25/md-public-service-commission-oks-28m-potomac-edison-rate-hike/"
+   ],
+   [
+    "MD PSC - Proposed Regulations RM 94 (Feb 2026)",
+    "https://psc.maryland.gov/wp-content/uploads/2026/02/Proposed-Regulations-RM-94.pdf"
+   ],
+   [
+    "COMAR 20.50.09.06 - Small generator interconnection general requirements",
+    "https://www.law.cornell.edu/regulations/maryland/COMAR-20-50-09-06"
+   ]
+  ],
+  "confidence": "Low"
+ },
+ {
+  "id": "U201",
+  "programs": "Maryland net metering (NEM 1.0) credits BTM and community solar at full retail; statewide cap 3,000 MW - PSC reported 1,321 MW BTM + 216 MW community solar installed as of 6/30/2025 and a ~2,911 MW community-solar pipeline (148% of cap). Utility RELIEF Act (HB 1532, signed May 2026) creates NEM 2.0 (lower compensation; PSC framework due 2/1/2027, effective 7/1/2027) under a 6,000 MW combined cap; NEM 1.0 closes to new community solar 7/1/2027 or at the 3,000 MW cap, with grandfathering for projects holding a queue position + 50% interconnection deposit and COD by 7/1/2030. Community solar program is permanent, projects up to 5 MW.",
+  "ix": "SMECO posts solar/net-metering interconnection info (https://www.smeco.coop/services/solar-net-metering/), listed in DOE's hosting-capacity atlas as its DG map resource. Maryland rules require the largest utilities to publish a monthly-updated interconnection queue for requests >500 kW; PSC proposed regulations (RM 94, 2026) add hosting-capacity map definitions, 'closed circuit' (no hosting capacity) and hosting-capacity upgrade plans.",
+  "considerations": "Member-owned cooperative regulated by MD PSC; no SMECO-specific rate case or C&I rate details researched.",
+  "sources": [
+   [
+    "DOE - U.S. Atlas of Electric Distribution System Hosting Capacity Maps",
+    "https://www.energy.gov/eere/us-atlas-electric-distribution-system-hosting-capacity-maps"
+   ],
+   [
+    "Gordon Feinblatt - Maryland's Utility RELIEF Act (Apr 2026)",
+    "https://www.gfrlaw.com/what-we-do/insights/marylands-utility-relief-act"
+   ],
+   [
+    "MD PSC - Net Metering status report (Nov 2025)",
+    "https://dlslibrary.state.md.us/publications/Exec/PSC/PU7-306(j)_2025.pdf"
+   ],
+   [
+    "MD DNR PPRP - Hosting Capacity FAQ",
+    "https://dnr.maryland.gov/pprp/pages/hosting-capacity-faq.aspx"
+   ],
+   [
+    "COMAR 20.50.09.06 - Small generator interconnection general requirements",
+    "https://www.law.cornell.edu/regulations/maryland/COMAR-20-50-09-06"
+   ]
+  ],
+  "confidence": "Low"
+ },
+ {
+  "id": "U221",
+  "programs": "SMART 3.0 (DOER, 225 CMR 28.00): rates and capacity now reset annually by DOER instead of declining blocks. PY2026 opened Jan 2, 2026 with a 600 MWac capped block; listed PY2026 base rates were $0.2807/kWh (>25-250 kWac) and $0.2430/kWh (>250-500 kWac), but DOER later revised PY26 base rates, storage multiplier and allocations (revised figures not confirmed). DPU approved the SMART 2.0/3.0 model tariffs May 19, 2026; each utility files its own tariff. Utilities estimate SMART 3.0 costs ratepayers ~$4.5B over 20 years. Federal ITC phase-out (OBBBA) is driving a pre-deadline interconnection rush.",
+  "ix": "Eversource MA hosting-capacity map: https://www.eversource.com/content/residential/about/doing-business-with-us/interconnections/massachusetts/hosting-capacity-map. Constrained areas go to DPU-approved distribution group studies with Capital Investment Project (CIP) per-kW fees: e.g. Plymouth $224/kW, Cape $357/kW, Marion-Fairhaven $370/kW, Dartmouth-Westport $387/kW, Blandford (western MA) $498/kW; Southwick, Gill-Montague and Berkshire (Dalton-Hinsdale) groups open since May 2024 and Plymouth 003 opened Aug 31, 2026. Eversource filed four group-study CIPs in June 2025 and told TSRG it was not forming new CIP group studies while awaiting DPU orders. Projects >1 MW needing ISO-NE affected-system (ASO) studies face delays tied to ISO-NE cluster-study timelines (IIRG: next opportunity Jan 2027); ISO-NE planned to open its first Cluster Study window Oct 5, 2026.",
+  "considerations": "Retail choice available; high commercial rates (~17.7 c/kWh bundled avg in 2025) support savings. Check whether the site sits in a group-study area: CIP fees of $224-$498/kW can dominate project economics, and studies have run years (New Bedford 001 opened May 2022).",
+  "sources": [
+   [
+    "Eversource - Massachusetts Distribution Group Studies",
+    "https://www.eversource.com/residential/about/doing-business-with-us/interconnections/massachusetts/distribution-group-studies"
+   ],
+   [
+    "DOE - U.S. Atlas of Electric Distribution System Hosting Capacity Maps",
+    "https://www.energy.gov/eere/us-atlas-electric-distribution-system-hosting-capacity-maps"
+   ],
+   [
+    "Mass.gov - SMART 3.0 Program Details",
+    "https://www.mass.gov/info-details/smart-30-program-details"
+   ],
+   [
+    "Mass.gov - SMART 3.0 Program Year 2026 Annual Report (and redline)",
+    "https://www.mass.gov/doc/program-year-2026-annual-report-redline/download"
+   ],
+   [
+    "Solar Power World - Explained: Massachusetts SMART program changes in 2026",
+    "https://www.solarpowerworldonline.com/2026/06/explained-massachusetts-smart-program-changes-in-2026/"
+   ],
+   [
+    "Mass.gov - TSRG meeting notes",
+    "https://www.mass.gov/doc/tsrg-notes/download"
+   ],
+   [
+    "Mass.gov - Interconnection Implementation Review Group (IIRG) meeting summary",
+    "https://www.mass.gov/doc/iirg-materials-10/download"
+   ],
+   [
+    "Mass.gov - ISO-NE response to EEA letter on Transitional Cluster Study",
+    "https://www.mass.gov/doc/iso-ne-response-to-eea-letter-regarding-on-transitional-cluster-study-report/download"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U222",
+  "programs": "SMART 3.0 (DOER, 225 CMR 28.00): rates and capacity now reset annually by DOER instead of declining blocks. PY2026 opened Jan 2, 2026 with a 600 MWac capped block; listed PY2026 base rates were $0.2807/kWh (>25-250 kWac) and $0.2430/kWh (>250-500 kWac), but DOER later revised PY26 base rates, storage multiplier and allocations (revised figures not confirmed). DPU approved the SMART 2.0/3.0 model tariffs May 19, 2026; each utility files its own tariff. Utilities estimate SMART 3.0 costs ratepayers ~$4.5B over 20 years. Federal ITC phase-out (OBBBA) is driving a pre-deadline interconnection rush.",
+  "ix": "National Grid publishes DER/EV hosting-capacity data via its MA System Data Portal: https://www.nationalgridus.com/Business-Partners/MA-System-Portal. National Grid previously ran a 'cluster study' for >1 MW projects concentrated in central/western MA over transmission-overload concerns, and runs distribution group studies (documents on a separate portal). Projects >1 MW needing ISO-NE affected-system (ASO) studies face delays tied to ISO-NE cluster-study timelines (IIRG: next opportunity Jan 2027); ISO-NE planned to open its first Cluster Study window Oct 5, 2026.",
+  "considerations": "Highest commercial rate in MA group (~25.7 c/kWh bundled avg 2025), strong savings case. Retail choice available. DPU rejected fees National Grid sought on small DER-owning C&I customers (RTO Insider; case not confirmed). National Grid's 2026 rate case (DPU 26-50, decision due Nov 30, 2026) is its gas business, not electric.",
+  "sources": [
+   [
+    "DOE - U.S. Atlas of Electric Distribution System Hosting Capacity Maps",
+    "https://www.energy.gov/eere/us-atlas-electric-distribution-system-hosting-capacity-maps"
+   ],
+   [
+    "Greentech Media - Massachusetts grid study disrupts 1 GW distributed solar pipeline",
+    "https://greentechmedia.com/amp/article/massachusetts-grid-study-disrupts-1gw-distributed-solar-pipeline"
+   ],
+   [
+    "Mass.gov - SMART 3.0 Program Details",
+    "https://www.mass.gov/info-details/smart-30-program-details"
+   ],
+   [
+    "Mass.gov - SMART 3.0 Program Year 2026 Annual Report (and redline)",
+    "https://www.mass.gov/doc/program-year-2026-annual-report-redline/download"
+   ],
+   [
+    "Solar Power World - Explained: Massachusetts SMART program changes in 2026",
+    "https://www.solarpowerworldonline.com/2026/06/explained-massachusetts-smart-program-changes-in-2026/"
+   ],
+   [
+    "Mass.gov - Interconnection Implementation Review Group (IIRG) meeting summary",
+    "https://www.mass.gov/doc/iirg-materials-10/download"
+   ],
+   [
+    "Mass.gov - ISO-NE response to EEA letter on Transitional Cluster Study",
+    "https://www.mass.gov/doc/iso-ne-response-to-eea-letter-regarding-on-transitional-cluster-study-report/download"
+   ],
+   [
+    "RTO Insider - DPU rejects National Grid DER fees",
+    "https://www.rtoinsider.com/?p=39853"
+   ],
+   [
+    "Mass.gov - National Grid 2026 gas base distribution rate case",
+    "https://mass.gov/info-details/national-grid-2026-gas-base-distribution-rate-case/"
+   ]
+  ],
+  "confidence": "Low"
+ },
+ {
+  "id": "U265",
+  "programs": "Net metering: SCC order (Apr 30, 2026) on Dominion's successor tariff ('NEM 2.0') kept annual kWh netting at retail rate, rejected Dominion's 30-minute buy/sell proposal and application fees, added a $1/month admin fee, and credits only year-end surplus at 5.829 c/kWh (4.829 c avoided cost + 1 c RPS value); existing customers are grandfathered. Statewide program cap is 6% of utility peak (VCEA 2020); SCC may revisit as Dominion nears 6%. Third-party PPAs are allowed only through the SCC Renewable Energy Pilot: 1,000 MW total in Dominion (500 MW jurisdictional / 500 MW non-jurisdictional customers), on-site solar/wind, 50 kW-3 MW per facility (1 kW-3 MW if buyer is 501(c)(3)), 30-day advance notice to SCC and Dominion; as of Nov 2025 ~76.5 MW of notices filed, caps not reached.",
+  "ix": "Dominion hosting-capacity tool: https://www.dominionenergy.com/projects-and-facilities/electric-projects/energy-grid-transformation/hosting-capacity-tool (Dominion notes a study is still needed to confirm). Dominion's DER interconnection parameters were suspended by the SCC in 2023 for being implemented without approval; in late 2024 the SCC temporarily reinstated them for 250 kW-1 MW projects pending a stakeholder rulemaking (final status not confirmed). Large-load (data center) queue pressure is a 2026 policy focus.",
+  "considerations": "Low commercial rates (~9.8 c/kWh bundled avg 2025) limit savings, but rising: SCC Nov 2025 rate order approved $565.7M (2026) + $209.9M (2027) base increases (ROE 9.8%), created a new large-load (GS-5) class, and moved generation cost allocation away from average-and-excess. Retail choice only limited; PPAs constrained to the pilot - leases/ownership are the alternative for larger fleets.",
+  "sources": [
+   [
+    "pv magazine USA - VA SCC approves Dominion NEM 2.0 (May 2026)",
+    "https://pv-magazine-usa.com/2026/05/04/virginia-corporation-commission-approves-dominion-energy-nem-2-0-that-looks-very-similar-to-nem-1-0/"
+   ],
+   [
+    "Whiteford - Virginia rooftop solar economics change in Dominion territory (May 2026)",
+    "https://www.whitefordlaw.com/news-events/client-alert-virginia-rooftop-solar-economics-change-in-dominion-territory-affecting-capital-planning-and-project-design"
+   ],
+   [
+    "Dominion Energy - Renewable Energy Pilot Program (third-party PPA)",
+    "https://www.dominionenergy.com/virginia/renewable-energy-programs/renewable-energy-pilot-program"
+   ],
+   [
+    "SCC 2025 report on Third-Party PPA Pilot (RD916)",
+    "https://rga.lis.virginia.gov/Published/2025/RD916"
+   ],
+   [
+    "DOE - U.S. Atlas of Electric Distribution System Hosting Capacity Maps",
+    "https://www.energy.gov/eere/us-atlas-electric-distribution-system-hosting-capacity-maps"
+   ],
+   [
+    "Utility Dive - Virginia Dominion injunction on solar distributed interconnection",
+    "https://utilitydive.com/news/virginia-dominion-injunction-solar-distributed-interconnection/694074"
+   ],
+   [
+    "WY Daily - Solar developers take another swing at Dominion's rules for mid-size projects",
+    "https://wydaily.com/latest/2024/09/08/solar-developers-take-another-swing-at-dominions-rules-for-mid-size-projects/"
+   ],
+   [
+    "SELC - Dominion customers to see rate increase (Nov 25, 2025)",
+    "https://www.selc.org/press-release/dominion-customers-to-see-rate-increase-though-scc-takes-steps-designed-to-ensure-data-centers-pay-fair-share/"
+   ],
+   [
+    "Virginia Mercury - New law mandates review of Dominion load forecasting (Apr 2026)",
+    "https://virginiamercury.com/2026/04/30/new-state-law-mandates-review-of-dominions-load-forecasting-as-data-centers-raise-concerns/"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U266",
+  "programs": "Net metering: 2025 SCC decision kept APCo's structure largely intact and kept the 6% cap; annual excess generation is now paid at a set rate (~5.7 c/kWh, incl. RPS value) instead of carry-forward credits. Third-party PPAs only via the SCC pilot, capped at 40 MW in APCo territory (50 kW-3 MW per facility for non-501(c)(3) buyers; 30-day notice to SCC/utility); ~13.3 MW of notices filed as of Nov 2025. Public authorities (schools/local gov't) are additionally governed by APCo's public-authority contract, which historically capped their net-metered solar (renegotiated 2021).",
+  "ix": "No APCo hosting-capacity map found (not listed in DOE's hosting-capacity atlas).",
+  "considerations": "APCo filed a base rate case in May 2026 seeking $61.4M; a proposed settlement (no residential base increase year 1) awaits SCC final order expected by Jan 15, 2027, effective no earlier than Mar 1, 2027. Commercial rate ~13.4 c/kWh bundled avg (2025). Limited retail choice.",
+  "sources": [
+   [
+    "Cardinal News - Rooftop solar rules remain mostly unchanged for future Appalachian Power customers (Sep 2025)",
+    "https://cardinalnews.org/2025/09/04/rooftop-solar-rules-remain-mostly-unchanged-for-future-appalachian-power-customers/"
+   ],
+   [
+    "SCC 2025 report on Third-Party PPA Pilot (RD916)",
+    "https://rga.lis.virginia.gov/Published/2025/RD916"
+   ],
+   [
+    "Dominion Energy - Renewable Energy Pilot Program (third-party PPA)",
+    "https://www.dominionenergy.com/virginia/renewable-energy-programs/renewable-energy-pilot-program"
+   ],
+   [
+    "Canary Media - Contract deal lifts Virginia utility's cap on public entities' solar",
+    "https://www.canarymedia.com/articles/enn/contract-deal-lifts-virginia-utilitys-cap-on-public-entities-solar-aspirations"
+   ],
+   [
+    "Appalachian Power - Virginia rates",
+    "https://www.appalachianpower.com/company/about/rates/va"
+   ],
+   [
+    "Cardinal News - Regulators prepare to hear Appalachian Power's rate case (Oct 2026)",
+    "https://cardinalnews.org/2026/10/01/regulators-prepare-to-hear-appalachian-powers-case-for-raising-rates/"
+   ],
+   [
+    "DOE - U.S. Atlas of Electric Distribution System Hosting Capacity Maps",
+    "https://www.energy.gov/eere/us-atlas-electric-distribution-system-hosting-capacity-maps"
+   ]
+  ],
+  "confidence": "Medium"
+ }
+]

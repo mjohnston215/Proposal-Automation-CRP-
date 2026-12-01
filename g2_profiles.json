@@ -1,0 +1,551 @@
+[
+ {
+  "id": "U060",
+  "programs": "NJ SuSI/ADI (statewide, BPU-administered) pays fixed SREC-IIs for 15 yrs: small (<1 MWdc) non-residential rooftop/carport/canopy/floating $110/MWh, small ground mount $90; large (1-5 MWdc) rooftop/carport $100, large ground $85; remote net metering $90; community solar $60 (values left unchanged in BPU's May 21, 2026 order). EY2027 ADI block: 150 MW for all net-metered non-residential segments (up from 115 MW in EY2026), 50 MW RNM, opened June 1, 2026. Community Solar Energy Program (CSEP) is permanent with an EY2026 block of 3,000 MW (unused capacity rolls into EY2027); the 2026 CSEP Act signed Sept 9, 2026 also allows co-location petitions. Storage: Garden State Energy Storage Program Phase 1 is transmission-scale only (355 MW awarded Mar 2026); distribution-scale Phase 2 was still under development. PSE&G also runs Clean Energy Future EE/EV programs (CEF-EV cost roll-in pending in 2025-26).",
+  "ix": "NJ's revised interconnection rules (N.J.A.C. 14:8-5) took effect July 7, 2025, adding a pre-application verification/evaluation (PAVE) process, required hosting capacity maps (N.J.A.C. 14:8-5.11, monthly update cadence per an Aug 13, 2025 Board order) and a dispute-resolution process. In Feb 2026 the BPU found 'severe hosting capacity constraints on key circuits' statewide and ordered all four EDCs to file DER plans addressing map improvements and interconnection to 34.5 kV lines. PSE&G publishes a Hosting Capacity Map for its 4 kV and 13 kV circuits (informational only): https://nj.pseg.com/saveenergyandmoney/solarandrenewableenergy/solarpowersustanibility . PSE&G reports it received 13,915 complete net-metering applications in 2025 and approved 98.2%.",
+  "considerations": "NJ has retail choice; large C&I default supply is hourly-priced BGS-CIEP, which the BPU says is driven mainly by PJM capacity prices and RPS costs. Record PJM capacity auctions (July 2024 and July 2025) drove June 1, 2025 bill increases of roughly 17-20% for residential BGS customers across NJ EDCs, improving solar/storage savings economics. PSE&G residential BGS bills rose an estimated 17.24% on June 1, 2025. PSE&G has multiple rider filings in 2025-26 (e.g., Infrastructure Advancement Program roll-in ~$13.6M/yr electric, proposed effective Apr 1, 2026; CEF-EV roll-in ~$8.1-9.2M/yr).",
+  "sources": [
+   [
+    "NJ BPU Order: ADI Three-Year Review, Cost Cap and EY2027 MW Blocks (May 21, 2026)",
+    "https://www.nj.gov/bpu/pdf/boardorders/2026/20260521/8C%20ORDER%20ADI%203%20Year%20Review%20Cost%20Cap.pdf"
+   ],
+   [
+    "NJ BPU Order: CSEP statutory updates (Sept 9, 2026)",
+    "https://www.nj.gov/bpu/pdf/boardorders/2026/20260909/LSA%20ORDER%20CSEP%20Statutory%20Updates.pdf"
+   ],
+   [
+    "NJ BPU Order on 2025 Garden State Energy Storage Program Tranche 1 (Mar 4, 2026)",
+    "https://www.nj.gov/bpu/pdf/boardorders/2026/20260304/8A%20ORDER%20GSESP%20Phase%201%20Tranche%201.pdf"
+   ],
+   [
+    "NJ BPU interconnection rule adoption R.2025 d.078 (N.J.A.C. 14:8-5, eff. July 7, 2025)",
+    "https://nj.gov/bpu/pdf/rules/R.2025%20d.078%20(57%20N.J.R.%201420(b)).pdf"
+   ],
+   [
+    "NJ BPU Order on Distributed Energy Resource Plans / hosting capacity RFI (Feb 18, 2026)",
+    "https://www.nj.gov/bpu/pdf/boardorders/2026/20260218/8D%20ORDER%20Distributed%20Energy%20Resource%20Plans.pdf"
+   ],
+   [
+    "PSE&G Hosting Capacity Map page",
+    "https://nj.pseg.com/saveenergyandmoney/solarandrenewableenergy/solarpowersustanibility"
+   ],
+   [
+    "PSE&G statement on timely interconnection queue",
+    "https://corporate.pseg.com/newsroom/statements/timelyinterconnectionqueue"
+   ],
+   [
+    "NJ BPU press release on 2025 BGS auction results (Feb 12, 2025)",
+    "https://www.nj.gov/bpu/newsroom/2025/approved/20250212.html"
+   ],
+   [
+    "NJ BPU public hearing notice, PSE&G IAP filing (ER25100554)",
+    "https://nj.gov/bpu/pdf/publicnotice/ER25100554%20and%20GR25100555%20PSE&G%20IAP%20Public%20Hearing%20Notice%202.3.26.pdf"
+   ],
+   [
+    "NJ BPU public hearing notice, PSE&G CEF-EV (ER25100668)",
+    "https://www.nj.gov/bpu/pdf/publicnotice/ER25100668%20PSEG%20CEF-EV%20Public%20Hearing%20Notice%206.11.26.pdf"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U061",
+  "programs": "NJ SuSI/ADI (statewide, BPU-administered) pays fixed SREC-IIs for 15 yrs: small (<1 MWdc) non-residential rooftop/carport/canopy/floating $110/MWh, small ground mount $90; large (1-5 MWdc) rooftop/carport $100, large ground $85; remote net metering $90; community solar $60 (values left unchanged in BPU's May 21, 2026 order). EY2027 ADI block: 150 MW for all net-metered non-residential segments (up from 115 MW in EY2026), 50 MW RNM, opened June 1, 2026. Community Solar Energy Program (CSEP) is permanent with an EY2026 block of 3,000 MW (unused capacity rolls into EY2027); the 2026 CSEP Act signed Sept 9, 2026 also allows co-location petitions. Storage: Garden State Energy Storage Program Phase 1 is transmission-scale only (355 MW awarded Mar 2026); distribution-scale Phase 2 was still under development.",
+  "ix": "NJ's revised interconnection rules (N.J.A.C. 14:8-5) took effect July 7, 2025, adding a pre-application verification/evaluation (PAVE) process, required hosting capacity maps (N.J.A.C. 14:8-5.11, monthly update cadence per an Aug 13, 2025 Board order) and a dispute-resolution process. In Feb 2026 the BPU found 'severe hosting capacity constraints on key circuits' statewide and ordered all four EDCs to file DER plans addressing map improvements and interconnection to 34.5 kV lines. JCP&L (FirstEnergy) publishes a Solar Accommodation Map: https://www.firstenergycorp.com/feconnect/newjersey/solar-accommodation-map.html ; FirstEnergy notes showing available accommodation does not guarantee approval without required upgrades.",
+  "considerations": "NJ has retail choice; large C&I default supply is hourly-priced BGS-CIEP, which the BPU says is driven mainly by PJM capacity prices and RPS costs. Record PJM capacity auctions (July 2024 and July 2025) drove June 1, 2025 bill increases of roughly 17-20% for residential BGS customers across NJ EDCs, improving solar/storage savings economics. JCP&L had the highest residential BGS increase in June 2025 (est. 20.20%). JCP&L has filed a ~$253M base distribution rate increase (proposed base rates effective May 6, 2027; ~8.5% average total bill impact, full effect Jan 2028), plus EnergizeNJ infrastructure roll-ins - pending rate pressure strengthens the solar savings pitch.",
+  "sources": [
+   [
+    "NJ BPU Order: ADI Three-Year Review, Cost Cap and EY2027 MW Blocks (May 21, 2026)",
+    "https://www.nj.gov/bpu/pdf/boardorders/2026/20260521/8C%20ORDER%20ADI%203%20Year%20Review%20Cost%20Cap.pdf"
+   ],
+   [
+    "NJ BPU Order: CSEP statutory updates (Sept 9, 2026)",
+    "https://www.nj.gov/bpu/pdf/boardorders/2026/20260909/LSA%20ORDER%20CSEP%20Statutory%20Updates.pdf"
+   ],
+   [
+    "NJ BPU Order on 2025 Garden State Energy Storage Program Tranche 1 (Mar 4, 2026)",
+    "https://www.nj.gov/bpu/pdf/boardorders/2026/20260304/8A%20ORDER%20GSESP%20Phase%201%20Tranche%201.pdf"
+   ],
+   [
+    "NJ BPU interconnection rule adoption R.2025 d.078 (N.J.A.C. 14:8-5, eff. July 7, 2025)",
+    "https://nj.gov/bpu/pdf/rules/R.2025%20d.078%20(57%20N.J.R.%201420(b)).pdf"
+   ],
+   [
+    "NJ BPU Order on Distributed Energy Resource Plans / hosting capacity RFI (Feb 18, 2026)",
+    "https://www.nj.gov/bpu/pdf/boardorders/2026/20260218/8D%20ORDER%20Distributed%20Energy%20Resource%20Plans.pdf"
+   ],
+   [
+    "FirstEnergy NJ Solar Accommodation Map",
+    "https://www.firstenergycorp.com/feconnect/newjersey/solar-accommodation-map.html"
+   ],
+   [
+    "NJ BPU press release on 2025 BGS auction results (Feb 12, 2025)",
+    "https://www.nj.gov/bpu/newsroom/2025/approved/20250212.html"
+   ],
+   [
+    "GCN: JCP&L seeks $253 million rate hike",
+    "https://gcn.com/?p=22365"
+   ],
+   [
+    "NJ BPU Order: JCP&L EnergizeNJ roll-in (Sept 23, 2026)",
+    "https://www.nj.gov/bpu/pdf/boardorders/2026/20260923/2G%20ORDER%20%20JCP&L%20EnergizeNJ%20Roll%20In.pdf"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U062",
+  "programs": "NJ SuSI/ADI (statewide, BPU-administered) pays fixed SREC-IIs for 15 yrs: small (<1 MWdc) non-residential rooftop/carport/canopy/floating $110/MWh, small ground mount $90; large (1-5 MWdc) rooftop/carport $100, large ground $85; remote net metering $90; community solar $60 (values left unchanged in BPU's May 21, 2026 order). EY2027 ADI block: 150 MW for all net-metered non-residential segments (up from 115 MW in EY2026), 50 MW RNM, opened June 1, 2026. Community Solar Energy Program (CSEP) is permanent with an EY2026 block of 3,000 MW (unused capacity rolls into EY2027); the 2026 CSEP Act signed Sept 9, 2026 also allows co-location petitions. Storage: Garden State Energy Storage Program Phase 1 is transmission-scale only (355 MW awarded Mar 2026); distribution-scale Phase 2 was still under development.",
+  "ix": "NJ's revised interconnection rules (N.J.A.C. 14:8-5) took effect July 7, 2025, adding a pre-application verification/evaluation (PAVE) process, required hosting capacity maps (N.J.A.C. 14:8-5.11, monthly update cadence per an Aug 13, 2025 Board order) and a dispute-resolution process. In Feb 2026 the BPU found 'severe hosting capacity constraints on key circuits' statewide and ordered all four EDCs to file DER plans addressing map improvements and interconnection to 34.5 kV lines. ACE publishes a hosting capacity map: https://www.atlanticcityelectric.com/smart-energy/my-green-power-connection/developers-contractors/technical-consideration/hosting-capacity-map . South Jersey circuits are widely cited as constrained; the BPU provisionally approved ~$19.95M of ACE solar/DER distribution line improvements in rates effective Oct 1, 2026 (subject to refund).",
+  "considerations": "NJ has retail choice; large C&I default supply is hourly-priced BGS-CIEP, which the BPU says is driven mainly by PJM capacity prices and RPS costs. Record PJM capacity auctions (July 2024 and July 2025) drove June 1, 2025 bill increases of roughly 17-20% for residential BGS customers across NJ EDCs, improving solar/storage savings economics. ACE residential BGS bills rose an est. 17.23% in June 2025. ACE has several 2026 rider filings (CIP, SBC, RGGI) and a BESS-related docket; check circuit capacity early given constraints.",
+  "sources": [
+   [
+    "NJ BPU Order: ADI Three-Year Review, Cost Cap and EY2027 MW Blocks (May 21, 2026)",
+    "https://www.nj.gov/bpu/pdf/boardorders/2026/20260521/8C%20ORDER%20ADI%203%20Year%20Review%20Cost%20Cap.pdf"
+   ],
+   [
+    "NJ BPU Order: CSEP statutory updates (Sept 9, 2026)",
+    "https://www.nj.gov/bpu/pdf/boardorders/2026/20260909/LSA%20ORDER%20CSEP%20Statutory%20Updates.pdf"
+   ],
+   [
+    "NJ BPU Order on 2025 Garden State Energy Storage Program Tranche 1 (Mar 4, 2026)",
+    "https://www.nj.gov/bpu/pdf/boardorders/2026/20260304/8A%20ORDER%20GSESP%20Phase%201%20Tranche%201.pdf"
+   ],
+   [
+    "NJ BPU interconnection rule adoption R.2025 d.078 (N.J.A.C. 14:8-5, eff. July 7, 2025)",
+    "https://nj.gov/bpu/pdf/rules/R.2025%20d.078%20(57%20N.J.R.%201420(b)).pdf"
+   ],
+   [
+    "NJ BPU Order on Distributed Energy Resource Plans / hosting capacity RFI (Feb 18, 2026)",
+    "https://www.nj.gov/bpu/pdf/boardorders/2026/20260218/8D%20ORDER%20Distributed%20Energy%20Resource%20Plans.pdf"
+   ],
+   [
+    "U.S. DOE Atlas of Electric Distribution System Hosting Capacity Maps",
+    "https://www.energy.gov/eere/us-atlas-electric-distribution-system-hosting-capacity-maps"
+   ],
+   [
+    "NJ BPU press release on 2025 BGS auction results (Feb 12, 2025)",
+    "https://www.nj.gov/bpu/newsroom/2025/approved/20250212.html"
+   ],
+   [
+    "NJ BPU Order: ACE Dec 2025 PTF roll-in (Sept 23, 2026)",
+    "https://www.nj.gov/bpu/pdf/boardorders/2026/20260923/2D%20ORDER%20ACE%20Dec%2025%20PTF%20Roll%20In.pdf"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U074",
+  "programs": "NY-Sun Con Edison nonresidential block (up to 7.5 MW) pays $0.45/W with ~54 MW remaining (Nov 2026), toward a 450 MW target by 2030. Export-oriented and CDG projects are compensated under the VDER Value Stack (LBMP energy + capacity + environmental + DRV/LSRV + Community Credit where tranches remain); NYSERDA's Value Stack calculator/Community Adder dashboard show current territory tranches. Con Ed's DRV currently derives from a 2017 MCOS of $226/kW-yr; Staff's Dec 2025 proposal computes ~$253/kW-yr (developers argue higher), so DRV could rise once the PSC acts.",
+  "ix": "NY SIR governs DG/storage up to 5 MW AC; the PSC's Case 24-E-0621 order (June 23, 2025) revised the SIR, with pro-rata cost sharing for shared upgrades. The Joint Utilities refreshed hosting capacity maps in spring 2026 and added schedule-based hosting capacity values for storage with approved charge/discharge schedules. Con Ed hosting capacity: https://www.coned.com/en/business-partners/hosting-capacity . NYSEIA's Feb 2026 SIR comments on Con Ed's filing cite rising costs and dwindling hosting capacity as critical barriers for 1-5 MWac DER (community solar, retail BESS).",
+  "considerations": "PSC approved Con Ed's 3-year electric plan on Jan 22, 2026: +$234M (RY1), +$409.7M (RY2), +$421.1M (RY3), ~2.8%/yr total revenue, ROE 9.4%; DPS's illustrative commercial customer (10,800 kWh, 30 kW) sees ~3.6% total-bill increase in RY1. Retail choice available.",
+  "sources": [
+   [
+    "pv magazine USA: NYSERDA outlines new NY-Sun solar incentive blocks (Nov 17, 2026)",
+    "https://pv-magazine-usa.com/2026/11/17/nyserda-outlines-new-ny-sun-solar-incentive-blocks-delays-upstate-nonresidential-rate-for-projects-between-1-and-5-mw/"
+   ],
+   [
+    "NYSERDA: The Value Stack",
+    "https://www.nyserda.ny.gov/VDER"
+   ],
+   [
+    "Clean Energy Parties comments on DPS Staff DRV/LSRV proposal, Case 15-E-0751 (Mar 16, 2026)",
+    "https://www.nyseia.org/_files/ugd/a89dc9_26a0b4ea9cc6459b9740c38905000f8d.pdf"
+   ],
+   [
+    "NY DPS: Standardized Interconnection Requirements (SIR) page",
+    "https://dps.ny.gov/distributed-generation-information"
+   ],
+   [
+    "Barclay Damon: NY PSC revises Standardized Interconnection Requirements (Case 24-E-0621)",
+    "https://www.barclaydamon.com/alerts/new-york-state-public-service-commission-revises-standardized-interconnection-requirements-for-distributed-energy-resources"
+   ],
+   [
+    "Joint Utilities of NY DSP Newsletter, Q2 June 2026",
+    "https://jointutilitiesofny.org/sites/default/files/Q2%20June%202026%20JU%20DSP%20Newsletter%20FINAL.pdf"
+   ],
+   [
+    "Con Edison hosting capacity",
+    "https://www.coned.com/en/business-partners/hosting-capacity"
+   ],
+   [
+    "NYSEIA Feb 2026 comments, Case 24-E-0621",
+    "https://www.nyseia.org/_files/ugd/a89dc9_294c5d7953a24e7891b1d64d2752676c.pdf"
+   ],
+   [
+    "NY DPS: PSC dramatically reduces Con Edison's rate request (Jan 22, 2026)",
+    "https://dps.ny.gov/news/psc-dramatically-reduces-con-edisons-rate-request-nearly-90-percent"
+   ],
+   [
+    "NY DPS Con Edison electric rate case summary (Jan 2026)",
+    "https://dps.ny.gov/system/files/documents/2026/01/con-edison-electric-rate-case-summary.pdf"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U075",
+  "programs": "NY-Sun Upstate nonresidential: a new 35 MW block at $0.40/W for projects up to 1 MW (expected to open ~Dec 15, 2026; Block 10 at $0.25/W closing early), plus +$0.07/W Statewide Solar For All adder and one siting adder (e.g., +$0.15/W canopy/brownfield/landfill/floating); the 1-5 MW upstate incentive is not yet set pending PSC action on updated VDER values. Export-oriented and CDG projects are compensated under the VDER Value Stack (LBMP energy + capacity + environmental + DRV/LSRV + Community Credit where tranches remain); NYSERDA's Value Stack calculator/Community Adder dashboard show current territory tranches. DPS Staff proposed (Dec 11, 2025, Case 15-E-0751) resetting each utility's DRV to its average system-wide marginal cost of service (MCOS) and a new statistical LSRV method; final order still pending as of the NY-Sun Nov 2026 update. Commenters noted O&R's 2025 MCOS 'decreased significantly' (Staff calc ~$22.73/kW-yr), so O&R's DRV may fall under the proposal.",
+  "ix": "NY SIR governs DG/storage up to 5 MW AC; the PSC's Case 24-E-0621 order (June 23, 2025) revised the SIR, with pro-rata cost sharing for shared upgrades. The Joint Utilities refreshed hosting capacity maps in spring 2026 and added schedule-based hosting capacity values for storage with approved charge/discharge schedules. O&R hosting capacity: https://www.oru.com/en/business-partners/hosting-capacity ; O&R's June 2025 DSIP says its granular hosting capacity maps are being further refined.",
+  "considerations": "PSC approved O&R's 3-year plan (Mar 20, 2025; Case 24-E-0060) covering 2025-2027: $0 electric revenue increase in 2025, ~$17.7M in each of 2026 and 2027; ROE 9.75%; typical residential bills +4.6%/3.3%/3.5%. Retail choice available.",
+  "sources": [
+   [
+    "pv magazine USA: NYSERDA outlines new NY-Sun solar incentive blocks (Nov 17, 2026)",
+    "https://pv-magazine-usa.com/2026/11/17/nyserda-outlines-new-ny-sun-solar-incentive-blocks-delays-upstate-nonresidential-rate-for-projects-between-1-and-5-mw/"
+   ],
+   [
+    "NYSERDA: The Value Stack",
+    "https://www.nyserda.ny.gov/VDER"
+   ],
+   [
+    "Clean Energy Parties comments on DPS Staff DRV/LSRV proposal, Case 15-E-0751 (Mar 16, 2026)",
+    "https://www.nyseia.org/_files/ugd/a89dc9_26a0b4ea9cc6459b9740c38905000f8d.pdf"
+   ],
+   [
+    "NY DPS: Standardized Interconnection Requirements (SIR) page",
+    "https://dps.ny.gov/distributed-generation-information"
+   ],
+   [
+    "Barclay Damon: NY PSC revises Standardized Interconnection Requirements (Case 24-E-0621)",
+    "https://www.barclaydamon.com/alerts/new-york-state-public-service-commission-revises-standardized-interconnection-requirements-for-distributed-energy-resources"
+   ],
+   [
+    "Joint Utilities of NY DSP Newsletter, Q2 June 2026",
+    "https://jointutilitiesofny.org/sites/default/files/Q2%20June%202026%20JU%20DSP%20Newsletter%20FINAL.pdf"
+   ],
+   [
+    "Orange & Rockland hosting capacity",
+    "https://www.oru.com/en/business-partners/hosting-capacity"
+   ],
+   [
+    "O&R 2025 DSIP (June 30, 2025)",
+    "https://jointutilitiesofny.org/sites/default/files/ORU%202025%20DSIP_June%2030_2025.pdf"
+   ],
+   [
+    "O&R: new electric and gas delivery rates approved by NYSPSC (Mar 20, 2025)",
+    "https://www.oru.com/en/about-us/media-center/news/2025/03-20/new-orange-rockland-utilities-electric-and-gas-delivery-rates-approved-by-nyspsc"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U076",
+  "programs": "NY-Sun Upstate nonresidential: a new 35 MW block at $0.40/W for projects up to 1 MW (expected to open ~Dec 15, 2026; Block 10 at $0.25/W closing early), plus +$0.07/W Statewide Solar For All adder and one siting adder (e.g., +$0.15/W canopy/brownfield/landfill/floating); the 1-5 MW upstate incentive is not yet set pending PSC action on updated VDER values. Export-oriented and CDG projects are compensated under the VDER Value Stack (LBMP energy + capacity + environmental + DRV/LSRV + Community Credit where tranches remain); NYSERDA's Value Stack calculator/Community Adder dashboard show current territory tranches. DPS Staff proposed (Dec 11, 2025, Case 15-E-0751) resetting each utility's DRV to its average system-wide marginal cost of service (MCOS) and a new statistical LSRV method; final order still pending as of the NY-Sun Nov 2026 update. ",
+  "ix": "NY SIR governs DG/storage up to 5 MW AC; the PSC's Case 24-E-0621 order (June 23, 2025) revised the SIR, with pro-rata cost sharing for shared upgrades. The Joint Utilities refreshed hosting capacity maps in spring 2026 and added schedule-based hosting capacity values for storage with approved charge/discharge schedules. Central Hudson hosting capacity maps: https://www.cenhud.com/en/my-energy/distributed-generation/hosting-capacity-maps/ .",
+  "considerations": "PSC approved Central Hudson's 3-year plan (Aug 14, 2025) running July 1, 2025-June 30, 2028: electric +$29.7M / +$31.6M / +$34.5M (~5.3-5.5% delivery, ~2.9-3.0% total revenue per year). Retail choice available; no further sourced C&I rate-design specifics.",
+  "sources": [
+   [
+    "pv magazine USA: NYSERDA outlines new NY-Sun solar incentive blocks (Nov 17, 2026)",
+    "https://pv-magazine-usa.com/2026/11/17/nyserda-outlines-new-ny-sun-solar-incentive-blocks-delays-upstate-nonresidential-rate-for-projects-between-1-and-5-mw/"
+   ],
+   [
+    "NYSERDA: The Value Stack",
+    "https://www.nyserda.ny.gov/VDER"
+   ],
+   [
+    "Clean Energy Parties comments on DPS Staff DRV/LSRV proposal, Case 15-E-0751 (Mar 16, 2026)",
+    "https://www.nyseia.org/_files/ugd/a89dc9_26a0b4ea9cc6459b9740c38905000f8d.pdf"
+   ],
+   [
+    "NY DPS: Standardized Interconnection Requirements (SIR) page",
+    "https://dps.ny.gov/distributed-generation-information"
+   ],
+   [
+    "Barclay Damon: NY PSC revises Standardized Interconnection Requirements (Case 24-E-0621)",
+    "https://www.barclaydamon.com/alerts/new-york-state-public-service-commission-revises-standardized-interconnection-requirements-for-distributed-energy-resources"
+   ],
+   [
+    "Joint Utilities of NY DSP Newsletter, Q2 June 2026",
+    "https://jointutilitiesofny.org/sites/default/files/Q2%20June%202026%20JU%20DSP%20Newsletter%20FINAL.pdf"
+   ],
+   [
+    "U.S. DOE Atlas of Electric Distribution System Hosting Capacity Maps",
+    "https://www.energy.gov/eere/us-atlas-electric-distribution-system-hosting-capacity-maps"
+   ],
+   [
+    "NY DPS: PSC cuts Central Hudson's rate request (Aug 14, 2025)",
+    "https://dps.ny.gov/news/psc-cuts-central-hudsons-rate-request"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U077",
+  "programs": "NY-Sun Upstate nonresidential: a new 35 MW block at $0.40/W for projects up to 1 MW (expected to open ~Dec 15, 2026; Block 10 at $0.25/W closing early), plus +$0.07/W Statewide Solar For All adder and one siting adder (e.g., +$0.15/W canopy/brownfield/landfill/floating); the 1-5 MW upstate incentive is not yet set pending PSC action on updated VDER values. Export-oriented and CDG projects are compensated under the VDER Value Stack (LBMP energy + capacity + environmental + DRV/LSRV + Community Credit where tranches remain); NYSERDA's Value Stack calculator/Community Adder dashboard show current territory tranches. DPS Staff proposed (Dec 11, 2025, Case 15-E-0751) resetting each utility's DRV to its average system-wide marginal cost of service (MCOS) and a new statistical LSRV method; final order still pending as of the NY-Sun Nov 2026 update. ",
+  "ix": "NY SIR governs DG/storage up to 5 MW AC; the PSC's Case 24-E-0621 order (June 23, 2025) revised the SIR, with pro-rata cost sharing for shared upgrades. The Joint Utilities refreshed hosting capacity maps in spring 2026 and added schedule-based hosting capacity values for storage with approved charge/discharge schedules. NYSEG hosting capacity is posted via the Joint Utilities portal: https://jointutilitiesofny.org/utility-specific-pages/hosting-capacity/ ; NYSEG publishes the SIR dated Aug 1, 2025.",
+  "considerations": "NYSEG's pending rate case (25-E-0375, filed June 30, 2025) requested ~$464.4M (35% delivery, ~18.4% total revenue); the PSC set temporary rates May 14, 2026 (+$52.6M, 3.7% of revenue, eff. June 1, 2026) pending a final order. Company-requested RY1 total bill impacts were 17.1% for a 25 kW commercial customer and 19.7% for a 1,000 kW industrial customer - large potential increases strengthen the savings case.",
+  "sources": [
+   [
+    "pv magazine USA: NYSERDA outlines new NY-Sun solar incentive blocks (Nov 17, 2026)",
+    "https://pv-magazine-usa.com/2026/11/17/nyserda-outlines-new-ny-sun-solar-incentive-blocks-delays-upstate-nonresidential-rate-for-projects-between-1-and-5-mw/"
+   ],
+   [
+    "NYSERDA: The Value Stack",
+    "https://www.nyserda.ny.gov/VDER"
+   ],
+   [
+    "Clean Energy Parties comments on DPS Staff DRV/LSRV proposal, Case 15-E-0751 (Mar 16, 2026)",
+    "https://www.nyseia.org/_files/ugd/a89dc9_26a0b4ea9cc6459b9740c38905000f8d.pdf"
+   ],
+   [
+    "NY DPS: Standardized Interconnection Requirements (SIR) page",
+    "https://dps.ny.gov/distributed-generation-information"
+   ],
+   [
+    "Barclay Damon: NY PSC revises Standardized Interconnection Requirements (Case 24-E-0621)",
+    "https://www.barclaydamon.com/alerts/new-york-state-public-service-commission-revises-standardized-interconnection-requirements-for-distributed-energy-resources"
+   ],
+   [
+    "Joint Utilities of NY DSP Newsletter, Q2 June 2026",
+    "https://jointutilitiesofny.org/sites/default/files/Q2%20June%202026%20JU%20DSP%20Newsletter%20FINAL.pdf"
+   ],
+   [
+    "Joint Utilities of NY: utility hosting capacity pages",
+    "https://jointutilitiesofny.org/utility-specific-pages/hosting-capacity/"
+   ],
+   [
+    "NY DPS: Pending and recent electric rate cases",
+    "https://dps.ny.gov/pending-and-recent-electric-rate-cases"
+   ],
+   [
+    "NYSEG SIR dated 8/1/2025",
+    "https://www.nyseg.com/documents/d/nyseg/nys-sir-dated-8-1-2025-pdf"
+   ],
+   [
+    "NY DPS: NYSEG electric temporary rate case summary (May 2026)",
+    "https://dps.ny.gov/system/files/documents/2026/05/nyseg-electric-temporary-rate-case-summary_0.pdf"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U078",
+  "programs": "NY-Sun Upstate nonresidential: a new 35 MW block at $0.40/W for projects up to 1 MW (expected to open ~Dec 15, 2026; Block 10 at $0.25/W closing early), plus +$0.07/W Statewide Solar For All adder and one siting adder (e.g., +$0.15/W canopy/brownfield/landfill/floating); the 1-5 MW upstate incentive is not yet set pending PSC action on updated VDER values. Export-oriented and CDG projects are compensated under the VDER Value Stack (LBMP energy + capacity + environmental + DRV/LSRV + Community Credit where tranches remain); NYSERDA's Value Stack calculator/Community Adder dashboard show current territory tranches. DPS Staff proposed (Dec 11, 2025, Case 15-E-0751) resetting each utility's DRV to its average system-wide marginal cost of service (MCOS) and a new statistical LSRV method; final order still pending as of the NY-Sun Nov 2026 update. ",
+  "ix": "NY SIR governs DG/storage up to 5 MW AC; the PSC's Case 24-E-0621 order (June 23, 2025) revised the SIR, with pro-rata cost sharing for shared upgrades. The Joint Utilities refreshed hosting capacity maps in spring 2026 and added schedule-based hosting capacity values for storage with approved charge/discharge schedules. RG&E hosting capacity is posted via the Joint Utilities portal: https://jointutilitiesofny.org/utility-specific-pages/hosting-capacity/ .",
+  "considerations": "RG&E's pending rate case (25-E-0379) requested ~$220.2M (36% delivery, ~19.8% total revenue); the PSC set temporary rates effective June 1, 2026 for NYSEG/RG&E pending a final order (litigated hearings ran Feb-Mar 2026). Pending large increase supports the savings pitch; retail choice available.",
+  "sources": [
+   [
+    "pv magazine USA: NYSERDA outlines new NY-Sun solar incentive blocks (Nov 17, 2026)",
+    "https://pv-magazine-usa.com/2026/11/17/nyserda-outlines-new-ny-sun-solar-incentive-blocks-delays-upstate-nonresidential-rate-for-projects-between-1-and-5-mw/"
+   ],
+   [
+    "NYSERDA: The Value Stack",
+    "https://www.nyserda.ny.gov/VDER"
+   ],
+   [
+    "Clean Energy Parties comments on DPS Staff DRV/LSRV proposal, Case 15-E-0751 (Mar 16, 2026)",
+    "https://www.nyseia.org/_files/ugd/a89dc9_26a0b4ea9cc6459b9740c38905000f8d.pdf"
+   ],
+   [
+    "NY DPS: Standardized Interconnection Requirements (SIR) page",
+    "https://dps.ny.gov/distributed-generation-information"
+   ],
+   [
+    "Barclay Damon: NY PSC revises Standardized Interconnection Requirements (Case 24-E-0621)",
+    "https://www.barclaydamon.com/alerts/new-york-state-public-service-commission-revises-standardized-interconnection-requirements-for-distributed-energy-resources"
+   ],
+   [
+    "Joint Utilities of NY DSP Newsletter, Q2 June 2026",
+    "https://jointutilitiesofny.org/sites/default/files/Q2%20June%202026%20JU%20DSP%20Newsletter%20FINAL.pdf"
+   ],
+   [
+    "Joint Utilities of NY: utility hosting capacity pages",
+    "https://jointutilitiesofny.org/utility-specific-pages/hosting-capacity/"
+   ],
+   [
+    "NY DPS: Pending and recent electric rate cases",
+    "https://dps.ny.gov/pending-and-recent-electric-rate-cases"
+   ],
+   [
+    "NY DPS: RG&E electric temporary rate case summary (May 2026)",
+    "https://dps.ny.gov/system/files/documents/2026/05/rge-electric-temporary-rate-case-summary_0.pdf"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U079",
+  "programs": "NY-Sun Upstate nonresidential: a new 35 MW block at $0.40/W for projects up to 1 MW (expected to open ~Dec 15, 2026; Block 10 at $0.25/W closing early), plus +$0.07/W Statewide Solar For All adder and one siting adder (e.g., +$0.15/W canopy/brownfield/landfill/floating); the 1-5 MW upstate incentive is not yet set pending PSC action on updated VDER values. Export-oriented and CDG projects are compensated under the VDER Value Stack (LBMP energy + capacity + environmental + DRV/LSRV + Community Credit where tranches remain); NYSERDA's Value Stack calculator/Community Adder dashboard show current territory tranches. DPS Staff proposed (Dec 11, 2025, Case 15-E-0751) resetting each utility's DRV to its average system-wide marginal cost of service (MCOS) and a new statistical LSRV method; final order still pending as of the NY-Sun Nov 2026 update. ",
+  "ix": "NY SIR governs DG/storage up to 5 MW AC; the PSC's Case 24-E-0621 order (June 23, 2025) revised the SIR, with pro-rata cost sharing for shared upgrades. The Joint Utilities refreshed hosting capacity maps in spring 2026 and added schedule-based hosting capacity values for storage with approved charge/discharge schedules. National Grid publishes hosting capacity and DG data on its NY System Data Portal: https://www.nationalgridus.com/Business-Partners/NY-System-Portal . Commenters noted National Grid included transmission projects in its 2025 MCOS study.",
+  "considerations": "PSC approved Niagara Mohawk's 3-year plan (Case 24-E-0322) on Aug 14, 2025, effective Sept 1, 2025: electric +$167.3M (3.4%), +$297.4M (5.6%), +$243.4M (4.6%) of total revenue by year; the order included a contested provision affecting a subset of large C&I customers. Retail choice available.",
+  "sources": [
+   [
+    "pv magazine USA: NYSERDA outlines new NY-Sun solar incentive blocks (Nov 17, 2026)",
+    "https://pv-magazine-usa.com/2026/11/17/nyserda-outlines-new-ny-sun-solar-incentive-blocks-delays-upstate-nonresidential-rate-for-projects-between-1-and-5-mw/"
+   ],
+   [
+    "NYSERDA: The Value Stack",
+    "https://www.nyserda.ny.gov/VDER"
+   ],
+   [
+    "Clean Energy Parties comments on DPS Staff DRV/LSRV proposal, Case 15-E-0751 (Mar 16, 2026)",
+    "https://www.nyseia.org/_files/ugd/a89dc9_26a0b4ea9cc6459b9740c38905000f8d.pdf"
+   ],
+   [
+    "NY DPS: Standardized Interconnection Requirements (SIR) page",
+    "https://dps.ny.gov/distributed-generation-information"
+   ],
+   [
+    "Barclay Damon: NY PSC revises Standardized Interconnection Requirements (Case 24-E-0621)",
+    "https://www.barclaydamon.com/alerts/new-york-state-public-service-commission-revises-standardized-interconnection-requirements-for-distributed-energy-resources"
+   ],
+   [
+    "Joint Utilities of NY DSP Newsletter, Q2 June 2026",
+    "https://jointutilitiesofny.org/sites/default/files/Q2%20June%202026%20JU%20DSP%20Newsletter%20FINAL.pdf"
+   ],
+   [
+    "U.S. DOE Atlas of Electric Distribution System Hosting Capacity Maps",
+    "https://www.energy.gov/eere/us-atlas-electric-distribution-system-hosting-capacity-maps"
+   ],
+   [
+    "NY DPS: PSC dramatically reduces National Grid's rate request (Aug 14, 2025)",
+    "https://dps.ny.gov/news/psc-dramatically-reduces-national-grids-rate-request"
+   ],
+   [
+    "NY DPS: August 2025 PSC session",
+    "https://dps.ny.gov/system/files/documents/2025/08/august-2025-psc-session.pdf"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U080",
+  "programs": "NY-Sun Long Island nonresidential: new 30 MW block at $0.25/W for projects up to 5 MW (first LI nonresidential block since 2019; expected to open ~Dec 15, 2026). LIPA Value Stack (Statement VSC-101, eff. Aug 1, 2026, for SC-2L/2L-VMRP/2-MRP/12 customer-generators): capacity Alt 1 $0.0266/kWh or Alt 2 $0.1797/kWh, environmental $0.03103/kWh, DRV $0.4451/kWh for net injections during DRV hours, LSRV $7.345/kWh at lowest event-hour injection, Community Credit $0.05/kWh.",
+  "ix": "PSEG Long Island administers interconnection under its own SGIP; its hosting capacity maps require an account login: https://www.psegliny.com/aboutpseglongisland/ratesandtariffs/sgip/maps .",
+  "considerations": "Standby rates (SC-12) became mandatory Jan 1, 2026 for certain non-exempt C&I customers partly self-supplied by on-site generation (exemptions by size/renewable technology under LIPA tariff) - check eligibility for each site. LIPA is a public authority (board/DPS review rather than PSC rate cases).",
+  "sources": [
+   [
+    "pv magazine USA: NYSERDA outlines new NY-Sun solar incentive blocks (Nov 17, 2026)",
+    "https://pv-magazine-usa.com/2026/11/17/nyserda-outlines-new-ny-sun-solar-incentive-blocks-delays-upstate-nonresidential-rate-for-projects-between-1-and-5-mw/"
+   ],
+   [
+    "U.S. DOE Atlas of Electric Distribution System Hosting Capacity Maps",
+    "https://www.energy.gov/eere/us-atlas-electric-distribution-system-hosting-capacity-maps"
+   ],
+   [
+    "LIPA Statement No. 101 - Value Stack Credits (eff. Aug 1, 2026)",
+    "https://www.lipower.org/wp-content/uploads/2026/08/Statement_VSC-101-.pdf"
+   ],
+   [
+    "PSEG Long Island rate notice (standby rates)",
+    "https://www.psegliny.com/aboutpseglongisland/ratesandtariffs/-/media/26B24D6FAE764FD2B68A5BAEFFEC82DE.ashx"
+   ],
+   [
+    "LIPA: Approved Rulemaking",
+    "https://www.lipower.org/approved-rulemaking/"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U210",
+  "programs": "Net metering: non-residential systems up to 2 MW per Delmarva meter, sized to <=110% of the prior 2-year average usage. SB 239 (signed June 10, 2026) struck the statewide 8%-of-peak net-metering cap from 26 Del. C. §1014(e) and bars standby fees on net-metered customers; for PSC-regulated utilities, excess kWh credits are valued at volumetric supply + distribution charges (excl. societal-benefit charges) and carry over. DNREC's Green Energy Program (funded by a $0.000356/kWh Delmarva public-benefits charge) offers a nonresidential solar incentive and, since Aug 10, 2026, new Solar + Storage Pilot, Solar Canopy and Solar on Brownfields rebates (canopy/brownfield up to $100,000 each; not combinable with the standard nonresidential incentive); completed grants may be queued for payment when funds run short. Community solar runs under PSC Reg. 3013 (community energy facilities).",
+  "ix": "HB 269 (signed May 21, 2026) requires Delaware utilities - Delmarva and, per critics, DEMEC members too - to adopt IREC model interconnection procedures within 12 months of their latest edition and keep them updated. Before HB 269 more than 200 interconnection applications (largely community solar) had backed up at Delmarva. Delmarva hosting capacity map: https://www.delmarva.com/smart-energy/my-green-power-connection/developers-contractors/technical-consideration/hosting-capacity-map .",
+  "considerations": "Delmarva's SOS supply price rose ~18-20% on June 1, 2026 (avg. overall bill ~+9%, partly offset by an ~11% Renewable Compliance Charge cut). A $67.8M base rate case (Docket 25-1555, filed Dec 9, 2025) is pending; interim rates took effect July 9, 2026 and the PSC approved only part of the scaled-back interim request. Retail choice available.",
+  "sources": [
+   [
+    "Delaware Code Title 26, Chapter 10 (§1014 net energy metering)",
+    "https://delcode.delaware.gov/title26/c010/index.html"
+   ],
+   [
+    "Delaware Session Law: SB 239 (Ch. 288, Vol. 85), approved June 10, 2026",
+    "https://legis.delaware.gov/SessionLaws/Chapter?id=42451"
+   ],
+   [
+    "Delaware Session Law: HB 269 (net-metering and interconnection rules), approved May 21, 2026",
+    "https://www.legis.delaware.gov/SessionLaws/Chapter?id=42425"
+   ],
+   [
+    "pv magazine USA: Delaware law to adopt model interconnection procedures (May 28, 2026)",
+    "https://pv-magazine-usa.com/2026/05/28/renewables-advocate-becomes-delaware-legislator-secures-law-to-adopt-model-interconnection-procedures/"
+   ],
+   [
+    "Spotlight Delaware: Democrats want to boost solar power through two bills (Mar 23, 2026)",
+    "https://spotlightdelaware.org/2026/03/23/democrats-want-to-boost-solar-power-through-two-bills-in-the-general-assembly/"
+   ],
+   [
+    "DNREC: Green Energy Program",
+    "https://dnrec.delaware.gov/climate-coastal-energy/energy-office/programs/gep/"
+   ],
+   [
+    "DE PSC: Community Energy Facility regulatory information",
+    "https://depsc.delaware.gov/community-energy-facility-regulatory-information/"
+   ],
+   [
+    "U.S. DOE Atlas of Electric Distribution System Hosting Capacity Maps",
+    "https://www.energy.gov/eere/us-atlas-electric-distribution-system-hosting-capacity-maps"
+   ],
+   [
+    "Delaware News: Upcoming electricity rate increase for Delmarva customers (Apr 6, 2026)",
+    "https://news.delaware.gov/2026/04/06/upcoming-electricity-rate-increase-adds-to-cost-increases-for-delmarva-customers/"
+   ],
+   [
+    "DE PSC Order 11037, Docket 25-1555 (Aug 5, 2026)",
+    "https://depsc.delaware.gov/wp-content/uploads/sites/54/2026/08/Regular-Item-1a-Docket-25-1555-Order-11037-08-05-2026-2.pdf"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U211",
+  "programs": "Net metering for DEC non-residential members is capped by statute at 500 kW per meter (DEC 'encouraged' to allow up to 2 MW), sized to <=110% of usage. SB 239 (signed June 10, 2026) struck the statewide 8%-of-peak net-metering cap from 26 Del. C. §1014(e) and bars standby fees on net-metered customers; for PSC-regulated utilities (not DEC), excess kWh credits are valued at volumetric supply + distribution charges (excl. societal-benefit charges) and carry over. Per DEC, banked kWh expire after the March billing period each year. Solar grants for DEC members are handled through Energize Delaware and are only for member-owned systems (not third-party-owned).",
+  "ix": "DEC says some substations are closed to new exporting solar because they are full; it publishes an interconnection map showing open/closed areas and asks members to check before buying. SB 239 lets the Delaware Energy Office allow DEC to request a fee on non-residential net-metering customers if interconnection/administration costs outweigh benefits.",
+  "considerations": "Not retail-choice; member-regulated co-op (ODEC member). DEC classifies members with >=50 kW average monthly peak demand as Class B (large commercial). The 500 kW cap and closed substations limit C&I project size - confirm feeder status early; third-party ownership is ineligible for grants.",
+  "sources": [
+   [
+    "Delaware Code Title 26, Chapter 10 (§1014 net energy metering)",
+    "https://delcode.delaware.gov/title26/c010/index.html"
+   ],
+   [
+    "Delaware Session Law: SB 239 (Ch. 288, Vol. 85), approved June 10, 2026",
+    "https://legis.delaware.gov/SessionLaws/Chapter?id=42451"
+   ],
+   [
+    "Spotlight Delaware: Democrats want to boost solar power through two bills (Mar 23, 2026)",
+    "https://spotlightdelaware.org/2026/03/23/democrats-want-to-boost-solar-power-through-two-bills-in-the-general-assembly/"
+   ],
+   [
+    "Delaware Electric Cooperative: Solar FAQs 2025",
+    "https://www.delaware.coop/sites/default/files/2025-04/Solar%20FAQs%202025.pdf"
+   ]
+  ],
+  "confidence": "Medium"
+ },
+ {
+  "id": "U213",
+  "programs": "Dover net metering (Electric Service Handbook, Aug 2025): non-residential up to 500 kW AC per meter (larger by special contract), sized <=110% of usage; aggregate limits of 1.5 MW per feeder and 15% of substation transformer rating; excess kWh credits valued at volumetric supply + distribution charges. Account aggregation (Condition 2) and community energy facilities (Condition 3) are allowed. Dover's tariff includes a Green Energy Fund rider; DNREC directs DEMEC-member customers to DEMEC's own programs (no Dover commercial rebate amount confirmed).",
+  "ix": "Dover may run a pre-interconnection study, free for typical installations, completed within 4 weeks of a complete application; bi-directional meter cost to customer up to $200. Dover may not charge standby fees to net-metered customers. HB 269 (May 2026) requires adoption of IREC model interconnection procedures and reportedly applies to DEMEC member utilities as well.",
+  "considerations": "Key structuring issue: Dover prohibits interconnection under a PPA where payment is per kWh - use direct purchase or a lease (third-party owned/operated systems are otherwise allowed). Not retail-choice; municipal council sets rates. Feeder 1.5 MW cap can bind on busy circuits.",
+  "sources": [
+   [
+    "Delaware Code Title 26, Chapter 10 (§1014 net energy metering)",
+    "https://delcode.delaware.gov/title26/c010/index.html"
+   ],
+   [
+    "Delaware Session Law: SB 239 (Ch. 288, Vol. 85), approved June 10, 2026",
+    "https://legis.delaware.gov/SessionLaws/Chapter?id=42451"
+   ],
+   [
+    "Delaware Session Law: HB 269 (net-metering and interconnection rules), approved May 21, 2026",
+    "https://www.legis.delaware.gov/SessionLaws/Chapter?id=42425"
+   ],
+   [
+    "City of Dover Electric Service Handbook (Aug 2025)",
+    "https://www.cityofdover.gov/media/Electric%20Department/ESH%20August%202025%20Final.pdf"
+   ],
+   [
+    "City of Dover rates and tariffs (as of July 1, 2026)",
+    "https://www.cityofdover.gov/media/Customer%20Service/rates-and-tariffs/rates-tariffs-as-of-07012026--final-update.pdf"
+   ],
+   [
+    "DNREC: Green Energy Program",
+    "https://dnrec.delaware.gov/climate-coastal-energy/energy-office/programs/gep/"
+   ],
+   [
+    "Caesar Rodney Institute on HB 269 scope",
+    "https://www.caesarrodney.org/post/delaware-cedes-its-electric-grid-authority-to-a-solar-and-wind-advocacy-organization"
+   ]
+  ],
+  "confidence": "Medium"
+ }
+]

@@ -1,0 +1,1222 @@
+[
+ {
+  "id": "U060",
+  "rate_class": "LPL-Secondary (Large Power & Lighting, secondary) with BGS-CIEP default supply",
+  "schedule": "Rate Schedule LPL (B.P.U.N.J. No. 17) + BGS-CIEP",
+  "threshold_note": "LPL applies at secondary when measured peak demand exceeds 150 kW in any month (GLP below that). Default supply is set by Peak Load Share (PLS): LPL-S with PLS >= 500 kW is mandatorily BGS-CIEP (hourly); PLS < 500 kW gets BGS-RSCP (fixed) unless it elects CIEP. A 634 kW peak / 45% LF customer will typically have a PLS near or above 500 kW -> CIEP; smaller customers in the 1-5 GWh band (PLS < 500 kW) would be LPL-S on BGS-RSCP.",
+  "supply_type": "hourly",
+  "components": [
+   {
+    "name": "BGS supply proxy: BGS-RSCP LPL-Sec <500 kW energy charge (avg of on/off-peak, 8 winter + 4 summer months)",
+    "kind": "supply",
+    "c_kwh": 8.274,
+    "effective": "2026-10-01 sheet (BGS year 2026-06-01 to 2027-05-31)",
+    "source_url": "https://nj.pseg.com/-/media/pseg/public-site/documents/current-electric-tariff/electric-tariff-17-cefev-iap-nits-usf-effective-20261001.ashx"
+   },
+   {
+    "name": "BGS-RSCP reconciliation charge (RSCP; $0.000000)",
+    "kind": "supply",
+    "c_kwh": 0.0,
+    "effective": "2026-09-01 (quarterly)",
+    "source_url": "https://nj.pseg.com/-/media/pseg/public-site/documents/current-electric-tariff/2026-09-01-electric-reconciliation-charge.ashx"
+   },
+   {
+    "name": "CIEP Standby Fee",
+    "kind": "rider",
+    "c_kwh": 0.015,
+    "effective": "2026-06-01",
+    "source_url": "https://nj.pseg.com/-/media/pseg/public-site/documents/current-electric-tariff/electric-tariff-17-cefev-iap-nits-usf-effective-20261001.ashx"
+   },
+   {
+    "name": "Distribution kWh charge (LPL-Secondary non-DCFC: none; delivery is $/kW)",
+    "kind": "distribution",
+    "c_kwh": 0.0,
+    "effective": "2026-10-01",
+    "source_url": "https://nj.pseg.com/-/media/pseg/public-site/documents/current-electric-tariff/electric-tariff-17-cefev-iap-nits-usf-effective-20261001.ashx"
+   },
+   {
+    "name": "Societal Benefits Charge (secondary, incl. losses, USF $0.002692 & Lifeline $0.000671)",
+    "kind": "rider",
+    "c_kwh": 0.979,
+    "effective": "2026-10-01",
+    "source_url": "https://nj.pseg.com/-/media/pseg/public-site/documents/current-electric-tariff/electric-tariff-17-cefev-iap-nits-usf-effective-20261001.ashx"
+   },
+   {
+    "name": "Non-utility Generation Charge (other secondary)",
+    "kind": "rider",
+    "c_kwh": -0.006,
+    "effective": "2026-06-01",
+    "source_url": "https://nj.pseg.com/-/media/pseg/public-site/documents/current-electric-tariff/electric-tariff-17-cefev-iap-nits-usf-effective-20261001.ashx"
+   },
+   {
+    "name": "Zero Emission Certificate Recovery Charge (return of excess collections)",
+    "kind": "rider",
+    "c_kwh": -0.4,
+    "effective": "2026-06-01",
+    "source_url": "https://nj.pseg.com/-/media/pseg/public-site/documents/current-electric-tariff/electric-tariff-17-cefev-iap-nits-usf-effective-20261001.ashx"
+   },
+   {
+    "name": "Solar Pilot Recovery Charge",
+    "kind": "rider",
+    "c_kwh": 0.0,
+    "effective": "2026-04-01",
+    "source_url": "https://nj.pseg.com/-/media/pseg/public-site/documents/current-electric-tariff/electric-tariff-17-cefev-iap-nits-usf-effective-20261001.ashx"
+   },
+   {
+    "name": "Green Programs Recovery Charge",
+    "kind": "rider",
+    "c_kwh": 0.755,
+    "effective": "2025-06-01",
+    "source_url": "https://nj.pseg.com/-/media/pseg/public-site/documents/current-electric-tariff/electric-tariff-17-cefev-iap-nits-usf-effective-20261001.ashx"
+   },
+   {
+    "name": "COVID-19 Cost Recovery Charge",
+    "kind": "rider",
+    "c_kwh": 0.04,
+    "effective": "2026-06-01",
+    "source_url": "https://nj.pseg.com/-/media/pseg/public-site/documents/current-electric-tariff/electric-tariff-17-cefev-iap-nits-usf-effective-20261001.ashx"
+   },
+   {
+    "name": "Tax Adjustment Credit (LPL-Secondary)",
+    "kind": "rider",
+    "c_kwh": -0.137,
+    "effective": "2024-10-15",
+    "source_url": "https://nj.pseg.com/-/media/pseg/public-site/documents/current-electric-tariff/electric-tariff-17-cefev-iap-nits-usf-effective-20261001.ashx"
+   }
+  ],
+  "acop_prior_c_kwh": null,
+  "prior_note": "Prior-period (pre-June 2026 BGS year) RSCP LPL-S energy prices not pulled; not computed.",
+  "demand_charges_note": "Excluded: service charge $347.77/mo; distribution Annual Demand $3.7957/kW (all months) + Summer Demand $13.2898/kW on-peak (Jun-Sep); Conservation Incentive Program is a monthly $ amount for LPL-S; BGS-CIEP capacity $20.6284/kW of Generation Obligation and BGS transmission $14.1506/kW of Transmission Obligation (all pre-SUT).",
+  "effective_date": "2026-10-01",
+  "notes": "All values pre-SUT (6.625% NJ SUT excluded). Customer is on BGS-CIEP (hourly): energy = real-time PJM PSEG-zone RMLA LMP x losses + ancillary $0.006/kWh; PSE&G publishes no average CIEP price, so supply uses the closest fixed default price for the class, the BGS-RSCP LPL-Sec <500 kW energy charge (on-peak $0.089432/$0.097616, off-peak $0.076545/$0.066864 winter/summer), averaged assuming 50/50 on/off-peak kWh; RSCP LPL-S energy excludes capacity and transmission (both $/kW tag charges for LPL). CIEP reconciliation charge (Sep-Nov 2026: $0.016175/kWh incl SUT; swings quarterly, -$0.0109 to +$0.0162 in 2026) is NOT included because the proxy is the RSCP product; Dec 2026 quarterly reconciliation not yet posted. PSE&G LPL-S has no per-kWh distribution charge.",
+  "confidence": "Medium",
+  "sources": [
+   [
+    "PSE&G B.P.U.N.J. No. 17 Electric Tariff (current, eff. 10/1/2026)",
+    "https://nj.pseg.com/-/media/pseg/public-site/documents/current-electric-tariff/electric-tariff-17-cefev-iap-nits-usf-effective-20261001.ashx"
+   ],
+   [
+    "PSE&G BGS reconciliation charge history (9/1/2026)",
+    "https://nj.pseg.com/-/media/pseg/public-site/documents/current-electric-tariff/2026-09-01-electric-reconciliation-charge.ashx"
+   ],
+   [
+    "PSE&G electric tariffs page",
+    "https://nj.pseg.com/aboutpseg/regulatorypage/electrictariffs"
+   ]
+  ],
+  "acop_c_kwh": 9.52,
+  "class_ladder": [
+   {
+    "class": "GLP (General Lighting & Power)",
+    "min_kw": null,
+    "max_kw": 150,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null,
+    "note": "LPL required when peak > 150 kW in any month; GLP default BGS-RSCP (may elect CIEP)"
+   },
+   {
+    "class": "LPL-Secondary",
+    "min_kw": 150,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": 500,
+    "note": "BGS-CIEP mandatory at Peak Load Share >= 500 kW (PLS, not metered kW)"
+   },
+   {
+    "class": "LPL-Primary",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary",
+    "fixed_default_supply_max_kw": 0,
+    "note": "always BGS-CIEP"
+   },
+   {
+    "class": "HTS-Subtransmission / HTS-HV / HTS-Transmission",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "subtransmission/transmission",
+    "fixed_default_supply_max_kw": 0,
+    "note": "always BGS-CIEP"
+   }
+  ]
+ },
+ {
+  "id": "U061",
+  "rate_class": "GS - General Service Secondary with BGS-CIEP default supply",
+  "schedule": "Service Classification GS (BPU No. 14 Electric Part III) + Rider BGS-CIEP",
+  "threshold_note": "GS = secondary general service; GST (secondary time-of-day) applies to customers with demand > 750 kW in two consecutive months, so a 634 kW customer is GS (larger customers in the 1-5 GWh band may be GST). BGS-CIEP (hourly) is mandatory for GS/GST with peak load share >= 500 kW (as of Nov 1, 2025); below 500 kW PLS -> BGS-RSCP fixed price. 634 kW peak is assumed PLS >= 500 kW -> CIEP.",
+  "supply_type": "hourly",
+  "components": [
+   {
+    "name": "BGS supply proxy: BGS-RSCP GS all-kWh energy charge (Jun-Sep $0.124922 / Oct-May $0.124319 incl SUT; includes energy+capacity+ancillary)",
+    "kind": "supply",
+    "c_kwh": 11.678,
+    "effective": "2026-06-01",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/New%20Jersey/tariffs/BPU-14-Part-III-Eff-10-1-2026.pdf"
+   },
+   {
+    "name": "BGS-RSCP Reconciliation Charge ($0.008040 incl SUT)",
+    "kind": "supply",
+    "c_kwh": 0.754,
+    "effective": "2026-10-01",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/New%20Jersey/tariffs/BPU-14-Part-III-Eff-10-1-2026.pdf"
+   },
+   {
+    "name": "BGS Transmission Charge GS $0.017244 + RSCP/CIEP TEC surcharges (GS/GST: $0.003649 eff 7/15/26 + $0.000410 eff 10/1/26), all incl SUT",
+    "kind": "transmission",
+    "c_kwh": 1.998,
+    "effective": "2026-10-01",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/New%20Jersey/tariffs/BPU-14-Part-III-Eff-10-1-2026.pdf"
+   },
+   {
+    "name": "Distribution KWH charge - MARGINAL block: all kWh over 1,000/mo $0.006021 incl SUT (first 1,000 kWh $0.075288 Jun-Sep / $0.069662 Oct-May)",
+    "kind": "distribution",
+    "c_kwh": 0.565,
+    "effective": "2026-10-01",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/New%20Jersey/tariffs/BPU-14-Part-III-Eff-10-1-2026.pdf"
+   },
+   {
+    "name": "CIEP Standby Fee",
+    "kind": "rider",
+    "c_kwh": 0.015,
+    "effective": "2026-06-01",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/New%20Jersey/tariffs/BPU-14-Part-III-Eff-10-1-2026.pdf"
+   },
+   {
+    "name": "Rider NGC (secondary)",
+    "kind": "rider",
+    "c_kwh": 0.029,
+    "effective": "2026-10-01",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/New%20Jersey/tariffs/BPU-14-Part-III-Eff-10-1-2026.pdf"
+   },
+   {
+    "name": "Rider SBC (DSF+RAC+UNC+USF)",
+    "kind": "rider",
+    "c_kwh": 0.795,
+    "effective": "2026-10-01",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/New%20Jersey/tariffs/BPU-14-Part-III-Eff-10-1-2026.pdf"
+   },
+   {
+    "name": "Rider RRC (RGGI recovery)",
+    "kind": "rider",
+    "c_kwh": 0.444,
+    "effective": "in effect 2026-10-01",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/New%20Jersey/tariffs/BPU-14-Part-III-Eff-10-1-2026.pdf"
+   },
+   {
+    "name": "Rider ZEC (reconciliation credit)",
+    "kind": "rider",
+    "c_kwh": -0.4,
+    "effective": "2026-06-01",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/New%20Jersey/tariffs/BPU-14-Part-III-Eff-10-1-2026.pdf"
+   },
+   {
+    "name": "Rider ENJ EnergizeNJ (GS)",
+    "kind": "rider",
+    "c_kwh": 0.014,
+    "effective": "2026-10-01",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/New%20Jersey/tariffs/BPU-14-Part-III-Eff-10-1-2026.pdf"
+   },
+   {
+    "name": "Rider LRAM (GS)",
+    "kind": "rider",
+    "c_kwh": 0.094,
+    "effective": "2026-02-01",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/New%20Jersey/tariffs/BPU-14-Part-III-Eff-10-1-2026.pdf"
+   },
+   {
+    "name": "Rider CRC COVID-19 Recovery",
+    "kind": "rider",
+    "c_kwh": 0.034,
+    "effective": "2026-10-01",
+    "source_url": "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/New%20Jersey/tariffs/BPU-14-Part-III-Eff-10-1-2026.pdf"
+   }
+  ],
+  "acop_prior_c_kwh": null,
+  "prior_note": "Not computed.",
+  "demand_charges_note": "Excluded: customer charge $16.69/mo (3-phase); distribution demand $9.00/kW Jun-Sep, $8.38/kW Oct-May (over 10 kW), $4.08/kW minimum; BGS-CIEP capacity $0.68/kW-day x PLS (x1.06625 SUT). All JCP&L tariff values include SUT.",
+  "effective_date": "2026-10-01",
+  "notes": "JCP&L tariff prices include 6.625% SUT; all values here are divided by 1.06625 to exclude SUT. Customer on BGS-CIEP (hourly): energy = real-time PJM JCP&L-zone RMLA LMP + $0.006 ancillary, x 1.103 GS losses, x SUT, plus capacity $/kW-day. No published average CIEP price, so supply uses the closest fixed default price, BGS-RSCP GS all-kWh charge (includes capacity) plus RSCP reconciliation; actual CIEP reconciliation is $0.000177/kWh incl SUT. Transmission is billed per kWh in JCP&L GS (applies to both RSCP and CIEP), so it is included. Distribution kWh priced at the MARGINAL block (over 1,000 kWh/mo, $0.006021 incl SUT = 0.565 c pre-SUT) per the 12/1/2026 marginal-ACOP rule; the bill-average distribution kWh rate at 208,333 kWh/mo would be 0.594 c (ACOP 16.049 c on that basis).",
+  "confidence": "Medium",
+  "sources": [
+   [
+    "JCP&L BPU No. 14 Part III tariff eff. 10/1/2026",
+    "https://www.firstenergycorp.com/content/dam/customer/Customer%20Choice/Files/New%20Jersey/tariffs/BPU-14-Part-III-Eff-10-1-2026.pdf"
+   ],
+   [
+    "FirstEnergy NJ tariff index",
+    "https://www.firstenergycorp.com/customer_choice/new_jersey/new_jersey_tariffs.html"
+   ]
+  ],
+  "acop_c_kwh": 16.02,
+  "class_ladder": [
+   {
+    "class": "GS (General Service Secondary)",
+    "min_kw": null,
+    "max_kw": 750,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": 500,
+    "note": "GST required above 750 kW in 2 consecutive months; CIEP at PLS >= 500 kW"
+   },
+   {
+    "class": "GST (General Service Secondary TOD)",
+    "min_kw": 750,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": 500,
+    "note": "CIEP at PLS >= 500 kW"
+   },
+   {
+    "class": "GP (General Service Primary)",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary",
+    "fixed_default_supply_max_kw": 0,
+    "note": "always BGS-CIEP"
+   },
+   {
+    "class": "GT (General Service Transmission)",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "transmission",
+    "fixed_default_supply_max_kw": 0,
+    "note": "always BGS-CIEP"
+   }
+  ]
+ },
+ {
+  "id": "U062",
+  "rate_class": "AGS-Secondary (Annual General Service, secondary) with BGS-CIEP default supply",
+  "schedule": "Rate Schedule AGS-Secondary (BPU NJ No. 11, Section IV) + Rider BGS (BGS-CIEP)",
+  "threshold_note": "ACE has no hard kW split between MGS-Secondary and AGS-Secondary (AGS = annual contract; MGS carries a ~5.4-6.2 c/kWh distribution energy rate and low demand charge, AGS is all-$/kW distribution) - a 634 kW / 2.5 GWh customer is normally on AGS-Secondary. Default supply: MGS/AGS with PLS >= 500 kW must take BGS-CIEP (hourly); PLS < 500 kW -> BGS-RSCP. If the customer were on MGS-Secondary, add MGS distribution ~5.69 c/kWh pre-SUT (Jun-Sep $0.061560, Oct-May $0.054488 incl SUT, eff 12/1/2025), CIP $0.002096 incl SUT, and use MGS RSCP $0.119776/$0.113017.",
+  "supply_type": "hourly",
+  "components": [
+   {
+    "name": "BGS supply proxy: BGS-RSCP AGS-Secondary (Jun-Sep $0.113943 / Oct-May $0.107304 incl SUT; energy+capacity+ancillary)",
+    "kind": "supply",
+    "c_kwh": 10.271,
+    "effective": "2026-06-01",
+    "source_url": "https://publicaccess.bpu.state.nj.us/DocumentHandler.ashx?document_id=1415797"
+   },
+   {
+    "name": "BGS-RSCP Reconciliation Charge AGS-Sec ($0.009954 incl SUT; June 1, 2026 value - Oct 1 reset not located)",
+    "kind": "supply",
+    "c_kwh": 0.934,
+    "effective": "2026-06-01",
+    "source_url": "https://publicaccess.bpu.state.nj.us/DocumentHandler.ashx?document_id=1415797"
+   },
+   {
+    "name": "CIEP Standby Fee ($0.000160 incl SUT)",
+    "kind": "rider",
+    "c_kwh": 0.015,
+    "effective": "2026-06-01",
+    "source_url": "https://publicaccess.bpu.state.nj.us/DocumentHandler.ashx?document_id=1415797"
+   },
+   {
+    "name": "Transmission Enhancement Charge AGS-Secondary (total $0.001440 incl SUT)",
+    "kind": "transmission",
+    "c_kwh": 0.135,
+    "effective": "2025-12-01 (latest sheet located)",
+    "source_url": "https://nj.pseg.com/-/media/pseg/public-site/documents/regulatory-filings-webpage/2026-07-21---2026-edcs-bgs-june-tec-and-ace-nits-joint-filing---attachment-1-of-5.ashx"
+   },
+   {
+    "name": "Rider SBC: CEP $0.003359 + UNC $0.002805 (eff 6/1/26) + statewide USF $0.002870 + Lifeline $0.000715 (eff 10/1/26), incl SUT",
+    "kind": "rider",
+    "c_kwh": 0.914,
+    "effective": "2026-10-01",
+    "source_url": "https://www.nj.gov/bpu/pdf/boardorders/2026/20260521/2C%20ORDER%20ACE%2026%20SBC%20Provisional%20Rates.pdf"
+   },
+   {
+    "name": "Rider RGGI (renamed EECEC) total ($0.010510 incl SUT)",
+    "kind": "rider",
+    "c_kwh": 0.986,
+    "effective": "2026-10-01",
+    "source_url": "https://www.nj.gov/bpu/pdf/boardorders/2026/20260923/2B%20ORDER%20ACE%2025%20Rider%20RGGI.pdf"
+   },
+   {
+    "name": "ZEC Recovery Charge reconciliation credit (statewide BPU order 5/21/2026, Dockets EO18080899/ER20080557-559; amount as shown on PSE&G/JCP&L sheets - ACE sheet not located)",
+    "kind": "rider",
+    "c_kwh": -0.4,
+    "effective": "2026-06-01",
+    "source_url": "https://nj.pseg.com/-/media/pseg/public-site/documents/current-electric-tariff/electric-tariff-17-cefev-iap-nits-usf-effective-20261001.ashx"
+   },
+   {
+    "name": "Rider SEC (TBC + MTC-Tax)",
+    "kind": "rider",
+    "c_kwh": 0.0,
+    "effective": "zero since 2023",
+    "source_url": "https://azure-na-assets.contentstack.com/v3/assets/blt407b5f1850a51a1b/blt8d2bcf3f63cd6805/NJTariffSectionIV.pdf"
+   }
+  ],
+  "acop_prior_c_kwh": null,
+  "prior_note": "Prior BGS year RSCP AGS-Sec was $0.124290 (Jun-Sep) / $0.115945 (Oct-May) incl SUT; full prior stack not rebuilt.",
+  "demand_charges_note": "Excluded: customer charge $193.22/mo; distribution demand $14.61/kW; reactive $1.10/kvar; transmission demand $5.33/kW (Dec 2025 sheet; NITS updated 9/1/2026 ~ $5.95/kW in filing); CIP for AGS-Sec is per kW (provisional -$0.63/kW eff 10/1/2026); IIP is per kW for AGS; BGS-CIEP capacity $0.720087/kW-day x PLS. All ACE values include SUT.",
+  "effective_date": "2026-10-01",
+  "notes": "ACE tariff prices include SUT; divided by 1.06625 here. ACE posts its tariff only via a JS-rendered site, so the current consolidated Section IV was not retrievable; values assembled from the BPU-filed BGS compliance sheets (eff 6/1/2026), BPU orders for SBC (6/1/2026), RGGI/EECEC (10/1/2026), CIP (10/1/2026), the statewide USF order (10/1/2026), and the Dec 2025 rate-case AGS sheet. Customer on BGS-CIEP (hourly; real-time ACE-zone RMLA LMP + ancillary $0.002255/kWh + CIEP reconciliation $0.003950/kWh incl SUT); supply uses the BGS-RSCP AGS-Secondary fixed price as the closest fixed default. The ZEC credit is assumed to apply to ACE as to PSE&G/JCP&L (same statewide order) - verify. AGS has no per-kWh distribution charge; NGC no longer listed on the AGS sheet.",
+  "confidence": "Medium",
+  "sources": [
+   [
+    "ACE BGS compliance filing (pro-forma Rider BGS eff 6/1/2026), BPU Docket ER25040190",
+    "https://publicaccess.bpu.state.nj.us/DocumentHandler.ashx?document_id=1415797"
+   ],
+   [
+    "BPU Order ACE 2026 SBC provisional rates",
+    "https://www.nj.gov/bpu/pdf/boardorders/2026/20260521/2C%20ORDER%20ACE%2026%20SBC%20Provisional%20Rates.pdf"
+   ],
+   [
+    "BPU Order ACE Rider RGGI (9/24/2026)",
+    "https://www.nj.gov/bpu/pdf/boardorders/2026/20260923/2B%20ORDER%20ACE%2025%20Rider%20RGGI.pdf"
+   ],
+   [
+    "BPU Order ACE 2026 CIP provisional",
+    "https://www.nj.gov/bpu/pdf/boardorders/2026/20260923/2C%20ORDER%20ACE%2026%20CIP%20Provisional%20Rates.pdf"
+   ],
+   [
+    "EDC joint TEC/NITS filing with ACE sheets (7/21/2026)",
+    "https://nj.pseg.com/-/media/pseg/public-site/documents/regulatory-filings-webpage/2026-07-21---2026-edcs-bgs-june-tec-and-ace-nits-joint-filing---attachment-1-of-5.ashx"
+   ]
+  ],
+  "acop_c_kwh": 12.855,
+  "class_ladder": [
+   {
+    "class": "MGS-Secondary",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": 500,
+    "note": "no kW bound in tariff; RSCP below 500 kW PLS, CIEP at/above"
+   },
+   {
+    "class": "AGS-Secondary",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": 500,
+    "note": "annual-contract general service; CIEP at PLS >= 500 kW"
+   },
+   {
+    "class": "MGS-Primary",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary",
+    "fixed_default_supply_max_kw": 500
+   },
+   {
+    "class": "AGS-Primary",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary",
+    "fixed_default_supply_max_kw": 500
+   },
+   {
+    "class": "TGS (Transmission General Service)",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "sub/transmission",
+    "fixed_default_supply_max_kw": 0,
+    "note": "always BGS-CIEP"
+   }
+  ]
+ },
+ {
+  "id": "U074",
+  "rate_class": "SC 9 Rate I - General Large, low tension (NYC Zone J) on Mandatory Hourly Pricing",
+  "schedule": "PSC No. 10 Electricity, Service Classification No. 9 Rate I",
+  "threshold_note": "SC 9 applies to general service with initial requirements > 10 kW (SC 2 is small non-demand). Rate II (TOD) is mandatory above 1,500 kW maximum demand; 634 kW stays on Rate I (Rate III voluntary TOD). Con Ed's Mandatory Hourly Pricing applies to SC 9 customers with demand > 500 kW, so the 634 kW customer's MSC energy is day-ahead hourly with capacity billed $/kW (MSC-Cap SC9 Rate I $7.17/kW NYC, Dec 2026). Westchester (Zone H/I) customers have lower supply and different MSC-Cap.",
+  "supply_type": "hourly",
+  "components": [
+   {
+    "name": "Supply proxy: Con Ed published trailing-12-month average supply price, SC 2 Rate I, Zone J (Oct 2025-Sep 2026; MSC energy+capacity + MFC + CES supply surcharge + MSC I/II adjustments)",
+    "kind": "supply",
+    "c_kwh": 12.911,
+    "effective": "Oct 2025-Sep 2026 average",
+    "source_url": "https://www.coned.com/-/media/files/coned/documents/business-partners/escos-news/con-edison-trailing-12-month-average-supply-prices.pdf"
+   },
+   {
+    "name": "Energy Delivery Charge SC 9 Rate I low tension",
+    "kind": "distribution",
+    "c_kwh": 1.54,
+    "effective": "2026-01 (Case 25-E-0072 rate year 1)",
+    "source_url": "https://www.coned.com/-/media/files/coned/documents/rates/electric/psc-10/electric-tariff.pdf"
+   },
+   {
+    "name": "Monthly Adjustment Clause (MAC reconciliation $0.006227 + uncollectible $0.000092 + transition -$0.000002)",
+    "kind": "rider",
+    "c_kwh": 0.632,
+    "effective": "2026-11-12 (monthly; Dec statement not yet posted)",
+    "source_url": "https://www.coned.com/-/media/files/coned/documents/rates/electric/psc-10/delivery/adjustment-factor-mac/macadj-2023-present.pdf"
+   },
+   {
+    "name": "Revenue Decoupling Mechanism adjustment SC 9",
+    "kind": "rider",
+    "c_kwh": -0.576,
+    "effective": "2026-08-01",
+    "source_url": "https://www.coned.com/-/media/files/coned/documents/rates/electric/psc-10/delivery/revenue-decoupling-mechanism/rdm-202608.pdf"
+   },
+   {
+    "name": "Delivery Revenue Surcharge SC 9 Rates I-III",
+    "kind": "rider",
+    "c_kwh": 0.019,
+    "effective": "2026-02-01",
+    "source_url": "https://www.coned.com/-/media/files/coned/documents/rates/electric/psc-10/delivery/delivery-revenue-surcharge/sdr-202602.pdf"
+   },
+   {
+    "name": "Clean Energy Standard Delivery surcharge",
+    "kind": "rider",
+    "c_kwh": 0.02,
+    "effective": "2026-02-01",
+    "source_url": "https://www.coned.com/-/media/files/coned/documents/rates/electric/psc-10/delivery/clean-energy-standard-delivery/cesd-202602.pdf"
+   },
+   {
+    "name": "System Benefits Charge - NYSERDA portion (all SCs, per kWh)",
+    "kind": "rider",
+    "c_kwh": 0.39,
+    "effective": "2026-03-01",
+    "source_url": "https://www.coned.com/-/media/files/coned/documents/rates/electric/psc-10/delivery/system-benefits-charge/sbc-202603.pdf"
+   }
+  ],
+  "acop_prior_c_kwh": null,
+  "prior_note": "Not computed (MAC changes monthly).",
+  "demand_charges_note": "Excluded: customer charge $72/mo; demand delivery LT $44.05/kW Jun-Sep, $34.50/kW other months; MSC capacity SC9 Rate I $7.17/kW (NYC, eff 12/1/2026); Company EE/BE SBC $1.61/kW; DLM $0.60/kW; Arrears Mgmt $0.23/kW; EV make-ready $0.33/kW; VDER cost recovery (SC9 LT: capacity $0.13 + $0.01, DRV $0.16, LSRV $0.02, community credit $0.31 per kW); reactive demand; GRT/sales tax excluded.",
+  "effective_date": "2026-12-01",
+  "notes": "Con Ed does not publish a per-kWh MSC for SC 9 MHP customers (energy is day-ahead hourly zonal LBMP; capacity is $/kW). Supply therefore uses the closest published fixed-ish default price: the trailing-12-month average SC 2 Rate I Zone J supply price (12.911 c/kWh), which already contains the MFC (SC2 basis), CES supply surcharge ($0.005041) and MSC adjustments - those are not added separately. For SC9 the MFC is $0.001997/kWh (Nov 2026) and capacity is billed per kW, so an SC9 MHP customer's true per-kWh supply is likely lower than the proxy (energy-only). Delivery per-kWh items are those applicable to SC 9 Rate I; MAC uses the 11/12/2026 statement (latest effective on 12/1/2026). Excludes NYC GRT and sales tax.",
+  "confidence": "Medium",
+  "sources": [
+   [
+    "Con Ed PSC No. 10 electric tariff",
+    "https://www.coned.com/-/media/files/coned/documents/rates/electric/psc-10/electric-tariff.pdf"
+   ],
+   [
+    "Con Ed trailing 12-month average supply prices",
+    "https://www.coned.com/-/media/files/coned/documents/business-partners/escos-news/con-edison-trailing-12-month-average-supply-prices.pdf"
+   ],
+   [
+    "Con Ed MSC capacity statement 12/2026",
+    "https://www.coned.com/-/media/files/coned/documents/rates/electric/psc-10/supply/msc-cap/msccap-202612.pdf"
+   ],
+   [
+    "Con Ed MFC statement 11/2026",
+    "https://www.coned.com/-/media/files/coned/documents/rates/electric/psc-10/supply/merchant-function-charge/mfc-202611.pdf"
+   ],
+   [
+    "Con Ed CES supply surcharge 4/2026",
+    "https://www.coned.com/-/media/files/coned/documents/rates/electric/psc-10/supply/clean-energy-standard-supply/cess-202604.pdf"
+   ],
+   [
+    "Con Ed PSC 10 rate statements page",
+    "https://www.coned.com/en/rates-tariffs/rates/electric-rates-schedule/electric-psc-10"
+   ]
+  ],
+  "acop_c_kwh": 14.936,
+  "class_ladder": [
+   {
+    "class": "SC 2 General Small",
+    "min_kw": null,
+    "max_kw": 10,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null,
+    "note": "SC 9 applies when initial requirements > 10 kW"
+   },
+   {
+    "class": "SC 9 Rate I General Large",
+    "min_kw": 10,
+    "max_kw": 1500,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "low or high tension",
+    "fixed_default_supply_max_kw": 500,
+    "note": "Mandatory Hourly Pricing for demand > 500 kW"
+   },
+   {
+    "class": "SC 9 Rate II General Large TOD",
+    "min_kw": 1500,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "low or high tension",
+    "fixed_default_supply_max_kw": 500,
+    "note": "mandatory > 1,500 kW; Rate III voluntary TOD"
+   }
+  ]
+ },
+ {
+  "id": "U075",
+  "rate_class": "SC 2 - General Service, Secondary Demand Billed (Standard Rates) on Mandatory Day-Ahead Hourly Pricing",
+  "schedule": "P.S.C. No. 3 Electricity, Service Classification No. 2 (secondary demand)",
+  "threshold_note": "SC 2 covers general secondary (and primary) service; SC 9/22 require primary service and >= 1,000 kW; SC 20 is optional secondary TOU. Mandatory Day-Ahead Hourly Pricing (MDAHP) applies to SC 2/3/20/21 customers with demand > 300 kW in any two months of the prior 12 (ending Sep 30), so the 634 kW customer is hourly-priced. Customers in the 1-5 GWh band below 300 kW would pay the fixed monthly SC 2 Secondary MSC.",
+  "supply_type": "hourly",
+  "components": [
+   {
+    "name": "Supply proxy: MSC SC 2 Secondary (MDAHP-exempt) total = forecast $0.07975 + adjustment $0.00304 + ZEC/REC $0.00371",
+    "kind": "supply",
+    "c_kwh": 8.65,
+    "effective": "2026-11-01 (monthly; Dec statement not yet posted)",
+    "source_url": "https://www.oru.com/-/media/files/oru/documents/rates/new-york/electric/supply/market-supply-charge/msc-202611.pdf"
+   },
+   {
+    "name": "Merchant Function Charge (SC 2 Secondary)",
+    "kind": "supply",
+    "c_kwh": 0.248,
+    "effective": "2026-11-01",
+    "source_url": "https://www.oru.com/-/media/files/oru/documents/rates/new-york/electric/supply/merchant-function-charge/mfc-202611.pdf"
+   },
+   {
+    "name": "Delivery usage charge SC 2 secondary demand billed (3.428 c Jun-Sep, 3.141 c other months)",
+    "kind": "distribution",
+    "c_kwh": 3.237,
+    "effective": "2026-01-01",
+    "source_url": "https://www.oru.com/-/media/files/oru/documents/rates/new-york/electric/ny-electric-tariff.pdf"
+   },
+   {
+    "name": "Energy Cost Adjustment (SC 2 Sec Demand total, per kWh portion)",
+    "kind": "rider",
+    "c_kwh": 0.262,
+    "effective": "2026-11-01",
+    "source_url": "https://www.oru.com/-/media/files/oru/documents/rates/new-york/electric/delivery/energy-cost-adjustment/eca-202611.pdf"
+   },
+   {
+    "name": "System Benefits Charge (NYSERDA CEF + EE/BE + I&R, per kWh portion)",
+    "kind": "rider",
+    "c_kwh": 0.322,
+    "effective": "2026-03-01",
+    "source_url": "https://www.oru.com/-/media/files/oru/documents/rates/new-york/electric/delivery/system-benefits-charge/sbc-202603.pdf"
+   },
+   {
+    "name": "Revenue Decoupling Mechanism (Group B: SC 2 Secondary)",
+    "kind": "rider",
+    "c_kwh": 0.066,
+    "effective": "2026-02-01",
+    "source_url": "https://www.oru.com/-/media/files/oru/documents/rates/new-york/electric/delivery/revenue-decoupling-mechanism/rdm-202602.pdf"
+   },
+   {
+    "name": "Transition Adjustment for Competitive Services (full service)",
+    "kind": "rider",
+    "c_kwh": -0.031,
+    "effective": "2026-01-01",
+    "source_url": "https://www.oru.com/-/media/files/oru/documents/rates/new-york/electric/delivery/transition-adjustment-competitive/tacs-202601.pdf"
+   },
+   {
+    "name": "Clean Energy Standard Delivery surcharge",
+    "kind": "rider",
+    "c_kwh": 0.018,
+    "effective": "2026-01-01",
+    "source_url": "https://www.oru.com/-/media/files/oru/documents/rates/new-york/electric/delivery/clean-energy-standard-delivery/cesd-202601.pdf"
+   },
+   {
+    "name": "Delivery Revenue Surcharge (SC 2 Secondary)",
+    "kind": "rider",
+    "c_kwh": 0.0,
+    "effective": "2026-04-01",
+    "source_url": "https://www.oru.com/-/media/files/oru/documents/rates/new-york/electric/delivery/delivery-revenue-surcharge/sdr-202604.pdf"
+   }
+  ],
+  "acop_prior_c_kwh": null,
+  "prior_note": "Not computed (MSC changes monthly).",
+  "demand_charges_note": "Excluded: customer charge $27/mo; demand charge first 5 kW $5.75/$3.34, over 5 kW $26.63/kW (Jun-Sep) / $15.44/kW (other); ECA EAM -$0.01/kW and NWA -$0.68/kW; Company EE/BE SBC -$0.17/kW; DLM $0.10/kW; ESS $0.01/kW; EV make-ready $0.57/kW; MDAHP capacity $3.83/kW-month; reactive demand; billing/payment processing; GRT/sales tax excluded.",
+  "effective_date": "2026-11-01",
+  "notes": "As an MDAHP customer, supply is day-ahead hourly LBMP + adder $0.00863/kWh + ZEC/REC $0.00371/kWh + capacity $3.83/kW-month. Supply proxy uses the fixed monthly MSC for SC 2 Secondary customers exempt from MDAHP (Nov 2026 statement; the Dec 2026 statement was not yet posted) plus the MFC. MSC is a monthly forecast price and varies month to month.",
+  "confidence": "Medium",
+  "sources": [
+   [
+    "O&R NY electric tariff P.S.C. No. 3",
+    "https://www.oru.com/-/media/files/oru/documents/rates/new-york/electric/ny-electric-tariff.pdf"
+   ],
+   [
+    "O&R MSC statement 11/2026",
+    "https://www.oru.com/-/media/files/oru/documents/rates/new-york/electric/supply/market-supply-charge/msc-202611.pdf"
+   ],
+   [
+    "O&R NY electric rates page",
+    "https://www.oru.com/en/rates-tariffs/rates/new-york/electric"
+   ]
+  ],
+  "acop_c_kwh": 12.772,
+  "class_ladder": [
+   {
+    "class": "SC 2 Secondary Non-Demand",
+    "min_kw": null,
+    "max_kw": 5,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null,
+    "note": "demand meter if >= 800 kWh/mo for 2 months"
+   },
+   {
+    "class": "SC 2 Secondary Demand",
+    "min_kw": 5,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": 300,
+    "note": "Mandatory DAHP if demand > 300 kW in any 2 months (12 months ending Sep 30)"
+   },
+   {
+    "class": "SC 20 General Secondary optional TOU",
+    "min_kw": 5,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": 300
+   },
+   {
+    "class": "SC 2 Primary / SC 3 General Primary",
+    "min_kw": 100,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary",
+    "fixed_default_supply_max_kw": 300,
+    "note": "SC 3 requires >= 100 kW for 2 consecutive months"
+   },
+   {
+    "class": "SC 21 General Primary optional TOU",
+    "min_kw": null,
+    "max_kw": 1000,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary",
+    "fixed_default_supply_max_kw": 300
+   },
+   {
+    "class": "SC 9 Large Commercial Primary / SC 22 Large Industrial Primary",
+    "min_kw": 1000,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary/substation/transmission",
+    "fixed_default_supply_max_kw": 0,
+    "note": "hourly (DAHP) unless exempt"
+   }
+  ]
+ },
+ {
+  "id": "U076",
+  "rate_class": "S.C. No. 2 - General Service, Secondary Demand",
+  "schedule": "PSC No. 15 Electricity, Service Classification No. 2 (Secondary Demand)",
+  "threshold_note": "Central Hudson S.C. 2 covers non-demand, secondary-demand and primary-demand general service; S.C. 3 is Large Power Primary and S.C. 13 substation/transmission. A secondary 634 kW customer is S.C. 2 Secondary Demand. Central Hudson's Hourly Pricing Provision (HPP) applies to some large S.C. 2 customers (the rate plan carries a separate HPP customer charge), but its kW threshold was not verified from the tariff (site blocked); the customer is priced on the published fixed monthly Market Price Charge.",
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "Market Price Charge S.C. 2 Secondary (MPC $0.09090 + REC/ZEC/ACP $0.00332)",
+    "kind": "supply",
+    "c_kwh": 9.422,
+    "effective": "2026-11-11 (monthly; Dec statement not yet posted)",
+    "source_url": "https://www.cenhud.com/globalassets/pdf/mpc--mpa/mpc_nov2026.pdf"
+   },
+   {
+    "name": "Market Price Adjustment S.C. 2 Secondary",
+    "kind": "supply",
+    "c_kwh": -1.661,
+    "effective": "2026-11-11",
+    "source_url": "https://www.cenhud.com/globalassets/pdf/mpc--mpa/mpc_nov2026.pdf"
+   },
+   {
+    "name": "MFC Supply Charge + MFC Administration Charge, S.C. 2 Secondary Demand (Rate Year 2: $0.00024 + $0.00007)",
+    "kind": "supply",
+    "c_kwh": 0.031,
+    "effective": "2026-07-01 (RY2)",
+    "source_url": "https://www.cenhud.com/globalassets/pdf/account-resources/rates/rateplan.pdf"
+   },
+   {
+    "name": "Delivery kWh charge S.C. 2 Secondary (RY2, flat all kWh)",
+    "kind": "distribution",
+    "c_kwh": 0.467,
+    "effective": "2026-07-01 (RY2)",
+    "source_url": "https://www.cenhud.com/globalassets/pdf/account-resources/rates/rateplan.pdf"
+   },
+   {
+    "name": "Electric bill credit (rate moderation) S.C. 2 Secondary Demand, RY2",
+    "kind": "rider",
+    "c_kwh": -0.207,
+    "effective": "2026-07-01 (RY2)",
+    "source_url": "https://www.cenhud.com/globalassets/pdf/account-resources/rates/rateplan.pdf"
+   },
+   {
+    "name": "Miscellaneous Charges (A)+(B) per kWh, S.C. 2 Secondary",
+    "kind": "rider",
+    "c_kwh": 0.202,
+    "effective": "2026-11-11",
+    "source_url": "https://www.cenhud.com/globalassets/pdf/misc-charges/misc_nov2026.pdf"
+   }
+  ],
+  "acop_prior_c_kwh": null,
+  "prior_note": "Not computed; MPC/MPA change monthly.",
+  "demand_charges_note": "Excluded: customer charge $180/mo (RY2); delivery demand $16.55/kW (RY2); Misc Charges II $0.08/kW, Make Whole $0.14/kW, Arrears $0.06/kW, EVMR $0.08/kW, Clean Heat $0.34/kW, EE/BE $0.18/kW (S.C. 2 Secondary, 11/11/2026); reactive $0.83/rkva; GRT/sales tax excluded.",
+  "effective_date": "2026-11-11",
+  "notes": "INCOMPLETE: Central Hudson's site blocked automated access after a few files, so the System Benefits Charge (NYSERDA per-kWh portion) and any per-kWh RAM/RDM statements could not be read; they are NOT included, so this ACOP is understated by those items (NY peers: NYSERDA SBC ~0.28-0.39 c/kWh). Delivery rates are from the PSC-adopted joint proposal rate design (Case 24-E-0461, Appendix O, RY2 from 7/1/2026), not the filed tariff leaf. MPC+MPA for S.C. 2 Secondary = 7.761 c (Nov 11-Dec 10, 2026); MPA swings monthly.",
+  "confidence": "Low",
+  "sources": [
+   [
+    "Central Hudson MPC/MPA statement eff 11/11/2026",
+    "https://www.cenhud.com/globalassets/pdf/mpc--mpa/mpc_nov2026.pdf"
+   ],
+   [
+    "Central Hudson Statement of Miscellaneous Charges eff 11/11/2026",
+    "https://www.cenhud.com/globalassets/pdf/misc-charges/misc_nov2026.pdf"
+   ],
+   [
+    "Central Hudson rate plan order / joint proposal (Cases 24-E-0461, 24-G-0462)",
+    "https://www.cenhud.com/globalassets/pdf/account-resources/rates/rateplan.pdf"
+   ]
+  ],
+  "acop_c_kwh": 8.254,
+  "class_ladder": [
+   {
+    "class": "S.C. 2 Non-Demand",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "S.C. 2 Secondary Demand",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null,
+    "note": "HPP threshold not verified (site blocked)"
+   },
+   {
+    "class": "S.C. 2 Primary Demand",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "S.C. 3 Large Power Primary",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary",
+    "fixed_default_supply_max_kw": null,
+    "note": "HPP applicability not verified"
+   },
+   {
+    "class": "S.C. 13 Substation/Transmission",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "substation/transmission",
+    "fixed_default_supply_max_kw": null
+   }
+  ]
+ },
+ {
+  "id": "U079",
+  "rate_class": "S.C. No. 3 - Large General Service, secondary (hourly-priced supply)",
+  "schedule": "P.S.C. No. 220 Electricity, Service Classification No. 3",
+  "threshold_note": "Niagara Mohawk demand-billed general service: S.C. 2D (small demand) -> S.C. 3 (large general, ~100 kW to 2,000 kW) -> S.C. 3A (>= 2,000 kW). The 634 kW secondary customer is S.C. 3. S.C. 2D and S.C. 3 supply (ESCost) is hourly-market based (only S.C. 1 and 2ND have a fixed monthly ESCost); S.C. 3 Special Provision L is Mandatory Hourly Pricing with capacity billed on the ICAP tag. kW bounds are from National Grid's class structure, not re-read from the P.S.C. 220 leaf (not retrievable).",
+  "supply_type": "hourly",
+  "components": [
+   {
+    "name": "Supply proxy: National Grid published 12-month trailing weighted average SC2 supply price, Zone C Central (ending 6/30/2026; incl. ESCost, ESRM, CESS, MFC). Zone A 9.337, B 9.508, D 10.054, E 10.152, F 11.112 c",
+    "kind": "supply",
+    "c_kwh": 9.8,
+    "effective": "Jul 2025-Jun 2026 average",
+    "source_url": "https://www.nationalgridus.com/media/pdfs/billing-payments/electric-rates/upstate-ny/2026/esco_order_web_prices_june_26.pdf"
+   },
+   {
+    "name": "Legacy Transition Charge (S.C. 2ND/2D/3/3A)",
+    "kind": "rider",
+    "c_kwh": -0.029,
+    "effective": "2026-08-31",
+    "source_url": "https://www.nationalgridus.com/media/pdfs/billing-payments/electric-rates/upstate-ny/2026/statsc182-220.pdf"
+   },
+   {
+    "name": "System Benefits Charge per-kWh portion (NYSERDA + LMI/non-LMI per-kWh + IEDR)",
+    "kind": "rider",
+    "c_kwh": 0.278,
+    "effective": "2026-01-01",
+    "source_url": "https://www.nationalgridus.com/media/pdfs/billing-payments/electric-rates/upstate-ny/2026/stat_sbc_29-220.pdf"
+   },
+   {
+    "name": "Clean Energy Standard Delivery charge (CESD + IEDR Phase 2)",
+    "kind": "rider",
+    "c_kwh": 0.019,
+    "effective": "2026-01-01",
+    "source_url": "https://www.nationalgridus.com/media/pdfs/billing-payments/electric-rates/upstate-ny/2026/stat_cesd_6-220.pdf"
+   },
+   {
+    "name": "Transmission Revenue Adjustment (S.C. 3)",
+    "kind": "rider",
+    "c_kwh": 0.009,
+    "effective": "2026-08-31",
+    "source_url": "https://www.nationalgridus.com/media/pdfs/billing-payments/electric-rates/upstate-ny/2026/stat_tra_305.pdf"
+   }
+  ],
+  "acop_prior_c_kwh": null,
+  "prior_note": "Not computed.",
+  "demand_charges_note": "Excluded (S.C. 3 secondary, $/kW): base distribution customer + demand charges (tariff leaf not retrieved); RAM $0.34/kW (7/1/2026); RDM $0.48/kW; SBC company EE $0.07/kW; DLM $0.07/kW; EAM -$0.01/kW; AMP $0.03/kW; other delivery surcharges (ODS) ~$0.98/kW etc.; MHP capacity tag $5.11/kW and capacity reconciliation -$1.12/kW (Sep 2026); GRT excluded.",
+  "effective_date": "2026-08-31",
+  "notes": "National Grid's rate-statement page lags (latest posted supply statement is for September 2026 billing). S.C. 3 supply is hourly; the proxy is National Grid's own published 12-month weighted average SC2 (mass-market) supply price, Zone C shown - pick the customer's zone (A-F listed). Per-kWh S.C. 3 delivery: most NiMo S.C. 3 delivery charges and surcharges are $/kW; the base S.C. 3 distribution rate is demand-based (the P.S.C. 220 leaf could not be retrieved to confirm whether any per-kWh base delivery charge exists - if one exists it is missing here).",
+  "confidence": "Low",
+  "sources": [
+   [
+    "NiMo Statement of Supply Service Charges No. 182 (Sep 2026)",
+    "https://www.nationalgridus.com/media/pdfs/billing-payments/electric-rates/upstate-ny/2026/statsc182-220.pdf"
+   ],
+   [
+    "NiMo mass-market trailing average supply prices (ending 6/30/2026)",
+    "https://www.nationalgridus.com/media/pdfs/billing-payments/electric-rates/upstate-ny/2026/esco_order_web_prices_june_26.pdf"
+   ],
+   [
+    "NiMo SBC statement 29",
+    "https://www.nationalgridus.com/media/pdfs/billing-payments/electric-rates/upstate-ny/2026/stat_sbc_29-220.pdf"
+   ],
+   [
+    "NiMo Other Delivery Surcharges statement 12",
+    "https://www.nationalgridus.com/media/pdfs/billing-payments/electric-rates/upstate-ny/2026/stat-ods-12-220.pdf"
+   ],
+   [
+    "National Grid Upstate NY rate statements",
+    "https://www.nationalgridus.com/Upstate-NY-Business/Rates/Rate-Statements"
+   ]
+  ],
+  "acop_c_kwh": 10.077,
+  "class_ladder": [
+   {
+    "class": "S.C. 2ND Non-Demand",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null,
+    "note": "fixed monthly ESCost"
+   },
+   {
+    "class": "S.C. 2D Small Demand",
+    "min_kw": null,
+    "max_kw": 100,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary/primary",
+    "fixed_default_supply_max_kw": 0,
+    "note": "ESCost hourly-based; bounds from class structure, not re-read from leaf"
+   },
+   {
+    "class": "S.C. 3 Large General",
+    "min_kw": 100,
+    "max_kw": 2000,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary/primary/subtransmission/transmission",
+    "fixed_default_supply_max_kw": 0,
+    "note": "hourly supply; SP L = Mandatory Hourly Pricing"
+   },
+   {
+    "class": "S.C. 3A Large General TOU",
+    "min_kw": 2000,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary to transmission",
+    "fixed_default_supply_max_kw": 0
+   }
+  ]
+ },
+ {
+  "id": "U080",
+  "rate_class": "Rate 285 - Commercial, Large, Multiple Periods (S.C. 2-MRP), secondary",
+  "schedule": "LIPA Tariff for Electric Service, Service Classification No. 2-MRP, Rate Code 285",
+  "threshold_note": "Rate 280 (small: <2,000 kWh/mo or <7 kW); Rate 281/291 (7-145 kW); Rate 285 mandatory TOU for demand > 145 kW in any two consecutive months (Rate 284 optional alternative); 634 kW -> Rate 285. Supply is LIPA's Power Supply Charge (fixed monthly, all classes except VTOU/VMRP) - no hourly default.",
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "Power Supply Charge (LIPA Statement 120-PSC)",
+    "kind": "supply",
+    "c_kwh": 12.481,
+    "effective": "2026-12-01",
+    "source_url": "https://www.lipower.org/wp-content/uploads/2026/11/Power-Supply-Charge-Statement-120.pdf"
+   },
+   {
+    "name": "Rate 285 secondary energy charge (TOU: off-peak $0.0071, summer peak $0.0489, intermediate $0.0311), flat-load hour-weighted average",
+    "kind": "distribution",
+    "c_kwh": 2.664,
+    "effective": "2026-01-01",
+    "source_url": "https://www.psegliny.com/en/aboutpseglongisland/ratesandtariffs/-/media/DBE8C9D907C7433784EAACCA8A1E9852.ashx"
+   },
+   {
+    "name": "DER Cost Recovery Rate (Large Commercial & MTOU)",
+    "kind": "rider",
+    "c_kwh": 0.215,
+    "effective": "2026-01-01",
+    "source_url": "https://www.lipower.org/wp-content/uploads/2025/12/Stat_DER12.pdf"
+   }
+  ],
+  "acop_prior_c_kwh": 17.17,
+  "prior_note": "Same method with November 2026 Power Supply Charge 14.2906 c (Statement 119).",
+  "demand_charges_note": "Excluded: service charge $3.83/day (secondary); demand peak period $30.00/kW, intermediate $13.03/kW (min demand $33.50/$9.21); securitization/transition charges are embedded in delivery rates; PILOTs, NYS assessment and sales tax excluded.",
+  "effective_date": "2026-12-01",
+  "notes": "Rate 285 delivery energy is time-of-use, not block-tiered; used a flat-load hour weighting (off-peak 29.2%, summer peak 14.3%, intermediate 56.5%) = 2.663 c. A solar-shaped weighting (mostly intermediate/peak hours) would be ~3.6 c, i.e. ACOP ~16.3 c. Not included (statements not located): Delivery Service Adjustment, Revenue Decoupling Adjustment, NY State Assessment, Suffolk property tax adjustment (Suffolk only) - these are small per-kWh items, so ACOP may be slightly understated. Power Supply Charge resets monthly (Nov 14.29 c, Dec 12.48 c).",
+  "confidence": "Medium",
+  "sources": [
+   [
+    "PSEG Long Island Common Commercial Electric Rates 2026",
+    "https://www.psegliny.com/en/aboutpseglongisland/ratesandtariffs/-/media/DBE8C9D907C7433784EAACCA8A1E9852.ashx"
+   ],
+   [
+    "LIPA Power Supply Charge Statement 120 (eff 12/1/2026)",
+    "https://www.lipower.org/wp-content/uploads/2026/11/Power-Supply-Charge-Statement-120.pdf"
+   ],
+   [
+    "LIPA DER Statement 12",
+    "https://www.lipower.org/wp-content/uploads/2025/12/Stat_DER12.pdf"
+   ]
+  ],
+  "acop_c_kwh": 15.36,
+  "class_ladder": [
+   {
+    "class": "Rate 280 Commercial Small",
+    "min_kw": null,
+    "max_kw": 7,
+    "min_kwh_yr": null,
+    "max_kwh_yr": 24000,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null,
+    "note": "< 2,000 kWh/mo"
+   },
+   {
+    "class": "Rate 281/291 Commercial Large General Use",
+    "min_kw": 7,
+    "max_kw": 145,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary/primary",
+    "fixed_default_supply_max_kw": null,
+    "note": ">= 2,000 kWh/mo or >= 7 kW"
+   },
+   {
+    "class": "Rate 285 (or optional 284) Commercial Large Multiple Periods",
+    "min_kw": 145,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary/primary/transmission",
+    "fixed_default_supply_max_kw": null,
+    "note": "demand > 145 kW in 2 consecutive months; may return to general use if < 116 kW for 12 months"
+   }
+  ]
+ },
+ {
+  "id": "U211",
+  "rate_class": "LC - Large Commercial",
+  "schedule": "Delaware Electric Cooperative Tariff, Schedule LC",
+  "threshold_note": "GS: average monthly demand < 50 kW; LC: >= 50 kW (secondary or primary; LC-P primary, LC-CL/LC-PCL controlled load, LC-CS contract service for very large loads). 634 kW -> LC. Supply is the cooperative's fixed Electric Supply Service rate + monthly PCA; no hourly default.",
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "Electric Supply Service Charge, all kWh",
+    "kind": "supply",
+    "c_kwh": 4.88,
+    "effective": "2024-07-01 (in June 2026 tariff revision)",
+    "source_url": "https://www.delaware.coop/sites/default/files/2026-06/Tariff%20-%20Revised%20June%202026%20.pdf"
+   },
+   {
+    "name": "Power Cost Adjustment (as stated in tariff; adjusts monthly per Sec. 16)",
+    "kind": "supply",
+    "c_kwh": 1.216,
+    "effective": "per June 2026 tariff",
+    "source_url": "https://www.delaware.coop/sites/default/files/2026-06/Tariff%20-%20Revised%20June%202026%20.pdf"
+   },
+   {
+    "name": "Distribution Charge, all kWh",
+    "kind": "distribution",
+    "c_kwh": 2.121,
+    "effective": "2024-07-01",
+    "source_url": "https://www.delaware.coop/sites/default/files/2026-06/Tariff%20-%20Revised%20June%202026%20.pdf"
+   },
+   {
+    "name": "Renewable Resource Fund",
+    "kind": "rider",
+    "c_kwh": 0.018,
+    "effective": "2024-07-01",
+    "source_url": "https://www.delaware.coop/sites/default/files/2026-06/Tariff%20-%20Revised%20June%202026%20.pdf"
+   }
+  ],
+  "acop_prior_c_kwh": null,
+  "prior_note": "Not computed.",
+  "demand_charges_note": "Excluded: service charge $30/mo; distribution demand $2.10/kW; supply demand $11.85/kW; Delaware public utilities tax excluded.",
+  "effective_date": "2026-06-24",
+  "notes": "PCA shown is the value printed in the June 2026 tariff revision; DEC's PCA can change monthly and the December 2026 value was not separately confirmed. Not a retail-choice default in practice (DEC supplies members unless they choose a supplier).",
+  "confidence": "Medium",
+  "sources": [
+   [
+    "DEC Tariff - Revised June 2026",
+    "https://www.delaware.coop/sites/default/files/2026-06/Tariff%20-%20Revised%20June%202026%20.pdf"
+   ]
+  ],
+  "acop_c_kwh": 8.235,
+  "class_ladder": [
+   {
+    "class": "GS General Service",
+    "min_kw": null,
+    "max_kw": 50,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary/primary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "LC Large Commercial",
+    "min_kw": 50,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary/primary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "LC-P Large Commercial Primary",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "LC-CS Large Power Contract Service",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "contract",
+    "fixed_default_supply_max_kw": null
+   }
+  ]
+ },
+ {
+  "id": "U213",
+  "rate_class": "C5 - Large Commercial Service (secondary, instrument-rated metering)",
+  "schedule": "City of Dover Rates & Tariff, Classification C5",
+  "threshold_note": "C/C1 Small Commercial (<= 3,500 kWh/mo, self-contained meter); C2/C3 Medium Commercial (> 3,500 kWh/mo for 2 months); C5 Large Commercial (instrument-rated metering, secondary); P Primary (customer-owned transformation); T transmission. A 634 kW customer has instrument-rated metering -> C5. City supply bundled; no hourly default.",
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "C5 Energy Charge, all kWh (bundled supply + delivery)",
+    "kind": "supply",
+    "c_kwh": 8.3,
+    "effective": "2026-07-01",
+    "source_url": "https://www.cityofdover.gov/media/Customer%20Service/rates-and-tariffs/rates-tariffs-as-of-07012026--final-update.pdf"
+   },
+   {
+    "name": "Purchased Power Adjustment (PPA)",
+    "kind": "supply",
+    "c_kwh": 0.0,
+    "effective": "2023-08-01 (still $0.00)",
+    "source_url": "https://www.cityofdover.gov/media/Customer%20Service/rates-and-tariffs/rates-tariffs-as-of-07012026--final-update.pdf"
+   },
+   {
+    "name": "Green Energy Fund (Rider GEF)",
+    "kind": "rider",
+    "c_kwh": 0.018,
+    "effective": "2026-07-01",
+    "source_url": "https://www.cityofdover.gov/media/Customer%20Service/rates-and-tariffs/rates-tariffs-as-of-07012026--final-update.pdf"
+   }
+  ],
+  "acop_prior_c_kwh": 7.318,
+  "prior_note": "FY2026 (7/1/2025) C5 energy charge $0.0730/kWh + GEF.",
+  "demand_charges_note": "Excluded: customer charge $35.25/bill; demand $15.11/kW (max 15-min, PF-adjusted to 95%); Delaware public utility tax excluded.",
+  "effective_date": "2026-07-01",
+  "notes": "Municipal bundled rate; energy charge covers supply and delivery. PPA listed at $0.00/kWh in the current tariff.",
+  "confidence": "High",
+  "sources": [
+   [
+    "City of Dover Rates & Tariffs as of 07/01/2026",
+    "https://www.cityofdover.gov/media/Customer%20Service/rates-and-tariffs/rates-tariffs-as-of-07012026--final-update.pdf"
+   ]
+  ],
+  "acop_c_kwh": 8.318,
+  "class_ladder": [
+   {
+    "class": "C/C1 Small Commercial",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": 42000,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null,
+    "note": "<= 3,500 kWh/mo, non-instrument metering"
+   },
+   {
+    "class": "C2/C3 Medium Commercial",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": 42000,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null,
+    "note": "> 3,500 kWh/mo for 2 months"
+   },
+   {
+    "class": "C5 Large Commercial",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null,
+    "note": "instrument-rated metering"
+   },
+   {
+    "class": "P Primary",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "T Transmission",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "transmission",
+    "fixed_default_supply_max_kw": null
+   }
+  ]
+ }
+]

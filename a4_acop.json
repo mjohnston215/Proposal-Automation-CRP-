@@ -1,0 +1,1497 @@
+[
+ {
+  "id": "U412",
+  "rate_class": "Rate 56 Intermediate Time-of-Day Electric Service - Non-Manufacturers (>=350 kW, <1,000 kW)",
+  "schedule": "Eversource (CL&P) Rate 56; supply = Last Resort Service (LRS), customers >=500 kW",
+  "threshold_note": "Class set by annual maximum demand: Rate 30 <200 kW; Rate 35/37 Intermediate <350 kW; Rate 55 (manufacturers)/56 (non-manufacturers) >=350 and <1,000 kW; Rate 57/58 >=1,000 kW. 634 kW non-manufacturer = Rate 56 (manufacturer = Rate 55, nearly identical per-kWh charges). The 1-5 GWh band (~254-1,268 kW) spans Rate 35/37, 56 and 58. Supply: Standard Service only for <500 kW; >=500 kW gets Last Resort Service, a fixed price that varies MONTH BY MONTH and by on/off-peak (not hourly/real-time). Ladder: Default supply never hourly; Standard Service <500 kW, monthly-varying fixed LRS >=500 kW.",
+  "class_ladder": [
+   {
+    "class": "Rate 30 Small General",
+    "min_kw": null,
+    "max_kw": 200,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "Rate 35 / 37 Intermediate General (TOU)",
+    "min_kw": null,
+    "max_kw": 350,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "any",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "Rate 55 (mfr) / 56 (non-mfr) Intermediate TOU",
+    "min_kw": 350,
+    "max_kw": 1000,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "any",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "Rate 57 (mfr) / 58 (non-mfr) Large TOU",
+    "min_kw": 1000,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "any",
+    "fixed_default_supply_max_kw": null
+   }
+  ],
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "Last Resort Service GSC Dec 2026, Rate 56 >=500 kW, TOU-weighted (on 12.063 / off 10.076; 33% on-peak)",
+    "kind": "supply",
+    "c_kwh": 10.732,
+    "effective": "2026-12-01",
+    "source_url": "https://www.eversource.com/docs/default-source/about/gsc-rate-class-2026.xlsx?sfvrsn=3372f16e_5"
+   },
+   {
+    "name": "FMCC Generation charge (bypassable, billed with supply)",
+    "kind": "supply",
+    "c_kwh": 0.8,
+    "effective": "2026-07-01",
+    "source_url": "https://www.eversource.com/docs/default-source/about/gsc-rate-class-2026.xlsx?sfvrsn=3372f16e_5"
+   },
+   {
+    "name": "Revenue Adjustment Mechanism (RAM)",
+    "kind": "rider",
+    "c_kwh": 0.011,
+    "effective": "2026-05-01",
+    "source_url": "https://www.eversource.com/content/docs/default-source/rates-tariffs/ct-electric/ct-electric-rates.pdf?sfvrsn=2d9afe62_54"
+   },
+   {
+    "name": "Combined Public Benefits Charge",
+    "kind": "rider",
+    "c_kwh": 0.666,
+    "effective": "2026-05-01",
+    "source_url": "https://www.eversource.com/content/docs/default-source/rates-tariffs/ct-electric/ct-electric-rates.pdf?sfvrsn=2d9afe62_54"
+   },
+   {
+    "name": "FMCC Delivery Charge (credit), TOU-weighted (on -3.468 / off -0.767)",
+    "kind": "rider",
+    "c_kwh": -1.658,
+    "effective": "2026-05-01",
+    "source_url": "https://www.eversource.com/content/docs/default-source/rates-tariffs/ct-electric/ct-electric-rates.pdf?sfvrsn=2d9afe62_54"
+   }
+  ],
+  "acop_c_kwh": 10.551,
+  "acop_prior_c_kwh": null,
+  "prior_note": "Nov 2026 LRS Rate 56: on 12.430 / off 10.096 -> weighted 10.866 + FMCC gen 0.800 + RAM 0.011 + CPBC 0.666 + FMCC delivery -1.658 = 10.685.",
+  "demand_charges_note": "Excluded: customer charge $350/mo; distribution $7.91/kVA; Electric System Improvements $1.86/kVA; transmission $14.93/kVA (Rate 56 transmission is entirely demand-based); CTA $1.85/kVA (May 1, 2026 summary).",
+  "effective_date": "2026-12-01",
+  "notes": "TOU weighting assumption: 33% of kWh on-peak (weekdays 12-8 pm EST / 1-9 pm EDT) for a 45% LF C&I load; average for any other split: supply on 12.863 / off 10.876 incl. FMCC gen, delivery per-kWh on -2.791 / off -0.090. Marginal rule: no declining/inclining blocks; only TOU periods, so weighted average used. On-peak-only ACOP = 10.072, off-peak-only = 10.786. LRS is monthly-variable: Jul 12.740-Dec 11.883 (flat equivalents for Rate 21/39). The Jan-Jun 2027 LRS prices were not yet posted; residential Standard Service is proposed to rise from ~11.6 to 14.929 c/kWh on Jan 1, 2027, so expect LRS to jump materially in Jan 2027. Delivery rates from Eversource summary last updated May 1, 2026 (latest published); CT delivery components typically reset again Jan 1/May 1.",
+  "confidence": "Medium",
+  "sources": [
+   [
+    "Eversource CT Summary of Electric Rates (May 1, 2026)",
+    "https://www.eversource.com/content/docs/default-source/rates-tariffs/ct-electric/ct-electric-rates.pdf?sfvrsn=2d9afe62_54"
+   ],
+   [
+    "Eversource CT GSC by Rate Class 2026 (LRS monthly prices)",
+    "https://www.eversource.com/docs/default-source/about/gsc-rate-class-2026.xlsx?sfvrsn=3372f16e_5"
+   ],
+   [
+    "Eversource CT Wholesale Supply page",
+    "https://www.eversource.com/residential/about/doing-business-with-us/energy-suppliers/connecticut-wholesale-supply"
+   ]
+  ]
+ },
+ {
+  "id": "U422",
+  "rate_class": "G-32 Large Demand Rate (>200 kW)",
+  "schedule": "RI Energy R.I.P.U.C. No. 2287 (G-32); supply = Last Resort Service, Industrial Customer Group (variable monthly price)",
+  "threshold_note": "G-32 applies when demand exceeds 200 kW for 12 consecutive months (customers averaging <180 kW may transfer to G-02). C-06 small C&I and G-02 General C&I (up to 200 kW) are in the LRS Commercial Group (fixed 6-month or variable option); G-32/B-32 are the LRS Industrial Group, which has only a monthly-variable price set quarterly (not hourly). The whole 1-5 GWh band (~254-1,268 kW) is G-32. Ladder: Default supply never hourly: G-32 LRS Industrial Group is a monthly-variable price; C-06 has 6-month fixed, G-02 customary variable monthly with fixed option. C-06 vs G-02 boundary (~10 kW / 200 kW) per tariff applicability not re-read.",
+  "class_ladder": [
+   {
+    "class": "C-06 Small C&I",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "any",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "G-02 General C&I",
+    "min_kw": null,
+    "max_kw": 200,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "any",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "G-32 Large Demand",
+    "min_kw": 200,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "any (transformation credits for primary)",
+    "fixed_default_supply_max_kw": null
+   }
+  ],
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "LRS Industrial Group Dec 2026 total commodity (base 19.957 + LRS adj 1.786 + admin 0.295 + RES 1.604)",
+    "kind": "supply",
+    "c_kwh": 23.642,
+    "effective": "2026-12-01",
+    "source_url": "https://rienergy.com/site/-/media/rie-jss-app/home/ways-to-save/rates-and-shopping/service-rates/2026-10-1-Summary-of-Rates-2096.pdf"
+   },
+   {
+    "name": "Distribution kWh charge (G-32, incl. O&M, CapEx, RDM, pension, storm, LRS adj, billing dist factors)",
+    "kind": "distribution",
+    "c_kwh": 0.746,
+    "effective": "2026-10-01",
+    "source_url": "https://rienergy.com/site/-/media/rie-jss-app/home/ways-to-save/rates-and-shopping/service-rates/2026-10-1-Summary-of-Rates-2095.pdf"
+   },
+   {
+    "name": "Renewable Energy Distribution charge (net metering 1.594 + long-term contracting 0.353)",
+    "kind": "rider",
+    "c_kwh": 1.947,
+    "effective": "2026-04-01",
+    "source_url": "https://rienergy.com/site/-/media/rie-jss-app/home/ways-to-save/rates-and-shopping/service-rates/2026-10-1-Summary-of-Rates-2095.pdf"
+   },
+   {
+    "name": "Transmission kWh charge (base 1.592 + adj 0.288 + uncollectible 0.052)",
+    "kind": "transmission",
+    "c_kwh": 1.932,
+    "effective": "2026-04-01",
+    "source_url": "https://rienergy.com/site/-/media/rie-jss-app/home/ways-to-save/rates-and-shopping/service-rates/2026-10-1-Summary-of-Rates-2095.pdf"
+   },
+   {
+    "name": "Transition charge (base + adj)",
+    "kind": "rider",
+    "c_kwh": 0.0,
+    "effective": "2026-04-01",
+    "source_url": "https://rienergy.com/site/-/media/rie-jss-app/home/ways-to-save/rates-and-shopping/service-rates/2026-10-1-Summary-of-Rates-2095.pdf"
+   },
+   {
+    "name": "Energy Efficiency Program charge (incl. SRP, uncollectible)",
+    "kind": "rider",
+    "c_kwh": 1.199,
+    "effective": "2026-04-01",
+    "source_url": "https://rienergy.com/site/-/media/rie-jss-app/home/ways-to-save/rates-and-shopping/service-rates/2026-10-1-Summary-of-Rates-2095.pdf"
+   }
+  ],
+  "acop_c_kwh": 29.466,
+  "acop_prior_c_kwh": 20.114,
+  "prior_note": "Nov 2026: LRS Industrial 14.290 + same delivery 5.824 = 20.114. Oct 2026 LRS 12.098 (-> 17.922). Oct-Dec 2026 quarter average LRS 16.677 -> ACOP ~22.501.",
+  "demand_charges_note": "Excluded: customer charge $1,441.11 + RE Growth $395.38 + LIHEAP $0.78/mo; distribution demand $5.73/kW in excess of 200 kW; transmission demand $7.57/kW (all kW); RI gross earnings tax (% of bill).",
+  "effective_date": "2026-12-01",
+  "notes": "QA (Claude): supply is the December 2026 monthly Last Resort / Energy Service price \u2014 a winter month, so this ACOP is above the 12-month average (no 12-month series was found to annualize, unlike MA). Delivery per-kWh total = $0.05824 (Summary of Retail Delivery Rates No. 2095 eff. 10/1/2026). Supply is the Industrial Group LRS, which is a variable monthly price; December 2026 is a winter spike (23.642 c/kWh) so the Dec ACOP (29.466) is far above an annual average. Jan-Mar 2027 Industrial prices were \"TBD\" on the LRS table (set quarterly). The Apr-Sep 2026 Industrial months ran 10.0-14.1 c/kWh. No tiered blocks: all per-kWh charges flat, so marginal = average. Transmission is partly per-kWh (included) and partly $/kW (excluded).",
+  "confidence": "Medium",
+  "sources": [
+   [
+    "RI Energy Summary of Retail Delivery Rates No. 2095 (eff. 10/1/2026)",
+    "https://rienergy.com/site/-/media/rie-jss-app/home/ways-to-save/rates-and-shopping/service-rates/2026-10-1-Summary-of-Rates-2095.pdf"
+   ],
+   [
+    "RI Energy Summary of Rates - Last Resort Service No. 2096 (eff. 10/1/2026)",
+    "https://rienergy.com/site/-/media/rie-jss-app/home/ways-to-save/rates-and-shopping/service-rates/2026-10-1-Summary-of-Rates-2096.pdf"
+   ],
+   [
+    "RI Energy LRS rates table Oct 2026-Mar 2027",
+    "https://rienergy.com/site/-/media/rie-jss-app/home/ways-to-save/rates-and-shopping/last-resort-service/LRS-Rates-Table_Ind-Oct26-Mar27.pdf"
+   ]
+  ]
+ },
+ {
+  "id": "U425",
+  "rate_class": "Rate 63/65 Commercial & Industrial Time-of-Use (bundled)",
+  "schedule": "GMP Tariff v. V.P.U.C. 10, Company Designation 63/65, effective with bills rendered on/after Oct 1, 2026",
+  "threshold_note": "Rate 63/65 is REQUIRED when average consumption over any 4 consecutive months exceeds 7,600 kWh/month or average demand exceeds 200 kW (can leave only if <6,600 kWh and <150 kW for 12 months). Below that: Rate 6 / Rate 8 General Service. Rate 70 = transmission-voltage C&I. The whole 1-5 GWh band (~208,000-417,000 kWh/mo) is Rate 63/65. Primary service gets a 4.00% discount on investment + energy charges; sub-transmission 21.65%. Vermont has no retail choice: supply is bundled. Ladder: Rate 63/65 triggered by >7,600 kWh/mo (=91,200/yr) OR >200 kW (4-month averages). Bundled supply, never hourly.",
+  "class_ladder": [
+   {
+    "class": "Rate 6 / Rate 8 General Service",
+    "min_kw": null,
+    "max_kw": 200,
+    "min_kwh_yr": null,
+    "max_kwh_yr": 91200,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "Rate 63/65 C&I Time-of-Use",
+    "min_kw": 200,
+    "max_kw": null,
+    "min_kwh_yr": 91200,
+    "max_kwh_yr": null,
+    "voltage": "secondary/primary/sub-transmission (discounts)",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "Rate 70 C&I Transmission",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "transmission",
+    "fixed_default_supply_max_kw": null
+   }
+  ],
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "Bundled energy charge, TOU-weighted (Peak $0.14844 / Off-peak $0.11281 per kWh; 60% of kWh in peak)",
+    "kind": "supply",
+    "c_kwh": 13.419,
+    "effective": "2026-10-01",
+    "source_url": "https://static.greenmountainpower.com/tariffs/rates/Rate-63-65-Commercial-Industrial.pdf"
+   },
+   {
+    "name": "Energy Efficiency Charge (EEC) 2026, Commercial with demand charge",
+    "kind": "rider",
+    "c_kwh": 0.625,
+    "effective": "2026-02-01",
+    "source_url": "https://vermontelectric.coop/client_media/files/Summary_of_2026_EEC_charges.pdf"
+   }
+  ],
+  "acop_c_kwh": 14.044,
+  "acop_prior_c_kwh": null,
+  "prior_note": "Prior (Oct 2025-Sep 2026) Rate 63 energy rates not retrieved; PUC approved a ~5.5% GMP increase effective Oct 1, 2026.",
+  "demand_charges_note": "Excluded: daily customer charge $5.347; Peak kW $21.038; Off-peak kW $6.057; EEC demand $1.26642/kW; transformer ownership credit -$1.1302/kW. VT sales tax excluded.",
+  "effective_date": "2026-10-01",
+  "notes": "Peak hours = 16 consecutive weekday hours chosen by GMP between 6 am and 11 pm; all else off-peak. Not a block structure, so the marginal rule does not change anything: TOU weighting assumed 60% peak / 40% off-peak for a 45% LF C&I load. Peak-only ACOP = 15.469, off-peak-only = 11.906. EEC is set by the VT PUC for Efficiency Vermont territory (all VT utilities except BED); a customer classed Industrial pays $0.00504/kWh + $0.99659/kW instead. GMP quarterly Power Supply & Retail Revenue (PSRR) adjustor is recovered through periodic rate adjustments, not a separate per-kWh bill line - not included.",
+  "confidence": "Medium",
+  "sources": [
+   [
+    "GMP Rate 63/65 C&I TOU tariff (eff. Oct 1, 2026)",
+    "https://static.greenmountainpower.com/tariffs/rates/Rate-63-65-Commercial-Industrial.pdf"
+   ],
+   [
+    "Summary of 2026 Energy Efficiency Charges (Efficiency Vermont rates, VEC copy)",
+    "https://vermontelectric.coop/client_media/files/Summary_of_2026_EEC_charges.pdf"
+   ],
+   [
+    "GMP rates page",
+    "https://greenmountainpower.com/rates/"
+   ]
+  ]
+ },
+ {
+  "id": "U426",
+  "rate_class": "Service Classification #3 Industrial Rate - Distribution (Firm)",
+  "schedule": "VEC Vermont P.U.C. No. 15, Sheets 69-72 (Industrial Rate), effective Jan 1, 2026",
+  "threshold_note": "Rate 3 Industrial applies when metered demand meets or exceeds 500 kW for two consecutive months (drops off after 11 months below 500 kW). Below 500 kW: General Service Rate 2 demand billing (>=15,000 kWh/mo: $0.12083/kWh + $27.83/kW). The 1-5 GWh band straddles: ~254-499 kW customers are Rate 2 demand-billed; 634 kW is Rate 3. Subtransmission service has its own lower rates. Ladder: Rate 2 demand billing at >=15,000 kWh/month (180,000/yr). Bundled supply, never hourly.",
+  "class_ladder": [
+   {
+    "class": "Rate 2 General Service non-demand",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": 180000,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "Rate 2 / 2.1 General Service demand billing",
+    "min_kw": null,
+    "max_kw": 500,
+    "min_kwh_yr": 180000,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "Rate 3 Industrial (distribution)",
+    "min_kw": 500,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "distribution",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "Rate 3 Industrial (subtransmission)",
+    "min_kw": 500,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "subtransmission",
+    "fixed_default_supply_max_kw": null
+   }
+  ],
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "Industrial Rate 3 energy charge, distribution voltage, firm (bundled)",
+    "kind": "supply",
+    "c_kwh": 11.988,
+    "effective": "2026-01-01",
+    "source_url": "https://vermontelectric.coop/client_media/files/VEC_tariff_effective_8_1_26.pdf"
+   },
+   {
+    "name": "Energy Efficiency Charge 2026, Industrial with demand charge",
+    "kind": "rider",
+    "c_kwh": 0.504,
+    "effective": "2026-02-01",
+    "source_url": "https://vermontelectric.coop/client_media/files/Summary_of_2026_EEC_charges.pdf"
+   }
+  ],
+  "acop_c_kwh": 12.492,
+  "acop_prior_c_kwh": null,
+  "prior_note": "2.99% increase effective Jan 1, 2026 (PUC Case 25-2841-TF); prior Rate 3 energy charge not retrieved.",
+  "demand_charges_note": "Excluded: service charge $309.89/mo; firm demand $26.50/kW (interruptible $21.76/kW); billing demand ratchet 80% of 11-month peak; EEC demand $0.99659/kW (industrial).",
+  "effective_date": "2026-01-01",
+  "notes": "Flat bundled energy charge (no blocks or TOU on Rate 3), so marginal = average. EEC class: if Efficiency Vermont classes the customer Commercial-with-demand instead of Industrial, EEC is $0.00625/kWh (+$1.26642/kW) -> ACOP 12.613. Tariff book effective 8/1/2026 still carries the Jan 1, 2026 Rate 3 sheet. No separate per-kWh power cost adjustment found on the rate summary.",
+  "confidence": "Medium",
+  "sources": [
+   [
+    "VEC Rate Summary effective 01/01/2026",
+    "https://vermontelectric.coop/client_media/files/Rate_Summary_Effective_01_01_2026_1.pdf"
+   ],
+   [
+    "VEC Tariff (effective 8/1/26), Service Classification #3",
+    "https://vermontelectric.coop/client_media/files/VEC_tariff_effective_8_1_26.pdf"
+   ],
+   [
+    "Summary of 2026 EEC charges",
+    "https://vermontelectric.coop/client_media/files/Summary_of_2026_EEC_charges.pdf"
+   ]
+  ]
+ },
+ {
+  "id": "U429",
+  "rate_class": "Large General Service (LG) - secondary",
+  "schedule": "BED Large General (LG) Rate, effective Sept 1, 2026 for bills rendered on/after Oct 1, 2026 (FY27)",
+  "threshold_note": "LG applies when consumption is >=3,000 kWh/month (or >=100 kWh/day) for 3 consecutive months of the last 12. SG Small General below that. LT is an optional 12-month TOU contract; PS Primary Service for 4.16/13.8 kV metered with customer-owned transformer. EEC sub-class L2 at >=1,000 kW demand. The whole 1-5 GWh band is LG (or PS if primary). Ladder: Thresholds are 3,000 kWh/month (36,000/yr) for 3 months. Bundled supply, never hourly.",
+  "class_ladder": [
+   {
+    "class": "SG Small General",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": 36000,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "LG Large General (LT optional TOU)",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": 36000,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "PS Primary Service",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary 4.16/13.8 kV",
+    "fixed_default_supply_max_kw": null
+   }
+  ],
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "LG energy charge (bundled)",
+    "kind": "supply",
+    "c_kwh": 11.093,
+    "effective": "2026-10-01",
+    "source_url": "https://www.burlingtonelectric.com/wp-content/uploads/Tariff-Sheet-LG.pdf"
+   },
+   {
+    "name": "Energy Efficiency Charge 2026 (BED), LG commercial demand customers",
+    "kind": "rider",
+    "c_kwh": 0.59,
+    "effective": "2026-02-01",
+    "source_url": "https://www.burlingtonelectric.com/rates/"
+   }
+  ],
+  "acop_c_kwh": 11.683,
+  "acop_prior_c_kwh": null,
+  "prior_note": "FY27 change was +2.99% overall effective Oct 1, 2026; FY26 LG energy charge not retrieved.",
+  "demand_charges_note": "Excluded: customer charge $54.84/mo (>25 kW); demand $26.77/kW (ratchet 50% of summer peak); EEC $1.4291/kW. Percentage add-ons excluded: City Franchise Fee 3.5%, VT sales tax 6%, local option tax 1%.",
+  "effective_date": "2026-10-01",
+  "notes": "Flat energy charge, so marginal = average. Energy $0.110926/kWh. Optional LT TOU: summer on-peak $0.144006, winter on-peak $0.154301, off-peak $0.102126/kWh (+$34.04/kW on-peak). City franchise fee is 3.5% of charges (not per kWh) so excluded; including it would add ~0.41 c/kWh. Municipal utility, but the tariff is fully public.",
+  "confidence": "High",
+  "sources": [
+   [
+    "BED Rates & Fees page (FY27 rates, 2026 EEC)",
+    "https://www.burlingtonelectric.com/rates/"
+   ],
+   [
+    "BED Large General (LG) tariff sheet",
+    "https://www.burlingtonelectric.com/wp-content/uploads/Tariff-Sheet-LG.pdf"
+   ]
+  ]
+ },
+ {
+  "id": "U442",
+  "rate_class": "Rate GV Commercial and Industrial (demand >100 kW, not exceeding 1,000 kW)",
+  "schedule": "PSNH d/b/a Eversource NH Rate GV; supply = Eversource Energy Service, large-customer monthly-varying fixed prices (Aug 2026-Jan 2027)",
+  "threshold_note": "Rate G: demand not exceeding 100 kW; Rate GV: C&I demands not exceeding 1,000 kW (customer pays for transforming apparatus); Rate LG: demand in excess of 1,000 kW (TOU, kVA-billed). The 1-5 GWh band (~254-1,268 kW) is GV up to 1,000 kW and LG above. GV/LG Energy Service is a fixed price that varies MONTH BY MONTH (set for each 6-month period, Aug-Jan / Feb-Jul), not hourly; Rate G gets a flat 6-month price (14.009 c/kWh). Ladder: Default Energy Service never hourly: Rate G flat 6-month price; GV/LG monthly-varying fixed prices.",
+  "class_ladder": [
+   {
+    "class": "Rate G General Service",
+    "min_kw": null,
+    "max_kw": 100,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "Rate GV Commercial & Industrial",
+    "min_kw": 100,
+    "max_kw": 1000,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "any (customer-owned transformation)",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "Rate LG Large C&I (TOU, kVA)",
+    "min_kw": 1000,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "any",
+    "fixed_default_supply_max_kw": null
+   }
+  ],
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "Energy Service energy charge, GV/LG, December 2026",
+    "kind": "supply",
+    "c_kwh": 18.35,
+    "effective": "2026-12-01",
+    "source_url": "https://www.eversource.com/content/docs/default-source/rates-tariffs/nh-summary-rates.pdf"
+   },
+   {
+    "name": "Distribution energy charge, \"All additional kWh\" block (>200,000 kWh/mo; first block also 0.807)",
+    "kind": "distribution",
+    "c_kwh": 0.807,
+    "effective": "2026-08-01",
+    "source_url": "https://www.eversource.com/content/docs/default-source/rates-tariffs/nh-summary-rates.pdf"
+   },
+   {
+    "name": "Stranded Cost Recovery Charge (per kWh)",
+    "kind": "rider",
+    "c_kwh": -0.36,
+    "effective": "2026-08-01",
+    "source_url": "https://www.eversource.com/content/docs/default-source/rates-tariffs/nh-summary-rates.pdf"
+   },
+   {
+    "name": "System Benefits Charge",
+    "kind": "rider",
+    "c_kwh": 0.618,
+    "effective": "2026-08-01",
+    "source_url": "https://www.eversource.com/content/docs/default-source/rates-tariffs/nh-summary-rates.pdf"
+   }
+  ],
+  "acop_c_kwh": 19.415,
+  "acop_prior_c_kwh": 13.184,
+  "prior_note": "November 2026: Energy Service 12.119 + delivery per-kWh 1.065 = 13.184. Jan 2027 Energy Service 19.760 (ACOP 20.825). Aug-Jan period average ES 13.877 (ACOP ~14.94).",
+  "demand_charges_note": "Excluded: customer charge $242.13/mo; distribution demand $8.73/kW first 100 kW, $8.43/kW excess; transmission $11.86/kW; SCRC demand $0.52/kW; Regulatory Reconciliation Adjustment $0.37/kW; Pole Plant Adjustment -$0.01/kW.",
+  "effective_date": "2026-12-01",
+  "notes": "QA (Claude): supply is the December 2026 monthly Last Resort / Energy Service price \u2014 a winter month, so this ACOP is above the 12-month average (no 12-month series was found to annualize, unlike MA). Marginal rule: GV distribution energy has two blocks (first 200,000 kWh/mo, all additional); the 634 kW / ~208,333 kWh-per-month customer's last kWh falls in the \"all additional\" block, but both blocks are 0.807 c/kWh, so marginal = average. Transmission, RRA and PPAM are per-kW for GV (excluded). Energy Service for large customers is monthly-variable and winter-peaked: Aug 11.862, Sep 10.645, Oct 10.528, Nov 12.119, Dec 18.350, Jan 19.760 (summary lists \"January 2026\", evidently Jan 2027). Rate summary last updated Oct 1, 2026.",
+  "confidence": "Medium",
+  "sources": [
+   [
+    "Eversource NH 2026 Summary of Electric Rates (updated Oct 1, 2026)",
+    "https://www.eversource.com/content/docs/default-source/rates-tariffs/nh-summary-rates.pdf"
+   ],
+   [
+    "Eversource NH Electric Delivery Service Tariff",
+    "https://www.eversource.com/content/docs/default-source/rates-tariffs/electric-delivery-service-tariff-nh.pdf?sfvrsn=7fb7f062_84"
+   ]
+  ]
+ },
+ {
+  "id": "U443",
+  "rate_class": "Rate G-1 General Service Time-of-Use (>=200 kW)",
+  "schedule": "Liberty Utilities (Granite State Electric) NHPUC No. 23, Rate G-1; supply = Energy Service, large-customer monthly prices",
+  "threshold_note": "G-1 applies when the Company estimates average use >=200 kW of demand (may transfer off if 12-month average <180 kW for 3 months). Below that: G-2 General Long Hour Service (demand-metered) and G-3 General Service (small). Whole 1-5 GWh band (~254-1,268 kW) is G-1. Large-customer Energy Service (G-1, G-2) is a monthly-varying fixed price set for Aug-Jan; small customers (D, G-3, T, V) get a flat 6-month price (15.835 c/kWh). Ladder: Default Energy Service never hourly: G-1/G-2 monthly-varying fixed prices; G-3 flat 6-month. G-3/G-2 boundary not re-read.",
+  "class_ladder": [
+   {
+    "class": "G-3 General Service (small)",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "G-2 General Long Hour Service",
+    "min_kw": null,
+    "max_kw": 200,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "G-1 General Service TOU",
+    "min_kw": 200,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "120/208 V to 13.8 kV",
+    "fixed_default_supply_max_kw": null
+   }
+  ],
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "Energy Service, large customer group, December 2026",
+    "kind": "supply",
+    "c_kwh": 17.797,
+    "effective": "2026-12-01",
+    "source_url": "https://new-hampshire.libertyutilities.com/uploads/2026-10%20Summary%20of%20Rates%20for%20Electricity%20Delivery%20Service.pdf"
+   },
+   {
+    "name": "Distribution energy charge, TOU-weighted (on 0.665 / off 0.194; 55% on-peak)",
+    "kind": "distribution",
+    "c_kwh": 0.453,
+    "effective": "2026-10-01",
+    "source_url": "https://new-hampshire.libertyutilities.com/uploads/2026-10%20Summary%20of%20Rates%20for%20Electricity%20Delivery%20Service.pdf"
+   },
+   {
+    "name": "Electric Reconciliation Adjustment Mechanism (G-1)",
+    "kind": "rider",
+    "c_kwh": 0.166,
+    "effective": "2026-10-01",
+    "source_url": "https://new-hampshire.libertyutilities.com/uploads/2026-10%20Summary%20of%20Rates%20for%20Electricity%20Delivery%20Service.pdf"
+   },
+   {
+    "name": "Transmission charge (per kWh, G-1)",
+    "kind": "transmission",
+    "c_kwh": 4.167,
+    "effective": "2026-10-01",
+    "source_url": "https://new-hampshire.libertyutilities.com/uploads/2026-10%20Summary%20of%20Rates%20for%20Electricity%20Delivery%20Service.pdf"
+   },
+   {
+    "name": "Stranded Cost Charge",
+    "kind": "rider",
+    "c_kwh": -0.722,
+    "effective": "2026-10-01",
+    "source_url": "https://new-hampshire.libertyutilities.com/uploads/2026-10%20Summary%20of%20Rates%20for%20Electricity%20Delivery%20Service.pdf"
+   },
+   {
+    "name": "Storm Recovery Adjustment Factor",
+    "kind": "rider",
+    "c_kwh": 0.0,
+    "effective": "2026-10-01",
+    "source_url": "https://new-hampshire.libertyutilities.com/uploads/2026-10%20Summary%20of%20Rates%20for%20Electricity%20Delivery%20Service.pdf"
+   },
+   {
+    "name": "System Benefits Charge",
+    "kind": "rider",
+    "c_kwh": 0.778,
+    "effective": "2026-10-01",
+    "source_url": "https://new-hampshire.libertyutilities.com/uploads/2026-10%20Summary%20of%20Rates%20for%20Electricity%20Delivery%20Service.pdf"
+   }
+  ],
+  "acop_c_kwh": 22.639,
+  "acop_prior_c_kwh": 17.13,
+  "prior_note": "November 2026: Energy Service 12.288 + same delivery (weighted 4.842) = 17.130. Jan 2027 ES 22.683 -> ACOP 27.525.",
+  "demand_charges_note": "Excluded: customer charge $491.56/mo; distribution demand $10.41/kW. (G-1 has no separate transmission demand charge; G-1 CPT2 pilot has $25.79/kW transmission demand.)",
+  "effective_date": "2026-12-01",
+  "notes": "QA (Claude): supply is the December 2026 monthly Last Resort / Energy Service price \u2014 a winter month, so this ACOP is above the 12-month average (no 12-month series was found to annualize, unlike MA). Total delivery per kWh: on-peak $0.05054, off-peak $0.04583 (Summary of Rates eff. Oct 1, 2026). TOU periods, not blocks: weighted 55% on-peak (peak = weekday daytime hours per tariff). On-peak-only ACOP 22.851, off-peak-only 22.380 (summary totals incl. ES). Energy Service large-customer months: Aug 11.890, Sep 11.468, Oct 11.471, Nov 12.288, Dec 17.797, Jan 2027 22.683. Liberty has a pending distribution rate case with temporary rates proposed for Dec 1, 2026; a Dec 2026 summary was not yet posted, so delivery is the Oct 1, 2026 summary.",
+  "confidence": "Medium",
+  "sources": [
+   [
+    "Liberty NH Summary of Rates eff. Oct 1, 2026",
+    "https://new-hampshire.libertyutilities.com/uploads/2026-10%20Summary%20of%20Rates%20for%20Electricity%20Delivery%20Service.pdf"
+   ],
+   [
+    "Liberty NH Electricity Delivery Service Tariff NHPUC No. 23 (eff. 9/1/2026)",
+    "https://new-hampshire.libertyutilities.com/uploads/2026-09-04_NHPUC%20No.%2023_Electricity%20Delivery%20Service%20Tariff_eff.%2009012026.pdf"
+   ]
+  ]
+ },
+ {
+  "id": "U451",
+  "rate_class": "IGS-S / IGS-S-TOU Intermediate General Service - Secondary (>400 kW, <=1,000 kW)",
+  "schedule": "CMP Rate IGS-S-TOU (57th revision, eff. Jan 1, 2026, Docket 2025-00297); supply = Maine PUC Standard Offer, CMP Large Non-Residential class",
+  "threshold_note": "CMP secondary ladder by on-peak monthly max demand: SGS <=20 kW; MGS-S >20 kW and <=400 kW (moves to IGS-S if >400 kW twice in 12 months); IGS-S >400 kW and <=1,000 kW; LGS-S >1,000 kW (twice in 12 months). The 1-5 GWh band (~254-1,268 kW) spans MGS-S, IGS-S and LGS-S. Standard Offer: MGS = Medium class (fixed price set monthly in advance, from an annual RFP); IGS/LGS = Large class (energy price indexed to market and set in advance of each month, plus a $/kW capacity price). Ladder: IGS-P/LGS-P are the primary-voltage equivalents. Standard Offer never hourly: Large class price is market-indexed but fixed for each month in advance (plus $/kW capacity).",
+  "class_ladder": [
+   {
+    "class": "SGS Small General Service",
+    "min_kw": null,
+    "max_kw": 20,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "MGS-S Medium General Service Secondary",
+    "min_kw": 20,
+    "max_kw": 400,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "IGS-S Intermediate General Service Secondary",
+    "min_kw": 400,
+    "max_kw": 1000,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "LGS-S Large General Service Secondary",
+    "min_kw": 1000,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   }
+  ],
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "Standard Offer, CMP Large Non-Residential class, December 2026 energy (all hours)",
+    "kind": "supply",
+    "c_kwh": 13.38,
+    "effective": "2026-12-01",
+    "source_url": "https://www1.maine.gov/mpuc/regulated-utilities/electricity/standard-offer-rates/cmp-large"
+   }
+  ],
+  "acop_c_kwh": 13.38,
+  "acop_prior_c_kwh": 9.326,
+  "prior_note": "November 2026 Large-class energy $0.093257/kWh (supply only, same partial method).",
+  "demand_charges_note": "Excluded: Large-class Standard Offer capacity charge $3.42/kW-month (Jun-Dec 2026); IGS-S-TOU delivery demand charges (distribution + transmission, on-peak and Jul/Aug off-peak $/kW) and reactive demand $/kVAR - values for 2026 not retrieved.",
+  "effective_date": "2026-12-01",
+  "notes": "PARTIAL - SUPPLY ONLY. CMP's tariff site (cmpco.com) refused connections from this environment, so the IGS-S-TOU per-kWh delivery components (if any: distribution/stranded-cost/public-programs kWh charges) could not be read; the ACOP here understates the true value by the per-kWh delivery charges. Large-class energy prices 2026: Jan 18.226, Feb 15.318, Mar 9.940, Apr 8.083, May 7.229, Jun 8.606, Jul 10.991, Aug 9.485, Sep 8.363, Oct 9.136, Nov 9.326, Dec 13.380 c/kWh. Medium class (MGS, <=400 kW) Dec 2026 = 15.521 c/kWh (Nov 11.470). 2027 prices not yet posted (RFP 2026-00065).",
+  "confidence": "Low",
+  "sources": [
+   [
+    "Maine PUC - CMP Large Non-Residential Standard Offer rates",
+    "https://www1.maine.gov/mpuc/regulated-utilities/electricity/standard-offer-rates/cmp-large"
+   ],
+   [
+    "Maine PUC - CMP Medium Non-Residential Standard Offer rates",
+    "https://www1.maine.gov/mpuc/regulated-utilities/electricity/standard-offer-rates/cmp-medium"
+   ],
+   [
+    "CMP IGS-S-TOU tariff (not readable from here)",
+    "https://www.cmpco.com/documents/d/cmp/igsstou"
+   ],
+   [
+    "OpenEI CMP MGS-S 2026 entry (class thresholds)",
+    "https://apps.openei.org/IURDB/rate/view/6994ce45bfc01d729f0a6949"
+   ]
+  ]
+ },
+ {
+  "id": "U452",
+  "rate_class": "Rate M-2 Medium Power Rate - Secondary (>=25 kW, no upper limit at secondary)",
+  "schedule": "Versant Power Bangor Hydro District Rate M-2 (Page 16.1.1, 16th revision, eff. Jan 1, 2026); supply = Maine PUC Standard Offer, BHD Large Non-Residential class",
+  "threshold_note": "BHD ladder: B-1 general service <25 kW; M-1 Medium Power (primary, 25-<500 kW); M-2 Medium Power Secondary (>=25 kW, any size at secondary); D-4 Large Power primary >=500 kW; T-1 >=500 kW sub-transmission/transmission. A 634 kW secondary customer stays on M-2. Standard Offer class assignment (Medium vs Large) for a 634 kW M-2 customer is NOT confirmed from the PUC class definitions; Large class assumed because demand >400 kW (Maine medium/large split used for CMP). Ladder: Standard Offer never hourly (Large class monthly market-indexed price set in advance + $/kW capacity).",
+  "class_ladder": [
+   {
+    "class": "B-1 General Service",
+    "min_kw": null,
+    "max_kw": 25,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "M-1 Medium Power (primary)",
+    "min_kw": 25,
+    "max_kw": 500,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "M-2 Medium Power Secondary",
+    "min_kw": 25,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "D-4 Large Power (primary)",
+    "min_kw": 500,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "T-1 Large Power (sub-transmission/transmission)",
+    "min_kw": 500,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "subtransmission/transmission",
+    "fixed_default_supply_max_kw": null
+   }
+  ],
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "Standard Offer, BHD Large Non-Residential class, December 2026 energy",
+    "kind": "supply",
+    "c_kwh": 12.954,
+    "effective": "2026-12-01",
+    "source_url": "https://www1.maine.gov/mpuc/regulated-utilities/electricity/standard-offer-rates/bhd-large"
+   },
+   {
+    "name": "Stranded Cost - Variable (M-2)",
+    "kind": "rider",
+    "c_kwh": 0.581,
+    "effective": "2026-01-01",
+    "source_url": "https://www.versantpower.com/docs/default-source/rates/january-2026/versantpower-bhd-tariffs-2026-01-01.pdf"
+   },
+   {
+    "name": "Conservation Charge",
+    "kind": "rider",
+    "c_kwh": 0.935,
+    "effective": "2026-01-01",
+    "source_url": "https://www.versantpower.com/docs/default-source/rates/january-2026/versantpower-bhd-tariffs-2026-01-01.pdf"
+   }
+  ],
+  "acop_c_kwh": 14.47,
+  "acop_prior_c_kwh": 10.429,
+  "prior_note": "November 2026: Large-class energy 8.913 + 1.516 = 10.429.",
+  "demand_charges_note": "Excluded: customer charge $89.78/mo; public policy charge $147.23/mo; distribution demand $16.79/kW; transmission non-coincident demand $19.75/kW (total delivery demand $36.54/kW); SO Large-class capacity $4.00/kW-month.",
+  "effective_date": "2026-12-01",
+  "notes": "M-2 distribution energy charge is $0; total delivery per-kWh $0.015160 (stranded cost 0.581 + conservation 0.935). Delivery sheet is the Jan 1, 2026 BHD tariff book (latest found; Versant often adjusts stranded cost/transmission mid-year, July 2026 book not located). If the customer is in the Medium SO class instead: Dec 2026 medium price 16.030 c/kWh -> ACOP 17.546. Large-class 2026 energy: Oct 8.722, Nov 8.913, Dec 12.954 c/kWh.",
+  "confidence": "Medium",
+  "sources": [
+   [
+    "Versant BHD tariff book eff. Jan 1, 2026",
+    "https://www.versantpower.com/docs/default-source/rates/january-2026/versantpower-bhd-tariffs-2026-01-01.pdf"
+   ],
+   [
+    "Maine PUC - BHD Large Non-Residential SO rates",
+    "https://www1.maine.gov/mpuc/regulated-utilities/electricity/standard-offer-rates/bhd-large"
+   ],
+   [
+    "Maine PUC - BHD Medium Non-Residential SO rates",
+    "https://www1.maine.gov/mpuc/regulated-utilities/electricity/standard-offer-rates/bhd-medium"
+   ]
+  ]
+ },
+ {
+  "id": "U453",
+  "rate_class": "Large Power Service - Secondary (MPD large C&I; exact schedule not confirmed, e.g. E-S / E-S-T)",
+  "schedule": "Versant Power Maine Public District; supply = Maine PUC Standard Offer, MPD Large Non-Residential class",
+  "threshold_note": "MPD 2026 delivery tariff book could not be located, so class thresholds were not read. Supply class assumed Large for a 634 kW customer. Ladder: Not read (tariff unavailable).",
+  "class_ladder": [],
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "Standard Offer, MPD Large Non-Residential class, December 2026 (all-in $/kWh)",
+    "kind": "supply",
+    "c_kwh": 19.725,
+    "effective": "2026-12-01",
+    "source_url": "https://www1.maine.gov/mpuc/regulated-utilities/electricity/standard-offer-rates/mpd-large"
+   }
+  ],
+  "acop_c_kwh": 19.725,
+  "acop_prior_c_kwh": 15.913,
+  "prior_note": "November 2026 MPD Large SO 15.913 (supply only).",
+  "demand_charges_note": "MPD delivery demand charges not retrieved.",
+  "effective_date": "2026-12-01",
+  "notes": "PARTIAL - SUPPLY ONLY; MPD per-kWh delivery charges (stranded cost, conservation ~0.9 c, any kWh distribution) not retrieved, so ACOP is understated. MPD is in the Northern Maine market (not ISO-NE). MPD Large SO is a single $/kWh price per month (no separate capacity $/kW listed): 2026 Oct 13.816, Nov 15.913, Dec 19.725. Medium class Dec 2026 = 17.225.",
+  "confidence": "Low",
+  "sources": [
+   [
+    "Maine PUC - MPD Large SO rates",
+    "https://www1.maine.gov/mpuc/regulated-utilities/electricity/standard-offer-rates/mpd-large"
+   ],
+   [
+    "Maine PUC - MPD Medium SO rates",
+    "https://www1.maine.gov/mpuc/regulated-utilities/electricity/standard-offer-rates/mpd-medium"
+   ]
+  ]
+ },
+ {
+  "id": "U464",
+  "rate_class": "D4 Large General Service (secondary, Full Service)",
+  "schedule": "DTE Electric M.P.S.C. No. 1 - Electric, Rate Schedule No. D4 (Sheet D-24.00, eff. Mar 5, 2026, Case U-21860)",
+  "threshold_note": "D4 is available at secondary voltage for any purpose (no kW floor/ceiling stated; billing demand min 5 kW, 65% Jun-Oct ratchet). Alternatives: D3 General Service (energy-only, ~14.8 c/kWh base, uneconomic for a 634 kW load), D11 Primary Supply (primary voltage, TOU). A 2.5 GWh / 634 kW secondary customer is D4; at primary it would be D11. Michigan retail choice is capped (~10%), so full-service bundled supply is the default. Ladder: DTE C&I schedules are chosen by voltage/option rather than kW thresholds; bundled supply never hourly.",
+  "class_ladder": [
+   {
+    "class": "D3 General Service (secondary, energy-only)",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "D4 Large General Service (secondary, demand)",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary (<4.8 kV)",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "D11 Primary Supply (TOU)",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary/subtransmission/transmission",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "D13 Extra Large High Load Factor",
+    "min_kw": 50000,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary+",
+    "fixed_default_supply_max_kw": null
+   }
+  ],
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "D4 Non-Capacity Energy Charge - excess block (>200 kWh per kW of billing demand) [marginal]",
+    "kind": "supply",
+    "c_kwh": 3.112,
+    "effective": "2026-03-05",
+    "source_url": "https://www.michigan.gov/-/media/Project/Websites/mpsc/consumer/rate-books/electric/dte/dtee1cur.pdf"
+   },
+   {
+    "name": "PSCR factor (2026 max authorized / billed)",
+    "kind": "rider",
+    "c_kwh": 1.877,
+    "effective": "2026-03-05",
+    "source_url": "https://www.michigan.gov/-/media/Project/Websites/mpsc/consumer/rate-books/electric/dte/dtee1cur.pdf"
+   },
+   {
+    "name": "Power supply securitization - River Rouge (D4)",
+    "kind": "rider",
+    "c_kwh": 0.016,
+    "effective": "2026-04-01",
+    "source_url": "https://www.michigan.gov/-/media/Project/Websites/mpsc/consumer/rate-books/electric/dte/dtee1cur.pdf"
+   },
+   {
+    "name": "Power supply securitization - TCSC (D4)",
+    "kind": "rider",
+    "c_kwh": 0.166,
+    "effective": "2026-04-01",
+    "source_url": "https://www.michigan.gov/-/media/Project/Websites/mpsc/consumer/rate-books/electric/dte/dtee1cur.pdf"
+   },
+   {
+    "name": "Nuclear Surcharge (D4)",
+    "kind": "rider",
+    "c_kwh": 0.089,
+    "effective": "2026-04-01",
+    "source_url": "https://www.michigan.gov/-/media/Project/Websites/mpsc/consumer/rate-books/electric/dte/dtee1cur.pdf"
+   },
+   {
+    "name": "Delivery Securitization charge (D4)",
+    "kind": "rider",
+    "c_kwh": 0.11,
+    "effective": "2026-04-01",
+    "source_url": "https://www.michigan.gov/-/media/Project/Websites/mpsc/consumer/rate-books/electric/dte/dtee1cur.pdf"
+   }
+  ],
+  "acop_c_kwh": 5.37,
+  "acop_prior_c_kwh": null,
+  "prior_note": "Before Mar 5, 2026 (U-21860 order) the PSCR billed was 0.250 c/kWh; prior D4 energy rates not extracted.",
+  "demand_charges_note": "Excluded: service charge $13.67/mo; capacity demand $9.18/kW; non-capacity demand $7.48/kW; distribution demand $27.10/kW (billing demand ratchet 65% of Jun-Oct peak); IRM $0.7675/kW (rises to $1.0403/kW Jan 1, 2027); EWR surcharge $125.39/meter/month (secondary >1,650 kWh); LIEAF $1.25/meter; REPS monthly per-customer.",
+  "effective_date": "2026-03-05",
+  "notes": "MARGINAL rule applied: D4 non-capacity energy is a hours-use block structure - 4.031 c/kWh for the first 200 kWh per kW of billing demand, 3.112 c/kWh for the excess. 634 kW x 200 = 126,800 kWh vs ~208,333 kWh/month, so the last kWh is in the 3.112 block. Average-based energy = 3.671 c/kWh -> average-based ACOP 5.929 c/kWh. Caveat: solar that shaves billing demand also shrinks the first block. PSCR: rate book shows 1.877 c/kWh max authorized for all 2026 months and billed 1.877 from March (later months' billed factor not yet shown; assumed 1.877). DTE is demand-heavy for D4 so ACOP is low; most cost avoided by solar would have to come from demand reduction.",
+  "confidence": "High",
+  "sources": [
+   [
+    "DTE Electric Rate Book M.P.S.C. No. 1 (current, via MPSC)",
+    "https://www.michigan.gov/-/media/Project/Websites/mpsc/consumer/rate-books/electric/dte/dtee1cur.pdf"
+   ],
+   [
+    "DTE Business Electric Pricing Options card",
+    "https://www.dteenergy.com/content/dam/dteenergy/deg/website/business/service-and-price/pricing/BusinessElectricRates.pdf"
+   ]
+  ]
+ },
+ {
+  "id": "U465",
+  "rate_class": "GSD General Service Secondary Demand (Full Service)",
+  "schedule": "Consumers Energy M.P.S.C. No. 14 - Electric, Rate GSD (Sheet D-51.00, eff. May 1, 2026, Case U-21870)",
+  "threshold_note": "GSD is available at secondary voltage where Peak Demand is 5 kW or more (no upper limit); GS (energy-only) and GSTU are the alternatives at secondary; GP/GPD are primary-voltage rates. A 634 kW secondary customer is GSD (GPD if primary). Michigan retail choice is capped, so bundled full service is the default. Ladder: Bundled supply, never hourly.",
+  "class_ladder": [
+   {
+    "class": "GS General Service Secondary (energy-only)",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "GSTU General Service Secondary TOU",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "GSD General Service Secondary Demand",
+    "min_kw": 5,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "GP / GPD General/Large General Service Primary (Demand)",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary",
+    "fixed_default_supply_max_kw": null
+   }
+  ],
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "Power Supply Non-Capacity Energy Charge, Oct-May (Dec billing month)",
+    "kind": "supply",
+    "c_kwh": 2.386,
+    "effective": "2026-05-01",
+    "source_url": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/consumer/rate-books/electric/consumers/Consumers_14_current.pdf"
+   },
+   {
+    "name": "PSCR factor (2026 maximum allowable; June 2026 actual billed 1.337)",
+    "kind": "rider",
+    "c_kwh": 1.456,
+    "effective": "2026-01-01",
+    "source_url": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/consumer/rate-books/electric/consumers/Consumers_14_current.pdf"
+   },
+   {
+    "name": "Distribution Charge (delivery, all kWh)",
+    "kind": "distribution",
+    "c_kwh": 5.765,
+    "effective": "2026-05-01",
+    "source_url": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/consumer/rate-books/electric/consumers/Consumers_14_current.pdf"
+   },
+   {
+    "name": "Investment Recovery Mechanism (IRM) surcharge U-21870",
+    "kind": "rider",
+    "c_kwh": 0.041,
+    "effective": "2026-05-01",
+    "source_url": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/consumer/rate-books/electric/consumers/Consumers_14_current.pdf"
+   },
+   {
+    "name": "Financial Compensation Mechanism surcharge U-21258",
+    "kind": "rider",
+    "c_kwh": 0.022,
+    "effective": "2026-01-01",
+    "source_url": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/consumer/rate-books/electric/consumers/Consumers_14_current.pdf"
+   },
+   {
+    "name": "Electric Rate Case Deferral surcharge U-21870",
+    "kind": "rider",
+    "c_kwh": 0.072,
+    "effective": "2026-05-01",
+    "source_url": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/consumer/rate-books/electric/consumers/Consumers_14_current.pdf"
+   },
+   {
+    "name": "Power Plant Securitization charge",
+    "kind": "rider",
+    "c_kwh": 0.122,
+    "effective": "2026-01-01",
+    "source_url": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/consumer/rate-books/electric/consumers/Consumers_14_current.pdf"
+   },
+   {
+    "name": "Karn 1 and 2 Securitization charge",
+    "kind": "rider",
+    "c_kwh": 0.366,
+    "effective": "2025-10-01",
+    "source_url": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/consumer/rate-books/electric/consumers/Consumers_14_current.pdf"
+   }
+  ],
+  "acop_c_kwh": 10.23,
+  "acop_prior_c_kwh": 11.097,
+  "prior_note": "Jun-Sep 2026 billing months (summer energy charge 3.2526 c/kWh instead of 2.3861), same riders: 11.097 c/kWh. Annual weighted (4 summer / 8 winter months) ~10.52.",
+  "demand_charges_note": "Excluded: system access $30/customer-month; power supply peak demand $24.27/kW Jun-Sep, $19.06/kW Oct-May (non-capacity + capacity); delivery capacity charge $1.00/kW; Demand Response surcharge $0.67/kW; IRM reconciliation -$0.25/customer; LIEAF $1.25-1.50/meter; EE program surcharge per meter by monthly-kWh tier (Tier 9/10: $2,062-$2,350/meter-month for a 208,000 kWh/mo account - fixed within the tier, so not per-kWh); REPS $0.",
+  "effective_date": "2026-05-01",
+  "notes": "All GSD per-kWh charges are flat (no blocks), so marginal = average. Seasonal: December falls in the Oct-May energy price. PSCR: rate book lists 2026 max allowable $0.01456 (March 0.01597) and actual billed through June 2026 ($0.01337 in June); later months not shown, so 1.456 (max) used. Karn securitization value is for Oct 2025-Sep 2026 billing months (Oct 2026 true-up not in the posted book). EE surcharge is a per-meter tier charge (Tier 10 >250,000 kWh/mo $2,350.47; Tier 9 150,001-250,000 $2,062.13) - excluded as non-volumetric.",
+  "confidence": "High",
+  "sources": [
+   [
+    "Consumers Energy Electric Rate Book M.P.S.C. No. 14 (current, via MPSC)",
+    "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/consumer/rate-books/electric/consumers/Consumers_14_current.pdf"
+   ],
+   [
+    "MPSC Consumers rate books page",
+    "https://www.michigan.gov/mpsc/consumer/electricity/data-price/electric-rate-books/mpsc-approved-consumers-energy-electric-rate-books-and-cancelled-sheets"
+   ]
+  ]
+ },
+ {
+  "id": "U466",
+  "rate_class": "Tariff LGS Large General Service - Secondary (tariff codes 240/242/750/850)",
+  "schedule": "Indiana Michigan Power M.P.S.C. 18 - Electric, Tariff LGS (Sheet D-30.00, eff. July 15, 2024, Case U-21461); PSCR per U-21877",
+  "threshold_note": "LGS is for general service customers with metered demand >100 kW, and customers may stay until their 12-month average metered demand exceeds 1,500 kW; above that, Tariff LP (Large Power). Below 100 kW: Tariff GS. The 1-5 GWh band (~254-1,268 kW) is entirely LGS. Michigan retail choice capped; Standard Service is bundled. Ladder: LGS upper bound is a 12-month average metered demand of 1,500 kW. Bundled supply, never hourly.",
+  "class_ladder": [
+   {
+    "class": "GS General Service",
+    "min_kw": null,
+    "max_kw": 100,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary/primary/subtransmission",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "LGS Large General Service",
+    "min_kw": 100,
+    "max_kw": 1500,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary/primary/subtransmission",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "LP Large Power",
+    "min_kw": 1500,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary/primary/subtransmission/transmission",
+    "fixed_default_supply_max_kw": null
+   }
+  ],
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "LGS secondary energy charge (capacity + non-capacity power supply), TOU-weighted (on 8.781 / off 5.388; 60% on-peak)",
+    "kind": "supply",
+    "c_kwh": 7.424,
+    "effective": "2024-07-15",
+    "source_url": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/consumer/rate-books/electric/indiana-michigan/IM-18-current.pdf"
+   },
+   {
+    "name": "PSCR factor, Jan-Dec 2026 actual billed (1.93 mills/kWh)",
+    "kind": "rider",
+    "c_kwh": 0.193,
+    "effective": "2026-01-01",
+    "source_url": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/consumer/rate-books/electric/indiana-michigan/IM-18-current.pdf"
+   },
+   {
+    "name": "Rate Realignment Surcharge (LGS, Year 2)",
+    "kind": "rider",
+    "c_kwh": 0.034,
+    "effective": "2025-01-01",
+    "source_url": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/consumer/rate-books/electric/indiana-michigan/IM-18-current.pdf"
+   },
+   {
+    "name": "Nuclear Decommissioning Surcharge (LGS)",
+    "kind": "rider",
+    "c_kwh": 0.0,
+    "effective": "2024-07-15",
+    "source_url": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/consumer/rate-books/electric/indiana-michigan/IM-18-current.pdf"
+   }
+  ],
+  "acop_c_kwh": 7.651,
+  "acop_prior_c_kwh": null,
+  "prior_note": "2025 PSCR was 3.58 mills (0.358 c/kWh) Mar-Dec 2025, otherwise same: ~7.816 c/kWh.",
+  "demand_charges_note": "Excluded: service charge $44/mo; demand $23.39/kW (capacity 3.33 + non-capacity 8.60 + delivery 11.46); excess kVA $3.68/kVA; EWR surcharge $1,869.63/customer-month (LGS); LIEAF per meter; renewable energy surcharge $0; NLRT $0; tax rider 0.",
+  "effective_date": "2026-01-01",
+  "notes": "LGS has no delivery per-kWh charge; all energy charges are power supply. On-peak = 7 a.m.-9 p.m. weekdays; off-peak all other hours. TOU, not blocks; weighted 60% on-peak for a 45% LF C&I load. On-peak-only ACOP 9.008, off-peak-only 5.615 (most solar output falls in the on-peak window, so solar-weighted ACOP is closer to ~8.5-9.0). Rate realignment shows \"Year 2\" value. I&M MI is in PJM.",
+  "confidence": "High",
+  "sources": [
+   [
+    "I&M Michigan Rate Book M.P.S.C. 18 (current, via MPSC)",
+    "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/consumer/rate-books/electric/indiana-michigan/IM-18-current.pdf"
+   ],
+   [
+    "MPSC I&M rate books page",
+    "https://www.michigan.gov/mpsc/consumer/electricity/data-price/electric-rate-books/mpsc-approved-indiana-michigan-power-company-electric-rate-books-and-cancelled-sheets"
+   ]
+  ]
+ },
+ {
+  "id": "U521",
+  "rate_class": "Schedule LGS Large General Service (NC), secondary",
+  "schedule": "Duke Energy Carolinas NC Schedule LGS (values effective Jan 1, 2026 per OpenEI transcription of Duke tariff)",
+  "threshold_note": "LGS: individual customer with demand of more than 75 kW (returns to SGS after 12 consecutive months at <=75 kW). Optional alternatives: OPT-V (TOU w/ voltage differential, small/medium/large secondary), HLF (high load factor), I (industrial). Whole 1-5 GWh band is LGS (or OPT-V by election). NC has no retail choice; bundled. Ladder: Bundled supply, never hourly.",
+  "class_ladder": [
+   {
+    "class": "SGS Small General Service",
+    "min_kw": null,
+    "max_kw": 75,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "any",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "LGS Large General Service",
+    "min_kw": 75,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "any",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "OPT-V Optional Power Service TOU (small/medium/large; secondary/primary/transmission)",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary/primary/transmission",
+    "fixed_default_supply_max_kw": null
+   }
+  ],
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "LGS energy charge, hours-use block 2 (126-400 kWh per kW), \"additional\" sub-block after first 6,000 kWh [marginal]",
+    "kind": "supply",
+    "c_kwh": 6.682,
+    "effective": "2026-01-01",
+    "source_url": "https://apps.openei.org/IURDB/rate/view/6998c3e672f65da9e0013b6c"
+   },
+   {
+    "name": "Per-kWh rider adjustments (fuel, EE, existing DSM, BPM prospective + true-up, CPRE, EDIT-4, nuclear PTC) - OpenEI total",
+    "kind": "rider",
+    "c_kwh": 0.601,
+    "effective": "2026-01-01",
+    "source_url": "https://apps.openei.org/IURDB/rate/view/6998c3e672f65da9e0013b6c"
+   }
+  ],
+  "acop_c_kwh": 7.283,
+  "acop_prior_c_kwh": null,
+  "prior_note": "Not retrieved.",
+  "demand_charges_note": "Excluded: basic facilities charge ~$26/mo; LGS demand charge (OpenEI shows $4.82/kW over 30 kW as the first tier of a tiered/seasonal demand structure - not verified against the tariff).",
+  "effective_date": "2026-01-01",
+  "notes": "MARGINAL rule applied: LGS energy is a nested hours-use structure - first 125 kWh/kW (first 3,000 kWh 13.983 c, rest 8.259 c); next 275 kWh/kW (first 6,000 kWh 7.7045 c, rest 6.6824 c); over 400 kWh/kW 6.2501 c. At 634 kW and ~208,333 kWh/month (~329 h use) the last kWh is in the 126-400 h block, additional sub-block = 6.6824 c. Average-based energy 7.394 c -> average ACOP 7.995. SOURCE CAVEAT: duke-energy.com refused connections, so base rates and the rider total (0.6007 c/kWh as of Jan 2026) come from the OpenEI USURDB entry transcribing Duke's NC LGS tariff; fuel/DSM riders typically reset during the year (fuel ~Sep), so the Dec 2026 rider total may differ. Customers >=1 GWh/yr may opt out of the EE/DSM riders.",
+  "confidence": "Medium",
+  "sources": [
+   [
+    "OpenEI USURDB - DEC LGS (eff. 2026-01-01), transcribes Duke NC Schedule LGS",
+    "https://apps.openei.org/IURDB/rate/view/6998c3e672f65da9e0013b6c"
+   ],
+   [
+    "Duke Energy Carolinas NC Schedule LGS (not readable from here)",
+    "https://www.duke-energy.com/-/media/pdfs/for-your-home/rates/electric-nc/ncschedulelgs.pdf"
+   ]
+  ]
+ },
+ {
+  "id": "U522",
+  "rate_class": "Schedule MGS Medium General Service (NC), three-phase",
+  "schedule": "Duke Energy Progress NC Schedule MGS (values effective Jan 1, 2026 per OpenEI transcription of Duke tariff)",
+  "threshold_note": "DEP: SGS below 30 kW; MGS for Contract Demand or registered/computed demand of 30 kW and greater but less than 1,000 kW; LGS when contract or registered demand equals or exceeds 1,000 kW in the preceding 12 months. The 1-5 GWh band (~254-1,268 kW) straddles MGS and LGS; 634 kW = MGS. LGS for reference: energy 4.674 c + adj 0.865 c (+ $15.48/kW demand) -> ~5.54 c/kWh. Optional TOU versions (MGS-TOU, LGS-TOU) exist. Ladder: Bundled supply, never hourly.",
+  "class_ladder": [
+   {
+    "class": "SGS Small General Service",
+    "min_kw": null,
+    "max_kw": 30,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "any",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "MGS Medium General Service",
+    "min_kw": 30,
+    "max_kw": 1000,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "any",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "LGS Large General Service",
+    "min_kw": 1000,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "any",
+    "fixed_default_supply_max_kw": null
+   }
+  ],
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "MGS energy charge (flat, all kWh)",
+    "kind": "supply",
+    "c_kwh": 7.506,
+    "effective": "2026-01-01",
+    "source_url": "https://apps.openei.org/IURDB/rate/view/69cd6847cb753416e904eaab"
+   },
+   {
+    "name": "Per-kWh rider adjustments (Rider BA fuel + EMF + DSM/EE, BA net, EDIT-4, CPRE, ESM, PIM) - OpenEI total",
+    "kind": "rider",
+    "c_kwh": 0.546,
+    "effective": "2026-01-01",
+    "source_url": "https://apps.openei.org/IURDB/rate/view/69cd6847cb753416e904eaab"
+   }
+  ],
+  "acop_c_kwh": 8.052,
+  "acop_prior_c_kwh": null,
+  "prior_note": "Not retrieved.",
+  "demand_charges_note": "Excluded: customer charge ~$49.08/mo (incl. REPS); demand $6.23/kW + $0.92/kW adjustments.",
+  "effective_date": "2026-01-01",
+  "notes": "Flat energy charge: marginal = average. SOURCE CAVEAT: Duke's site refused connections; values are from OpenEI's 2026 MGS entry transcribing Duke's NC MGS tariff. Rider BA (fuel) resets annually (typically Dec 1 in DEP NC), so the Dec 2026 rider total may differ from the Jan 2026 0.546 c/kWh; storm securitization rider may not be in the adj total. Customers >=1 GWh/yr may opt out of DSM/EE riders.",
+  "confidence": "Medium",
+  "sources": [
+   [
+    "OpenEI USURDB - DEP MGS three-phase (eff. 2026-01-01)",
+    "https://apps.openei.org/IURDB/rate/view/69cd6847cb753416e904eaab"
+   ],
+   [
+    "OpenEI USURDB - DEP LGS (eff. 2026-01-01)",
+    "https://apps.openei.org/IURDB/rate/view/69cd694b0fd070966102784b"
+   ],
+   [
+    "Duke Energy Progress NC Schedule MGS (not readable from here)",
+    "https://p-scapi.duke-energy.com/-/media/pdfs/for-your-home/rates/electric-nc/g3ncschedulemgsdep.pdf"
+   ]
+  ]
+ },
+ {
+  "id": "U523",
+  "rate_class": "Schedule 5 Small General Service (applies to any nonresidential customer; Dec = Oct-May rates)",
+  "schedule": "Dominion Energy North Carolina (VEPCO) Schedule 5, eff. Feb 1, 2025 (Docket E-22 Sub 694); riders per Exhibit of Applicable Riders eff. Aug 1, 2026",
+  "threshold_note": "Schedule 5 applies to any nonresidential customer (demand charge only above 100 kW). Alternatives for this size: Schedule 6P Large General Service TOU (any nonres not qualifying for 5P; 500 kW minimum distribution demand), Schedule 10 (>=500 kW contract, TOU), 6VP (very large). A 634 kW customer can be on Schedule 5 or elect 6P/10; Schedule 5 priced as the standard tariff. Ladder: Bundled supply, never hourly (6VP/LGS-RTP are optional variable-pricing schedules).",
+  "class_ladder": [
+   {
+    "class": "Schedule 5 Small General Service (any nonres)",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "any",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "Schedule 6P Large General Service TOU",
+    "min_kw": null,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary/secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "Schedule 10 Large General Service (contract >=500 kW)",
+    "min_kw": 500,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "any",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "Schedule 6VP Large GS Variable Pricing (very large loads)",
+    "min_kw": 5000,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "any",
+    "fixed_default_supply_max_kw": null
+   }
+  ],
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "Schedule 5 energy, Oct-May \"Additional kWh\" block [marginal]",
+    "kind": "supply",
+    "c_kwh": 7.561,
+    "effective": "2025-02-01",
+    "source_url": "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/rates-and-tariffs/pdfs/north-carolina/large-business/schedule-5.pdf"
+   },
+   {
+    "name": "Rider A Fuel Cost Rider (Sched 5)",
+    "kind": "rider",
+    "c_kwh": 0.3,
+    "effective": "2026-02-01",
+    "source_url": "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/rates-and-tariffs/pdfs/north-carolina/shared/rider-a.pdf"
+   },
+   {
+    "name": "Rider B Fuel EMF (Sched 5)",
+    "kind": "rider",
+    "c_kwh": 0.048,
+    "effective": "2026-02-01",
+    "source_url": "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/rates-and-tariffs/pdfs/north-carolina/shared/rider-b.pdf"
+   },
+   {
+    "name": "Rider B1 Fuel Cost Quarterly Adjustment (Sched 5)",
+    "kind": "rider",
+    "c_kwh": 0.559,
+    "effective": "2026-08-01",
+    "source_url": "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/rates-and-tariffs/pdfs/north-carolina/shared/rider-b1.pdf"
+   },
+   {
+    "name": "Rider C DSM/EE (Sched 5)",
+    "kind": "rider",
+    "c_kwh": 0.062,
+    "effective": "2026-02-01",
+    "source_url": "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/rates-and-tariffs/pdfs/north-carolina/shared/rider-c.pdf"
+   },
+   {
+    "name": "Rider CCR Coal Combustion Residuals (Sched 5)",
+    "kind": "rider",
+    "c_kwh": 0.103,
+    "effective": "2026-02-01",
+    "source_url": "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/rates-and-tariffs/pdfs/north-carolina/shared/rider-ccr.pdf"
+   },
+   {
+    "name": "Rider CE DSM/EE EMF (Sched 5)",
+    "kind": "rider",
+    "c_kwh": 0.014,
+    "effective": "2026-02-01",
+    "source_url": "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/rates-and-tariffs/pdfs/north-carolina/shared/rider-ce.pdf"
+   }
+  ],
+  "acop_c_kwh": 8.647,
+  "acop_prior_c_kwh": null,
+  "prior_note": "Summer (Jun-Sep) additional-kWh block is 8.4338 c -> summer marginal ACOP 9.519.",
+  "demand_charges_note": "Excluded: basic customer charge $22.97/mo; demand $4.110/kW for kW over 100; CEPS Riders RP $4.70/mo and RPE -$1.49/mo (commercial, per bill).",
+  "effective_date": "2026-08-01",
+  "notes": "MARGINAL rule applied: Schedule 5 energy blocks (Oct-May): first 800 kWh 10.1258 c; next 2,200 kWh + 200 kWh/kW for kW 10-30 + 100 kWh/kW over 30 kW (=66,600 kWh at 634 kW) 10.0431 c; additional 7.5615 c. Last kWh of ~208,333/month is in the additional block. Average-based base energy 8.365 c -> average ACOP 9.451. Base energy includes 2.3011 c base fuel; riders A/B/B1 adjust fuel. Alternative Schedule 6P (TOU): on-peak 4.5753 / off-peak 3.8436 c + riders 1.058 c (A 0.175, B 0.1432, B1 0.5578, C 0.0648, CCR 0.1023, CE 0.0149) with $15.954/kW power-supply demand + $1.723/kW distribution.",
+  "confidence": "High",
+  "sources": [
+   [
+    "Dominion NC Schedule 5",
+    "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/rates-and-tariffs/pdfs/north-carolina/large-business/schedule-5.pdf"
+   ],
+   [
+    "Dominion NC Schedule 6P",
+    "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/rates-and-tariffs/pdfs/north-carolina/large-business/schedule-6p.pdf"
+   ],
+   [
+    "Dominion NC Exhibit of Applicable Riders (eff. 08-01-26)",
+    "https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/rates-and-tariffs/pdfs/north-carolina/shared/exhibit-of-applicable-riders.pdf"
+   ],
+   [
+    "Dominion NC business rates page",
+    "https://www.dominionenergy.com/north-carolina/rates-and-tariffs/business-rates"
+   ]
+  ]
+ },
+ {
+  "id": "U445",
+  "rate_class": "General - Multi Phase, Demand >= 150 kW (rate code IND)",
+  "schedule": "NHEC Schedule of Rates effective Aug 1, 2026 (approved June 24, 2026), rate IND; supply = Co-op Power (default energy service)",
+  "threshold_note": "NHEC general multi-phase secondary ladder by demand: B32 <50 kW; LB32 >=50 and <150 kW; IND >=150 kW. Primary service: P <=1,000 kVA, P5 >1,000 kVA. The 1-5 GWh band (~254-1,268 kW) at secondary is entirely IND. Co-op Power for these classes is a fixed 6-month price (13.515 c for demand classes; 13.968 c for small classes); only the PSKI ski-area primary rate is hourly-priced. Ladder: Primary thresholds are in kVA. Co-op Power fixed 6-month; only PSKI (ski primary) is hourly.",
+  "class_ladder": [
+   {
+    "class": "B32 General Multi Phase",
+    "min_kw": null,
+    "max_kw": 50,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "LB32 General Multi Phase",
+    "min_kw": 50,
+    "max_kw": 150,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "IND General Multi Phase",
+    "min_kw": 150,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "secondary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "P Primary Service (kVA)",
+    "min_kw": null,
+    "max_kw": 1000,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary",
+    "fixed_default_supply_max_kw": null
+   },
+   {
+    "class": "P5 Primary Service (kVA)",
+    "min_kw": 1000,
+    "max_kw": null,
+    "min_kwh_yr": null,
+    "max_kwh_yr": null,
+    "voltage": "primary",
+    "fixed_default_supply_max_kw": null
+   }
+  ],
+  "supply_type": "fixed",
+  "components": [
+   {
+    "name": "Co-op Power charge (default energy service, demand classes)",
+    "kind": "supply",
+    "c_kwh": 13.515,
+    "effective": "2026-08-01",
+    "source_url": "https://www.nhec.com/wp-content/uploads/2026/06/Schedule_of_Rates_202608.pdf"
+   },
+   {
+    "name": "Regional Access Charge (transmission, per kWh)",
+    "kind": "transmission",
+    "c_kwh": 2.9,
+    "effective": "2026-08-01",
+    "source_url": "https://www.nhec.com/wp-content/uploads/2026/06/Schedule_of_Rates_202608.pdf"
+   },
+   {
+    "name": "Distribution Delivery Charge (IND)",
+    "kind": "distribution",
+    "c_kwh": 2.939,
+    "effective": "2026-08-01",
+    "source_url": "https://www.nhec.com/wp-content/uploads/2026/06/Schedule_of_Rates_202608.pdf"
+   },
+   {
+    "name": "System Benefits Charge",
+    "kind": "rider",
+    "c_kwh": 0.778,
+    "effective": "2026-08-01",
+    "source_url": "https://www.nhec.com/wp-content/uploads/2026/06/Schedule_of_Rates_202608.pdf"
+   }
+  ],
+  "acop_c_kwh": 20.132,
+  "acop_prior_c_kwh": null,
+  "prior_note": "Feb-Jul 2026 schedule not extracted (Schedule_of_Rates_202602.pdf exists).",
+  "demand_charges_note": "Excluded: member service charge $636.87/mo; distribution demand $11.57/kW for kW over 60 kW.",
+  "effective_date": "2026-08-01",
+  "notes": "All IND per-kWh charges are flat, so marginal = average; NHEC's \"effective billing rate\" for IND is $0.20132/kWh. Co-op Power resets Feb 1 and Aug 1 (next change Feb 1, 2027). The exported-kWh credit for net-metered IND (N30) is -$0.12145/kWh for reference.",
+  "confidence": "High",
+  "sources": [
+   [
+    "NHEC Schedule of Rates effective Aug 1, 2026",
+    "https://www.nhec.com/wp-content/uploads/2026/06/Schedule_of_Rates_202608.pdf"
+   ]
+  ]
+ }
+]
